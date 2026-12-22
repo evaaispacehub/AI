@@ -1,7 +1,4 @@
 {
-// Address of the member server (login, circles, event pages, files). If the main domain moves to this site, change this one line, e.g. to https://app.aispacehub.ai/
-const APP='https://app.aispacehub.ai/';
-document.querySelectorAll('[data-app]').forEach(a=>a.href=APP+a.dataset.app);
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],R=document.documentElement;
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 // theme
