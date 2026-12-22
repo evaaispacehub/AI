@@ -1288,3 +1288,6 @@ html.light .nfig .noimg+.nov{background:none}.nfig .noimg+.nov *{color:#fff!impo
 html .log .row.poster[data-img]::before{background-size:cover!important;background-position:center,center 12%!important}
 .log .row.art .yr::after{content:'示意图';position:absolute;right:14px;top:14px;font:500 11px/1 Inter,'Noto Sans SC',sans-serif;color:#fff;background:rgba(4,8,20,.55);padding:6px 9px;border-radius:99px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.wrap.ptn{padding:34px 0 0;max-width:none}.ptn b{font-size:15px}.ptn p{display:flex;flex-wrap:wrap;gap:8px 22px;margin:10px 0 0;color:var(--mut);font-size:15px;line-height:1.7}
+.rx a[href]{white-space:nowrap}
