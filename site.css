@@ -1292,4 +1292,5 @@ html .log .row.poster[data-img]::before{background-size:cover!important;backgrou
 .wrap.ptn{padding:34px 0 0;max-width:none}.ptn b{font-size:15px}.ptn p{display:flex;flex-wrap:wrap;gap:8px 22px;margin:10px 0 0;color:var(--mut);font-size:15px;line-height:1.7}
 .rx a[href]{white-space:nowrap}
 
+.cr{display:block;margin-top:6px;font-size:13px;color:var(--mut)}
 .orbit .sun img{width:56%;height:56%;object-fit:contain}.orbit .node small{letter-spacing:.02em;font-size:11px}
