@@ -3,7 +3,7 @@
 const ENDPOINT=window.SIGNUP_ENDPOINT??'https://app.aispacehub.ai/api/contact';
 const MAIL='service@aispacehub.ai';
 // WhatsApp 群邀请链接（https://chat.whatsapp.com/…）。填上以后，提交成功的画面会出现「加入 WhatsApp 群」。留空就不显示。
-const WHATSAPP=window.WHATSAPP_GROUP??'';
+const WHATSAPP=window.WHATSAPP_GROUP??'https://chat.whatsapp.com/J9wqGoSLHVKIJiDMMAfiGW';
 const L=(zh,en)=>/^en/i.test(document.documentElement.lang)?en:zh;
 const css=`
 .sg{font-family:inherit;line-height:1.6;color:#f3f7ff}.sg *{box-sizing:border-box}
