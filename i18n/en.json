@@ -1261,7 +1261,26 @@
 "汇聚投资机构、算法专家与数据隔离沙盒的跨境创新母港": "A cross-border home for innovation, bringing together investors, algorithm experts and data isolation sandboxes",
 "AI SPACEHUB 是立足新加坡的全球 AI 产业生态协同平台。我们深度连接前沿算法、实体产业场景、产业与创投资本及国际市场渠道，专注推动应用型 AI 技术的实体商业化落地与跨区域全球化拓展。": "AI SPACEHUB is a global AI ecosystem platform based in Singapore. We connect algorithms, real industry settings, industry and venture capital and international channels, and focus on turning applied AI into real business across regions.",
 "我们为实体企业提供定制化诊断服务，精准锁定高商业回报的流程痛点；设计交付私有化智能体（Agentic）工作流架构；部署符合多国数据合规监管的算力与数据沙盒，并在试点中持续评估实际效果。": "We offer a tailored diagnosis to find the process problems with the highest return, design and deliver private agentic workflows, and deploy compute and data sandboxes that meet data rules in several countries, and keep measuring the results during the pilot.",
-"我们对接新加坡、海湾地区（GCC）及亚洲的投资机构、产业资本与家族办公室，为他们筛选具备真实商业合同与跨境潜力的应用型 AI 项目。": "We work to connect investors, industry capital and family offices in Singapore, the Gulf (GCC) and across Asia with applied AI projects that have real commercial contracts and cross-border potential."
+"我们对接新加坡、海湾地区（GCC）及亚洲的投资机构、产业资本与家族办公室，为他们筛选具备真实商业合同与跨境潜力的应用型 AI 项目。": "We work to connect investors, industry capital and family offices in Singapore, the Gulf (GCC) and across Asia with applied AI projects that have real commercial contracts and cross-border potential.",
+"AI × Quant Lab 量化策略沙龙 · AI SPACEHUB": "AI × Quant Lab quant strategy salon · AI SPACEHUB",
+"AI 创业者与行业沙龙系列 · AI SPACEHUB": "AI Founders and Industry Salon series · AI SPACEHUB",
+"AI 时代投资逻辑大赛 2026 · AI SPACEHUB": "AI-Era Investment Thesis Challenge 2026 · AI SPACEHUB",
+"全球首届 AI 生态大会 新加坡站 · AI SPACEHUB": "Global AI Ecosystem Conference, Singapore · AI SPACEHUB",
+"创业、支付、合规与金融创新专题。探讨多模态智能 Agent 在多币种跨国清结算、穿透式反洗钱 (AML) 识别与新加坡 MAS 监管合规落地中的最新架构。": "A salon on startups, payments, compliance and financial innovation. We look at the latest architectures for multimodal agents in multi-currency cross-border settlement, look-through anti-money laundering (AML) checks and compliance with Singapore’s MAS rules.",
+"创业、艺术与多模态创作专题。聚焦视频生成大模型、跨文化 3D 艺术资产生成与数字 IP 商业化变现。邀请前沿数字艺术家与创业团队研讨。": "A salon on startups, art and multimodal creation. Topics include video generation models, cross-cultural 3D art assets and making money from digital IP, with leading digital artists and founding teams.",
+"创业、企业应用与实体产业落地专题。直面私有化知识库检索增强 (RAG)、制造供应链排产预测与降本增效真实数据。拒绝炒作，专注可交付工程实践。": "A salon on startups, enterprise applications and AI in real industries. Private knowledge bases with RAG, production scheduling and forecasting in manufacturing supply chains, and real data on savings. No hype, only engineering that can be delivered.",
+"创业孵化与资本对接专题。专为泛亚早期 AI 技术创业团队打造的高密度闭门路演与冷启动交流会，帮助初创项目链接天使资金、算力补贴与跨境双总部设立指导。": "A salon on incubation and capital. A focused, closed-door pitch and early-stage meetup for young AI teams across Asia, helping them reach angel funding, compute subsidies and guidance on setting up dual headquarters.",
+"以官方页面为准": "See the official page",
+"去官方页面报名": "Register on the official page",
+"咨询活动": "Ask about this event",
+"我要报名": "Register",
+"查看详情与报名": "Details and registration",
+"预登记": "Pre-register",
+"隔周六 · 14:00 - 17:30 SGT": "Every other Saturday · 14:00–17:30 SGT",
+"实体企业智能化落地专题": "Putting AI to work in traditional businesses",
+"数字艺术与创意生成专题": "Digital art and generative creation",
+"早期创业者与天使资本闭门交流": "Closed-door session for early-stage founders and angel investors",
+"跨境支付与风控合规专题": "Cross-border payments, risk and compliance"
 },
 "mail": {
 "对接需求": "Request to connect",
@@ -1276,6 +1295,10 @@
 "AI 应用与平台生态": "AI applications and platform",
 "投资与项目连接": "Investment and projects",
 "中东 · 迪拜 / 利雅得 节点对接": "Location enquiry: Middle East · Dubai / Riyadh",
-"新加坡 节点对接": "Location enquiry: Singapore"
+"新加坡 节点对接": "Location enquiry: Singapore",
+"咨询：AI 时代投资逻辑大赛 2026": "Enquiry: AI-Era Investment Thesis Challenge 2026",
+"报名：AI × Quant Lab 量化策略沙龙": "Registration: AI × Quant Lab quant strategy salon",
+"预登记：AI 创业者与行业沙龙系列": "Pre-registration: AI Founders and Industry Salon series",
+"预登记：全球首届 AI 生态大会 · 新加坡站": "Pre-registration: Global AI Ecosystem Conference · Singapore"
 }
 }

@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>AI Agent 上岗第二年：从跑通到跑深｜东京 · AI SPACEHUB</title>
+<meta name="description" content="2027 年 1 月 11 日，东京。企业和实务者带来 2026 年的真实案例、数据、成本和教训。免费参加。">
+<link rel="canonical" href="https://aispacehub.ai/tokyo/">
+<meta property="og:title" content="AI Agent 上岗第二年：从跑通到跑深｜东京">
+<meta property="og:description" content="2027 年 1 月 11 日 14:00–17:00，东京。免费参加，50–100 人。">
+<meta property="og:image" content="https://aispacehub.ai/a/tokyo.jpg">
+<link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/svg+xml" href="../a/logo.svg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#fff,#0b1430);
+  --ink:light-dark(#0b1430,#f3f6ff);
+  --soft:light-dark(#4a5474,#b4bfdf);
+  --line:light-dark(#0b1430,#5a6894);
+  --card:light-dark(#fff,#16214a);
+  --navy:#0b1430; --aqua:#9edcf0; --blue:#2f57ee; --pink:#ffc2dc; --lilac:#cfc4ff;
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.7 "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2{font-weight:900;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(44px,6.6vw,88px)}
+h2{font-size:clamp(34px,4.8vw,60px)}
+h3{font-size:22px;font-weight:900;line-height:1.35}
+.nb{white-space:nowrap}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1240px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
+.band{padding-block:clamp(72px,10vw,136px)}
+.lead{font-size:clamp(17px,1.6vw,20px);max-width:32em;margin-top:22px}
+.small{font-size:14px;line-height:1.6}
+
+/* 按钮 */
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 30px;border:0;border-radius:99px;background:var(--navy);color:#fff;font-weight:700;font-size:18px;text-decoration:none;cursor:pointer}
+.go:hover{background:#24336b}
+
+/* 顶栏 */
+header{position:sticky;top:0;z-index:5;background:var(--aqua);color:var(--navy)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:16px}
+header b,header .lang,header .go{flex:none}
+header .home{display:flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}
+header b{white-space:nowrap;font-weight:900;font-size:18px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+header .lang{margin-left:auto}
+header select{min-height:44px;padding:4px 10px;border:2px solid var(--navy);border-radius:99px;background:var(--aqua);color:var(--navy);font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}
+header .go{white-space:nowrap;min-height:44px;padding:6px 22px;font-size:16px}
+
+/* 各语言的字体和字号 */
+:lang(ja) body,:lang(ja) svg{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif}
+:lang(ja) :is(h1,h2,h3,p){word-break:auto-phrase}
+:lang(ja) h1{font-size:clamp(33px,5vw,66px)}
+:lang(ja) h2{font-size:clamp(29px,4vw,50px)}
+:lang(en) .trio button{font-size:clamp(20px,4vw,50px)}
+:lang(en) h1{font-size:clamp(42px,6vw,80px)}
+:lang(en) [data-t=name]{font-size:38px}
+:lang(ja) [data-t=name]{font-size:30px}
+:lang(en) [data-t=role]{font-size:18px}
+:lang(en) [data-t=stamp]{font-size:27px}
+@media(max-width:480px){header .wrap{gap:8px}header b{font-size:16px}header select{width:92px;padding-inline:8px 4px;font-size:16px}header .go{padding-inline:15px}}
+
+/* 首屏 */
+.hero{background:var(--aqua);color:var(--navy);overflow:clip}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:center;min-height:min(780px,calc(100vh - 68px))}
+.hero .copy{padding-block:40px 64px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 28px;margin:28px 0 30px;font-weight:700;font-size:18px}
+.badge{align-self:start;justify-self:center;width:min(100%,370px);transform-origin:50% -40px;animation:sway 5s ease-in-out infinite alternate}
+.badge svg{display:block;width:100%;height:auto}
+@keyframes sway{from{transform:rotate(-2.4deg)}to{transform:rotate(2.4deg)}}
+
+/* 成绩单 */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,6vw,88px);align-items:start}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:4px 18px;width:100%;padding:20px 6px;border:0;border-bottom:2px solid var(--line);background:none;text-align:left;cursor:pointer}
+.row:hover{background:light-dark(#eaf7fc,#16214a)}
+.row strong{font-size:clamp(28px,3.6vw,42px);font-weight:900;line-height:1.1;letter-spacing:-.02em;white-space:nowrap}
+.row small{grid-column:1/-1;font-size:15px;color:var(--soft)}
+.row[aria-pressed=true]{background:var(--pink);color:var(--navy)}
+.row[aria-pressed=true] small{color:var(--navy)}
+.say{position:relative;margin-top:30px;padding:20px 24px;border-radius:24px;background:var(--navy);color:#fff;min-height:104px}
+:root[data-theme=dark] .say{background:#26346b}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .say{background:#26346b}}
+.say::before{content:"";position:absolute;top:-12px;left:36px;border:solid transparent;border-width:0 13px 14px;border-bottom-color:inherit;border-bottom-color:var(--navy)}
+:root[data-theme=dark] .say::before{border-bottom-color:#26346b}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .say::before{border-bottom-color:#26346b}}
+.cost{display:flex;gap:4px;margin-top:16px;color:var(--navy);font-weight:700;font-size:15px;line-height:1.35}
+.cost span{padding:10px 12px;border-radius:10px;background:var(--aqua);flex:3}
+.cost span+span{background:var(--pink);flex:8}
+
+/* 去留 */
+#decide{background:var(--lilac);color:var(--navy);transition:background .3s}
+#decide[data-c=c1]{background:#ffd9a8}
+#decide[data-c=c2]{background:var(--pink)}
+#decide[data-c=c3]{background:var(--aqua)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:44px}
+.trio button{padding:4px;min-height:clamp(96px,13vw,168px);border:3px solid var(--navy);border-radius:26px;background:none;font-size:clamp(26px,4.6vw,58px);font-weight:900;line-height:1.1;cursor:pointer}
+.trio button:hover{background:#ffffff80}
+.trio button[aria-pressed=true]{background:var(--navy);color:#fff}
+.out{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px clamp(24px,5vw,72px);margin-top:36px;min-height:150px}
+.out p:first-child{font-size:clamp(22px,2.4vw,30px);font-weight:900;line-height:1.4}
+
+/* 当天 */
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:52px}
+.three h3{font-size:clamp(26px,2.6vw,34px);margin-bottom:10px}
+.three li{border-top:4px solid var(--line);padding-top:20px}
+
+/* 前情 */
+.past{background:var(--pink);color:var(--navy)}
+.years{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,6vw,88px)}
+.years h2{margin:8px 0 18px}
+.years time{font-weight:700}
+
+/* 报名 */
+#join{background:var(--blue);color:#fff}
+#join :focus-visible{outline-color:#fff}
+fieldset{border:0;margin:0 0 30px;padding:0}
+legend,.lab{display:block;padding:0;margin-bottom:12px;font-weight:700;font-size:19px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:46px;padding:6px 20px;border:2px solid #fff;border-radius:99px;font-weight:700}
+.chips input:checked+span{background:#fff;color:var(--navy)}
+.chips input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
+input:is([type=text],[type=email]){width:100%;min-height:54px;padding:10px 18px;border:2px solid #fff;border-radius:16px;background:#fff;color:var(--navy);font-size:17px}
+input::placeholder{color:#59637f}
+.mail{background:#fff;color:var(--navy);border-radius:26px;padding:clamp(22px,3vw,36px)}
+.mail>p{margin-bottom:20px}
+.mail input:not([type=checkbox]){border-color:var(--navy)}
+.mail [aria-invalid=true]{border-color:#b3261e!important;outline-color:#b3261e}
+.mail .go{width:100%}.mail .go:disabled{opacity:.6;cursor:wait}
+.hp{position:absolute;left:-9999px}
+.agree{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.6;cursor:pointer}.agree input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--navy)}
+.err{color:#b3261e;font-weight:700}.err:empty{display:none}.err a{color:inherit}
+#ok{max-width:720px}#ok h3{font-size:clamp(26px,3vw,38px);outline:0}#ok p{margin:12px 0 0;font-size:18px;overflow-wrap:anywhere}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+
+/* 问答 */
+.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(28px,6vw,88px);margin-top:48px}
+.qa h3{margin-bottom:6px}
+footer{background:var(--navy);color:#fff;padding-block:40px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+
+@media(max-width:820px){
+  .hero .wrap,.split,.years,.out{grid-template-columns:minmax(0,1fr)}
+  .hero .wrap{gap:0}
+  .hero .copy{padding-block:32px 28px}
+  .badge{width:min(74%,290px);margin-bottom:-70px}
+  .three,.qa{grid-template-columns:minmax(0,1fr)}
+  .trio{gap:8px}.trio button{border-radius:18px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap"><b><a class="home" href="../">AI SpaceHub</a></b><label class="lang"><span class="sr">语言 Language 言語</span><select id="lang"><option value="zh">中文</option><option value="en">English</option><option value="ja">日本語</option></select></label><a class="go cta" href="#join">报名</a></div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div class="copy">
+    <h1 data-t="h1">你的 Agent，<br><span class="nb">明年留不留？</span></h1>
+    <p class="lead" data-t="lead1">它已经上岗一年了。来听企业和实务者摊开 2026 年的真实案例、数据、成本和教训，再决定 2027 年该扩大、砍掉，还是跑深。</p>
+    <p class="facts"><span class="nb" data-t="date">2027 年 1 月 11 日（周一）</span><span class="nb">14:00–17:00</span><span class="nb" data-t="city">东京</span></p>
+    <a class="go cta" href="#join">免费报名</a>
+  </div>
+  <div class="badge">
+    <svg viewBox="0 0 370 600" role="img" aria-label="一张挂着的员工工牌：小满，客服 Agent，2026 年 1 月入职，盖着“去留待定”的章" font-family="Noto Sans SC,PingFang SC,sans-serif" fill="#0b1430">
+      <path d="M150-60 172 92h26L220-60" fill="none" stroke="#2f57ee" stroke-width="20"/>
+      <rect x="160" y="82" width="50" height="38" rx="9"/>
+      <rect x="12" y="108" width="346" height="470" rx="34" fill="#fff" stroke="#0b1430" stroke-width="6"/>
+      <rect x="148" y="128" width="74" height="16" rx="8"/>
+      <rect x="42" y="166" width="286" height="214" rx="22" fill="#ffc2dc"/>
+      <path d="M78 380c0-52 44-78 107-78s107 26 107 78z" fill="#2f57ee"/>
+      <rect x="107" y="196" width="156" height="126" rx="48" fill="#fff" stroke="#0b1430" stroke-width="6"/>
+      <circle cx="158" cy="252" r="11"/><circle cx="212" cy="252" r="11"/>
+      <path d="M168 282q17 13 34 0" fill="none" stroke="#0b1430" stroke-width="6" stroke-linecap="round"/>
+      <path d="M103 262v-12c0-92 164-92 164 0v12" fill="none" stroke="#0b1430" stroke-width="12"/>
+      <rect x="88" y="240" width="28" height="50" rx="14"/><rect x="254" y="240" width="28" height="50" rx="14"/>
+      <path d="M268 288q0 30-44 30" fill="none" stroke="#0b1430" stroke-width="6" stroke-linecap="round"/>
+      <text x="42" y="444" font-size="50" font-weight="900" data-t="name">小满</text>
+      <text x="42" y="484" font-size="22" font-weight="700" data-t="role">客服 Agent</text>
+      <text x="42" y="546" font-size="19" font-weight="500" data-t="since">2026 年 1 月入职</text>
+      <g transform="rotate(-11 262 484)" fill="#d3246f"><rect x="182" y="450" width="160" height="62" rx="12" fill="#fff" stroke="#d3246f" stroke-width="6"/><text x="262" y="493" font-size="31" font-weight="900" text-anchor="middle" data-t="stamp">去留待定</text></g>
+    </svg>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap split">
+  <div>
+    <h2 data-t="h2a">这份成绩单，<br><span class="nb">有一行没说实话。</span></h2>
+    <p class="lead" data-t="lead2">小满做了一年客服。四行数字，点出你觉得有问题的那一行。</p>
+    <p class="small" style="margin-top:20px;color:var(--soft)" data-t="note">小满是虚构的例子，数字只作演示。</p>
+  </div>
+  <div>
+    <div id="rows">
+      <button class="row" id="r1" aria-pressed="false"><span data-t="a1">全年回复</span><strong data-t="a2">12,400 条</strong><small data-t="a3">来自网店和官网</small></button>
+      <button class="row" id="r2" aria-pressed="false"><span data-t="b1">平均回复时间</span><strong data-t="b2">8 秒</strong><small data-t="b3">全天在线</small></button>
+      <button class="row" id="r3" aria-pressed="false"><span data-t="d1">每月成本</span><strong data-t="d2">3 万日元</strong><small data-t="d3">模型费用账单</small></button>
+      <button class="row" id="r4" aria-pressed="false"><span data-t="e1">转给同事处理</span><strong>31%</strong><small data-t="e3">顾客追问之后</small></button>
+    </div>
+    <div class="say" aria-live="polite"><p id="hint">老板看完说：“不错，明年再招一个。”先别急，你点一行看看。</p><div class="cost" id="cost" hidden><span data-t="k1">模型费<br>3 万</span><span data-t="k2">同事修改<br>8 万</span></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="decide"><div class="wrap">
+  <h2 data-t="h2b"><span class="nb">它每月其实要花</span> <span class="nb">11 万日元。</span><br>明年怎么办？</h2>
+  <div class="trio"><button id="c1" aria-pressed="false">扩大</button><button id="c2" aria-pressed="false">砍掉</button><button id="c3" aria-pressed="false">跑深</button></div>
+  <div class="out" aria-live="polite"><p id="o1">选一个，看看接下来要回答什么。</p><p id="o2" class="lead" style="margin:0">没有标准答案。先看手上的数据够不够做这个决定。</p></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2 data-t="h2c"><span class="nb">1 月 11 日，</span><span class="nb">讲真的案例。</span></h2>
+  <p class="lead" data-t="lead3">小满是编的。当天讲的是企业自己的 Agent，包括花了多少钱、哪里没做好。</p>
+  <ul class="three">
+    <li><h3 data-t="s1">分享</h3><p data-t="s1p">企业和实务者讲 2026 年的真实案例，把数据、成本和教训一起拿出来。</p></li>
+    <li><h3 data-t="s2">圆桌讨论</h3><p data-t="s2p">同一个问题，几个人一起答：2027 年该扩大、砍掉，还是跑深？</p></li>
+    <li><h3 data-t="s3">自由交流</h3><p data-t="s3p">带上你自己的那个 Agent，找做过类似事情的人聊。</p></li>
+  </ul>
+</div></section>
+
+<section class="band past"><div class="wrap years">
+  <div><time datetime="2026-12-20" data-t="t1">2026 年 12 月 20 日，吉隆坡</time><h2 data-t="y1">第一年，<br>问它上岗了吗。</h2><p data-t="y1p">我们办了 AI Agent 年终述职大赛。每个 Agent 上台 3 分钟，现场完成演示任务，由观众投票。</p></div>
+  <div><time datetime="2027-01-11" data-t="t2">2027 年 1 月 11 日，东京</time><h2 data-t="y2">第二年，<br>问它值不值。</h2><p data-t="y2p">能跑起来已经不够了。这一次把账摊开，看哪些值得继续投入，哪些应该停下来。</p></div>
+</div></section>
+
+<section class="band" id="join"><div class="wrap">
+  <h2 id="joinh" data-t="h2d"><span class="nb">现在，</span><span class="nb">换成你的 Agent。</span></h2>
+  <p class="lead" style="margin-bottom:48px" data-t="lead4">填好提交就行。你的问题也会一起带给我们。</p>
+  <form id="form" class="split" novalidate>
+    <div>
+      <fieldset><legend data-t="l1">它做什么工作？</legend><div class="chips" id="jobs"></div></fieldset>
+      <fieldset><legend data-t="l2">明年你想怎么办？</legend><div class="chips" id="plans"></div></fieldset>
+      <p><label class="lab" for="ask" data-t="l3">你最想问的一个问题</label><input type="text" id="ask" maxlength="120"></p>
+    </div>
+    <div class="mail">
+      <p><label class="lab" for="who" data-t="l4">姓名</label><input type="text" id="who" maxlength="80" autocomplete="name" required></p>
+      <p><label class="lab" for="email" data-t="l5">邮箱</label><input type="email" id="email" maxlength="160" autocomplete="email" required aria-describedby="emailp"><span class="small" id="emailp" data-t="l5p">报名成功的邮件会发到这里。</span></p>
+      <p><label class="lab" for="org" data-t="l6">公司与职位（选填）</label><input type="text" id="org" maxlength="160" autocomplete="organization"></p>
+      <p class="hp" aria-hidden="true"><input type="text" id="website" tabindex="-1" autocomplete="off"></p>
+      <p><label class="agree"><input type="checkbox" id="agree" required><span data-t="agree">同意 AI SpaceHub 保存以上信息，用于这次报名并与我联系。</span></label></p>
+      <p class="err" id="err" role="alert"></p>
+      <button class="go" id="send" data-t="send">提交报名</button>
+    </div>
+  </form>
+  <div class="mail" id="ok" hidden><h3 tabindex="-1" data-t="ok">报名已提交</h3><p id="okp"></p></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2 data-t="h2e">来之前，你可能想问</h2>
+  <div class="qa">
+    <div><h3 data-t="q1">要付费吗？</h3><p data-t="q1p">不用，免费参加。</p></div>
+    <div><h3 data-t="q2">具体在东京哪里？</h3><p data-t="q2p">场地还在确认，报名后会通知你。</p></div>
+    <div><h3 data-t="q3">会有多少人？</h3><p data-t="q3p">50 到 100 人。</p></div>
+    <div><h3 data-t="q4">谁主办？</h3><p data-t="q4p">AI SpaceHub，2026 年 6 月从新加坡乌节路起步的 AI 生态平台。这是东京圈的第一场活动。</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span data-t="foot">AI Agent 上岗第二年：从跑通到跑深｜东京</span><span><a href="mailto:service@aispacehub.ai">service@aispacehub.ai</a>　<a href="https://aispacehub.ai/">aispacehub.ai</a></span></div></footer>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const press = (list, on) => list.forEach(b => b.setAttribute('aria-pressed', b === on));
+  const texts = [...document.querySelectorAll('[data-t]')];
+
+  // 页面文字：中文写在上面的 HTML 里，英文和日文在这里
+  const page = {
+    zh: Object.fromEntries(texts.map(e => [e.dataset.t, e.innerHTML])),
+    en: {
+      "h1": "Keep your agent <br>next year?",
+      "lead1": "It has been at work for a year. Hear companies and practitioners share real cases, data, costs and lessons from 2026, then decide: scale it, cut it, or go deeper in 2027.",
+      "date": "Monday, 11 January 2027",
+      "city": "Tokyo",
+      "name": "Xiaoman",
+      "role": "Support agent",
+      "since": "Joined January 2026",
+      "stamp": "Undecided",
+      "h2a": "One line in this review isn’t telling the truth.",
+      "lead2": "Xiaoman has spent a year in customer support. Tap the line you think is wrong.",
+      "note": "Xiaoman is a made-up example, and so are the numbers.",
+      "a1": "Replies this year",
+      "a2": "12,400",
+      "a3": "From the online shop and website",
+      "b1": "Average reply time",
+      "b2": "8 sec",
+      "b3": "Online all day",
+      "d1": "Monthly cost",
+      "d2": "¥30,000",
+      "d3": "From the AI model bill",
+      "e1": "Passed to a person",
+      "e3": "After a follow-up question",
+      "k1": "AI model<br>¥30,000",
+      "k2": "Staff corrections<br>¥80,000",
+      "h2b": "It really costs ¥110,000 a month. <br>What now?",
+      "h2c": "On 11 January, the cases are real.",
+      "lead3": "Xiaoman is made up. On the day, companies talk about their own agents, including what they cost and what went wrong.",
+      "s1": "Talks",
+      "s1p": "Companies and practitioners share real cases from 2026, with the data, costs and lessons.",
+      "s2": "Roundtable",
+      "s2p": "One question for everyone: in 2027, scale it, cut it, or go deeper?",
+      "s3": "Open networking",
+      "s3p": "Bring your own agent’s story and compare notes with people doing similar work.",
+      "t1": "20 December 2026, Kuala Lumpur",
+      "y1": "Year one: is it working yet?",
+      "y1p": "We held Agents on Review, a year-end contest for AI agents. Each agent had 3 minutes on stage for a live demo task, and the audience voted.",
+      "t2": "11 January 2027, Tokyo",
+      "y2": "Year two: is it worth it?",
+      "y2p": "Running is no longer enough. This time we open the books and look at what deserves more investment and what should stop.",
+      "h2d": "Now, your agent.",
+      "lead4": "Fill this in to register. Your question goes to the hosts.",
+      "l1": "What does it do?",
+      "l2": "What is your plan for next year?",
+      "l3": "The one question you most want to ask",
+      "l5": "Email",
+      "l5p": "Your confirmation email goes here.",
+      "l6": "Company and role (optional)",
+      "agree": "I agree that AI SpaceHub may keep these details for this registration and contact me.",
+      "ok": "Registration received",
+      "l4": "Name",
+      "send": "Register",
+      "h2e": "Before you come",
+      "q1": "Is there a fee?",
+      "q1p": "No, it is free.",
+      "q2": "Where in Tokyo is it?",
+      "q2p": "The venue is being confirmed. We will tell you after you register.",
+      "q3": "How many people will be there?",
+      "q3p": "50 to 100.",
+      "q4": "Who is hosting?",
+      "q4p": "AI SpaceHub, an AI ecosystem platform that started on Orchard Road, Singapore, in June 2026. This is the first event of our Tokyo circle.",
+      "foot": "AI Agents, Year Two: From Running to Going Deep | Tokyo"
+    },
+    ja: {
+      "h1": "AIエージェント、<br>来年も続けますか？",
+      "lead1": "働き始めて1年。企業と実務者が、2026年の実例、データ、コスト、教訓を持ち寄ります。2027年は広げるか、やめるか、深めるか。一緒に考えましょう。",
+      "date": "2027年1月11日（月）",
+      "city": "東京",
+      "name": "シャオマン",
+      "role": "接客AI",
+      "since": "2026年1月入社",
+      "stamp": "継続未定",
+      "h2a": "この成績表には、<br>正しくない行がひとつ。",
+      "lead2": "シャオマンは1年間、顧客対応をしてきました。おかしいと思う行を押してください。",
+      "note": "シャオマンは架空の例です。数字も説明用です。",
+      "a1": "年間の返信数",
+      "a2": "12,400件",
+      "a3": "ネットショップと公式サイトから",
+      "b1": "平均返信時間",
+      "b2": "8秒",
+      "b3": "24時間対応",
+      "d1": "毎月のコスト",
+      "d2": "3万円",
+      "d3": "AIモデル利用料の請求額",
+      "e1": "担当者への引き継ぎ",
+      "e3": "お客様からの追加質問の後",
+      "k1": "モデル<br>3万円",
+      "k2": "担当者による修正<br>8万円",
+      "h2b": "本当のコストは<br>毎月11万円。<br>来年、どうしますか？",
+      "h2c": "1月11日は、<br>本物の事例を。",
+      "lead3": "シャオマンは架空の例です。当日は、企業が自社のAIエージェントについて、かかった費用やうまくいかなかった点も含めて話します。",
+      "s1": "事例紹介",
+      "s1p": "企業と実務者が2026年の実例を、データ、コスト、教訓とあわせて紹介します。",
+      "s2": "パネルディスカッション",
+      "s2p": "同じ問いに、それぞれの立場から答えます。2027年は広げるか、やめるか、深めるか。",
+      "s3": "交流",
+      "s3p": "ご自身のAIエージェントの話を持ち寄り、似た取り組みをしている人と話しましょう。",
+      "t1": "2026年12月20日、クアラルンプール",
+      "y1": "1年目は、<br>「働いているか」。",
+      "y1p": "AIエージェントの年末コンテスト「Agents on Review」を開催しました。持ち時間は3分。その場で課題を実演し、観客が投票しました。",
+      "t2": "2027年1月11日、東京",
+      "y2": "2年目は、<br>「費用に見合うか」。",
+      "y2p": "動くだけでは、もう足りません。今回はコストを開示し、投資を続けるものと、やめるものを考えます。",
+      "h2d": "次は、<br>あなたの番です。",
+      "lead4": "フォームに記入してお申し込みください。ご質問も主催者に届きます。",
+      "l1": "どんな仕事をしていますか？",
+      "l2": "来年はどうしたいですか？",
+      "l3": "いちばん聞きたいこと",
+      "l5": "メールアドレス",
+      "l5p": "参加確定のメールをこちらにお送りします。",
+      "l6": "会社名・役職（任意）",
+      "agree": "AI SpaceHubが上記の情報を保存し、今回の申し込みと連絡に使うことに同意します。",
+      "ok": "お申し込みを受け付けました",
+      "l4": "お名前",
+      "send": "申し込む",
+      "h2e": "よくあるご質問",
+      "q1": "参加費はかかりますか？",
+      "q1p": "無料です。",
+      "q2": "会場はどこですか？",
+      "q2p": "現在確認中です。お申し込み後にお知らせします。",
+      "q3": "何人くらい参加しますか？",
+      "q3p": "50〜100人の予定です。",
+      "q4": "主催者は？",
+      "q4p": "AI SpaceHubです。2026年6月にシンガポールのオーチャード・ロードで始まった、AIエコシステムのプラットフォームです。東京コミュニティでは初めてのイベントです。",
+      "foot": "AIエージェント2年目：動くから、深めるへ｜東京"
+    }
+  };
+
+  // 会随点击变化的文字
+  const ui = {
+    zh: {
+      title: 'AI Agent 上岗第二年', top: '报名', cta: '免费报名', over: '已结束，看其他活动',
+      badge: '一张挂着的员工工牌：小满，客服 Agent，2026 年 1 月入职，盖着“去留待定”的章',
+      hint: '老板看完说：“不错，明年再招一个。”先别急，你点一行看看。',
+      hints: ['这一行是工作量。做得多，不等于做得值。再看看别的。', '回得快是真的。可是回完之后，谁在检查？再看看别的。', '就是这行。账单只算了模型费。同事每月还要花 40 小时改它的回答，按每小时 2,000 日元算，是 8 万日元。', '很接近了。转给同事的那 31%，时间算进成本了吗？'],
+      picks: ['扩大', '砍掉', '跑深'],
+      start: ['选一个，看看接下来要回答什么。', '没有标准答案。先看手上的数据够不够做这个决定。'],
+      ends: [['让小满再多接两个部门的活。', '先回答：工作量翻倍，同事修改回答的时间会不会也翻倍？新部门的回答由谁检查？'], ['一月底，小满下岗。', '先回答：这 12,400 条回复明年谁来接？它整理好的问答资料，留给谁用？'], ['只留它最拿手的一件事，做到不用人改。', '先回答：哪一件最值得做深？同事修改的时间从 40 小时降到多少，才算做好了？']],
+      jobs: ['客服', '销售获客', '内容文案', '内部流程', '其他', '还没有 Agent'], unsure: '还没想好',
+      ask: '例如：怎么算清楚人工修改的成本？',
+      subj: '报名：1 月 11 日东京 AI Agent 上岗第二年',
+      sending: '正在提交…', okp: '我们确认后，会把报名成功的邮件发到 {}。场地定了也会告诉你。', e1: '请填写姓名。', e2: '请填写正确的邮箱，例如 name@company.com。', e3: '请先勾选同意，我们才能保存并联系你。', fail: '没有提交成功，你填的内容还在。请再试一次，或', alt: '改用邮件报名'
+    },
+    en: {
+      title: 'AI Agents, Year Two', top: 'Register', cta: 'Register for free', over: 'Ended. See other events',
+      badge: 'A hanging staff badge: Xiaoman, support agent, joined January 2026, stamped Undecided',
+      hint: 'The boss says, “Not bad. Let’s get another one.” Not so fast. Tap a line.',
+      hints: ['That is workload. Doing a lot is not the same as being worth it. Try another line.', 'The speed is real. But who checks the replies afterwards? Try another line.', 'That’s the one. The bill only covers the AI model. Staff also spend 40 hours a month correcting its replies. At ¥2,000 an hour, that is ¥80,000.', 'Very close. Is the time spent on that 31% counted in the cost?'],
+      picks: ['Scale it', 'Cut it', 'Go deeper'],
+      start: ['Pick one to see what you need to answer next.', 'There is no right answer. First check whether you have enough data to decide.'],
+      ends: [['Give Xiaoman work from two more departments.', 'Answer first: if the work doubles, does the correction time double too? Who checks replies for the new departments?'], ['Xiaoman leaves at the end of January.', 'Answer first: who takes over those 12,400 replies next year? Who gets the question-and-answer library it built?'], ['Keep only what it does best, until nobody has to correct it.', 'Answer first: which task is most worth going deeper on? How far below 40 hours must corrections fall to count as success?']],
+      jobs: ['Customer support', 'Sales', 'Content', 'Internal workflow', 'Other', 'No agent yet'], unsure: 'Not sure yet',
+      ask: 'e.g. How do we count the cost of human corrections?',
+      subj: 'Registration: AI Agents, Year Two, Tokyo, 11 January',
+      sending: 'Sending…', okp: 'Once we confirm your place, we will email {}. We will also tell you when the venue is set.', e1: 'Please enter your name.', e2: 'Please enter a valid email, such as name@company.com.', e3: 'Please tick the box so we can keep your details and contact you.', fail: 'That did not go through. Your details are still here. Try again, or ', alt: 'register by email'
+    },
+    ja: {
+      title: 'AIエージェント2年目', top: '申し込む', cta: '無料で申し込む', over: '終了しました。他のイベントを見る',
+      badge: '吊り下げられた社員証。シャオマン、接客AI、2026年1月入社。「継続未定」のスタンプが押されている',
+      hint: '上司は「いいね。来年はもう1体増やそう」と言っています。その前に、行をひとつ押してみてください。',
+      hints: ['これは仕事の量です。多くこなしても、費用に見合うとは限りません。ほかの行も見てみましょう。', '返信が速いのは事実です。では、その内容は誰が確認していますか？ほかの行も見てみましょう。', 'この行です。請求額に入っているのはモデル利用料だけ。担当者が毎月40時間かけて回答を直しています。時給2,000円なら8万円です。', '惜しいです。引き継いだ31%の対応時間は、コストに入っていますか？'],
+      picks: ['広げる', 'やめる', '深める'],
+      start: ['ひとつ選ぶと、次に考えるべきことがわかります。', '正解はありません。まず、判断できるだけのデータがあるかを確かめましょう。'],
+      ends: [['シャオマンに、あと2部署の仕事も任せる。', '先に考えること：仕事が2倍になれば、修正の時間も2倍になりませんか？新しい部署の回答は誰が確認しますか？'], ['シャオマンは1月末で終了。', '先に考えること：12,400件の返信は、来年誰が担当しますか？蓄積した質問と回答は、誰が引き継ぎますか？'], ['いちばん得意な仕事に絞り、人が直さなくて済むまで磨く。', '先に考えること：いちばん深める価値がある仕事はどれですか？40時間の修正が何時間まで減れば成功ですか？']],
+      jobs: ['顧客対応', '営業', 'コンテンツ制作', '社内業務', 'その他', 'まだ使っていない'], unsure: 'まだ決めていない',
+      ask: '例：人が修正するコストはどう計算しますか？',
+      subj: '参加申し込み：1月11日 東京 AIエージェント2年目',
+      sending: '送信中…', okp: '参加が確定しましたら、{} にメールでお知らせします。会場が決まりましたら、あわせてご連絡します。', e1: 'お名前を入力してください。', e2: '正しいメールアドレスを入力してください（例：name@company.com）。', e3: '情報の保存と連絡に同意のうえ、チェックを入れてください。', fail: '送信できませんでした。入力内容は残っています。もう一度お試しいただくか、', alt: 'メールで申し込む'
+    }
+  };
+
+  let lang = 'zh', row = -1, pick = -1;
+  const rows = [...document.querySelectorAll('.row')], picks = [...document.querySelectorAll('.trio button')];
+  const over = Date.now() > Date.UTC(2027, 0, 11, 8, 0); // 东京时间 1 月 11 日 17:00
+
+  function showRow() {
+    press(rows, rows[row]);
+    $('hint').textContent = row < 0 ? ui[lang].hint : ui[lang].hints[row];
+    $('cost').hidden = row !== 2;
+  }
+  function showPick() {
+    press(picks, picks[pick]);
+    $('decide').dataset.c = pick < 0 ? '' : picks[pick].id;
+    [$('o1').textContent, $('o2').textContent] = pick < 0 ? ui[lang].start : ui[lang].ends[pick];
+  }
+  rows.forEach((b, i) => b.addEventListener('click', () => { row = i; showRow(); }));
+  picks.forEach((b, i) => b.addEventListener('click', () => { pick = i; showPick(); }));
+
+  // 报名
+  const chosen = n => [...document.querySelectorAll(`input[name=${n}]`)].findIndex(e => e.checked);
+  function chips(box, name, list) {
+    if (!$(box).children.length) $(box).innerHTML = list.map((t, i) => `<label><input type="radio" name="${name}" id="${name}${i}"><span></span></label>`).join('');
+    $(box).querySelectorAll('span').forEach((e, i) => e.textContent = list[i]);
+  }
+  let sent = '', id = 'tokyo' + (crypto.randomUUID ? crypto.randomUUID().replace(/-/g, '') : Date.now().toString(36) + Math.random().toString(36).slice(2));
+  function note() { // 用中文写给后台看
+    const job = chosen('job'), plan = chosen('plan'), ask = $('ask').value.trim(), z = ui.zh;
+    return [job >= 0 && 'Agent 做什么：' + z.jobs[job], plan >= 0 && '明年打算：' + [...z.picks, z.unsure][plan], ask && '最想问：' + ask].filter(Boolean).join('\n');
+  }
+  const fields = ['who', 'email', 'agree'];
+  const bad = (n, m) => { $('err').textContent = m; $(n).setAttribute('aria-invalid', 'true'); $(n).focus(); };
+  $('form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const u = ui[lang], b = $('send'); if (b.disabled) return;
+    $('err').textContent = ''; fields.forEach(n => $(n).removeAttribute('aria-invalid'));
+    const name = $('who').value.trim(), email = $('email').value.trim();
+    if (!name) return bad('who', u.e1);
+    if (!email || !$('email').validity.valid || !/\.[^.@\s]+$/.test(email)) return bad('email', u.e2);
+    if (!$('agree').checked) return bad('agree', u.e3);
+    b.disabled = true; b.textContent = u.sending;
+    const c = new AbortController(), t = setTimeout(() => c.abort(), 20000);
+    try {
+      const r = await fetch(window.SIGNUP_ENDPOINT || 'https://app.aispacehub.ai/api/contact', { method: 'POST', signal: c.signal, body: JSON.stringify({
+        id, name, email, company: $('org').value.trim(), message: note(), consent: 'on', website: $('website').value,
+        topic: ui.zh.subj, event: 'tokyo-2027', kind: '报名', lang, page: location.origin + location.pathname }) });
+      const j = await r.json(); if (!r.ok || !j.ok) throw 0;
+      sent = email; $('form').hidden = true; $('ok').hidden = false; $('okp').textContent = ui[lang].okp.replace('{}', sent); $('ok').querySelector('h3').focus();
+    } catch {
+      const v = ui[lang], a = document.createElement('a'); a.textContent = v.alt;
+      a.href = 'mailto:service@aispacehub.ai?subject=' + encodeURIComponent(v.subj) + '&body=' + encodeURIComponent([name, $('org').value.trim(), note()].filter(Boolean).join('\n').replace(/\n/g, '\r\n'));
+      $('err').replaceChildren(v.fail, a, lang === 'en' ? '.' : '。');
+    } finally { clearTimeout(t); b.disabled = false; b.textContent = page[lang].send; }
+  });
+
+  // 换语言
+  function setLang(to) {
+    lang = ui[to] ? to : 'zh';
+    const u = ui[lang];
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
+    document.title = u.title;
+    $('lang').value = lang;
+    texts.forEach(e => e.innerHTML = page[lang][e.dataset.t]);
+    document.querySelectorAll('.cta').forEach((a, i) => {
+      a.textContent = over ? u.over : i ? u.cta : u.top;
+      if (over) a.href = (lang === 'zh' ? '../' : '../en/') + '#eva';
+    });
+    document.querySelector('.badge svg').setAttribute('aria-label', u.badge);
+    picks.forEach((b, i) => b.textContent = u.picks[i]);
+    chips('jobs', 'job', u.jobs);
+    chips('plans', 'plan', [...u.picks, u.unsure]);
+    $('ask').placeholder = u.ask;
+    $('err').textContent = ''; if (sent) $('okp').textContent = u.okp.replace('{}', sent);
+    document.querySelector('.home').href = lang === 'zh' ? '../' : '../en/';
+    showRow(); showPick();
+  }
+  const fromHash = () => { const h = location.hash.slice(1); if (ui[h]) setLang(h); };
+  $('lang').addEventListener('change', e => {
+    setLang(e.target.value);
+    try { localStorage.setItem('lang', lang); } catch {}
+    history.replaceState(null, '', '#' + lang);
+  });
+  addEventListener('hashchange', fromHash);
+
+  // 先看链接（#zh #en #ja），再看上次的选择，最后看浏览器语言
+  let saved = null;
+  try { saved = localStorage.getItem('lang'); } catch {}
+  const mine = (navigator.language || '').slice(0, 2);
+  setLang(ui[location.hash.slice(1)] ? location.hash.slice(1) : ui[saved] ? saved : ui[mine] ? mine : 'en');
+  if (over) $('join').hidden = true;
+}
+</script>
+</body>
+</html>

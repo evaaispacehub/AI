@@ -1,6 +1,6 @@
 import re
 from urllib.parse import unquote
-PAGES=['index.html','interviews/index.html','go-summit/index.html','eva/index.html']
+PAGES=['index.html','interviews/index.html','go-summit/index.html','eva/index.html']+['events/%s/index.html'%x for x in('quant-lab','ai-summit','investment-2026','salons')]
 ZH=re.compile('[\u3400-\u9fff]')
 TOK=re.compile(r'(<!--.*?-->|<(script|style)\b.*?</\2>|<[^>]*>)',re.S)
 ATTR=re.compile(r'([\w:-]+)="([^"]*)"')

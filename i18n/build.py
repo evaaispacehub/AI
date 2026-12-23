@@ -5,10 +5,13 @@ import json,os,re,sys
 from urllib.parse import quote
 sys.path.insert(0,os.path.dirname(__file__))
 from common import *
+import events
+SLUGS=events.make()          # event detail pages come from the list in index.html
 J=json.load(open('i18n/en.json'));D,M=J['text'],J['mail'];miss=[]
 B='https://aispacehub.ai/'
 OUT={'index.html':('en/index.html','../','',''),'interviews/index.html':('en/interviews/index.html','../../interviews/','interviews/','../en/interviews/'),
 'go-summit/index.html':('en/go-summit/index.html','../../go-summit/','go-summit/','../en/go-summit/'),'eva/index.html':('eva/en/index.html','../','eva/','en/')}
+for x in SLUGS: OUT[f'events/{x}/index.html']=(f'en/events/{x}/index.html',f'../../../events/{x}/',f'events/{x}/',f'../../en/events/{x}/')
 def tr(z):
     k=z.strip()
     if not ZH.search(k): return re.sub('[；、，] ?(?=\\S)',lambda m:'; ' if m[0][0]=='；' else ', ',z).replace('。','.')
@@ -23,13 +26,14 @@ def mail(z):
     if m and m[1] in D: return 'Location enquiry: '+D[m[1]]
     miss.append('[mail] '+z);return z
 def url(v,up,page):
+    v=v.replace('tokyo/#zh','tokyo/#en')            # one page, three languages
     if v.startswith('mailto:') and '?subject=' in v:
         a,b=v.split('?subject=',1);return a+'?subject='+quote(mail(unquote(b)))
     if v.startswith('https://eva.aispacehub.ai/'): return 'https://eva.aispacehub.ai/en/' if v.endswith('.ai/') else v
-    m=re.match(re.escape(B)+r'(?!eva/)((?:[\w-]+/)?(?:#.*)?)$',v)
+    m=re.match(re.escape(B)+r'(?!eva/|tokyo/)((?:[\w-]+/)?(?:#.*)?)$',v)
     if m: return B+'en/'+m[1]
     if not v or re.match(r'(https?:|mailto:|tel:|data:|#|/)',v): return v
-    if re.match(r'(\.\./)?((interviews|go-summit)/)?(#.*)?$',v): return v      # page links stay on the English side
+    if re.match(r'(\.\./){0,2}((interviews|go-summit|events/[\w-]+)/)?(#.*)?$',v): return v      # page links stay on the English side
     if v in('app.js','globe.js','eva.js'): return v                             # English copies
     return os.path.normpath(up+v)
 def tag(t,up,page):
@@ -41,6 +45,7 @@ def tag(t,up,page):
     def f(m):
         a,v=m[1],m[2]
         if a in SHOW: v=tr(v)
+        elif a=='data-signup': v=mail(v)
         elif a in('href','src','poster'): v=url(v,up,page)
         elif a=='style': v=re.sub(r"url\((['\"]?|&quot;)(?!data:|https?:|#|/|&)([^)'\"]+)",lambda k:'url('+k[1]+up+k[2],v)
         return a+'="'+v+'"'
@@ -78,7 +83,7 @@ def head(s,p,en):
     return s
 def switch(s,p,en):
     s=re.sub(r'<a class="lang"[^>]*>.*?</a>','',s)
-    to={'index.html':('en/','../'),'interviews/index.html':('../en/interviews/','../../interviews/'),'go-summit/index.html':('../en/go-summit/','../../go-summit/'),'eva/index.html':('en/','../')}[p][en]
+    to=(OUT[p][3],'../../../'+OUT[p][2])[en] if p.startswith('events/') else {'index.html':('en/','../'),'interviews/index.html':('../en/interviews/','../../interviews/'),'go-summit/index.html':('../en/go-summit/','../../go-summit/'),'eva/index.html':('en/','../')}[p][en]
     a=f'<a class="lang" href="{to}" lang="{"zh-CN" if en else "en"}" hreflang="{"zh-CN" if en else "en"}">{"中文" if en else "EN"}</a>'
     if p=='index.html': return once(s,'<button aria-label="'+('Switch' if en else '切换'),a+'<button aria-label="'+('Switch' if en else '切换'))
     if p=='eva/index.html': return once(s,'</nav></header>',a+'</nav></header>')
