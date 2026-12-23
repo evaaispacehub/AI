@@ -1,0 +1,104 @@
+@area global || 全球市场加速拓展 || Global market expansion
+
+=== easy-global
+@title Easy Global 全球出海中枢 || Easy Global expansion hub
+@kind 服务内容 || Service
+@img a/global_gateway_asia_1791078726321.jpg
+@lead 准备出海时，公司设立、客户验证、渠道和本地团队往往分给不同的人。Easy Global 把它们放进一张计划表。 || Company setup, customer validation, channels and local staff are often handled by different people. Easy Global puts them in one plan.
+## 适合谁 || Who it is for
+- 产品在本国已有付费客户，准备进入东南亚 || You have paying customers at home and want to enter Southeast Asia
+- 收到海外询盘，但不知道该先去哪个国家 || You get enquiries from abroad and are not sure which country to enter first
+- 已经在新加坡设立公司，还没有本地客户 || You have a Singapore company and no local customers yet
+## 五个阶段 || Five stages
+1. 市场判断 :: 比较两到三个市场的需求、竞争、准入和成本，选出第一站。 || Choose the market :: We compare demand, competition, entry rules and cost in two or three markets and pick the first.
+2. 客户验证 :: 约见目标客户，确认他们愿不愿意试、愿不愿意付费。 || Validate with customers :: We meet target customers and learn whether they will try it and pay for it.
+3. 落地准备 :: 公司、账户、合同、数据和用工，列出顺序和负责人。 || Prepare to land :: Company, bank account, contracts, data and hiring, in order, each with an owner.
+4. 本地化 :: 语言、价格、支付、客服和案例，按当地习惯重做。 || Localise :: Rework language, pricing, payment, support and case studies for local habits.
+5. 首批成交 :: 和渠道伙伴一起推进试点和签约。 || First deals :: Move pilots and contracts forward with channel partners.
+## 你会拿到什么 || What you get
+| 交付 :: 内容 || Deliverable :: What is in it
+| 市场进入判断 :: 推荐的第一站、理由、主要风险 || Market entry view :: The recommended first market, the reasons and the main risks
+| 客户访谈记录 :: 谁见过、说了什么、下一步是什么 || Customer interview notes :: Who we met, what they said and what comes next
+| 落地清单 :: 每件事的时间、负责人和需要的专业机构 || Landing checklist :: Timing, owner and the professional adviser needed for each item
+| 伙伴名单 :: 适合你的渠道、实施方和活动 || Partner list :: Channels, implementers and events that suit you
+## 常见的弯路 || Common mistakes
+- 先注册公司，再找客户 || Registering a company before finding customers
+- 把国内的价格和话术直接翻译过来 || Translating your home prices and sales pitch word for word
+- 等产品上线才开始找本地售前。最好提前 3 到 6 个月 || Waiting for launch to look for local presales. Start three to six months earlier
+@link business/global/singapore-dual-hq/ || 新加坡双总部与合规落地 || Singapore dual headquarters
+@link business/global/asia-channels/ || 泛亚本地渠道与生态对接 || Local channels across Asia
+
+=== ai-gtm
+@title Global AI GTM 全球渠道网络 || Global AI GTM channel network
+@kind 服务内容 || Service
+@img a/story_network_bg.jpg
+@lead 给 AI 产品找到会卖、会装、会服务的本地伙伴。 || Find local partners who can sell, install and support your AI product.
+## 四类伙伴 || Four kinds of partner
+| 伙伴 :: 适合的产品 :: 他们最关心什么 || Partner :: Suits products that :: What they care about
+| 系统集成商 :: 需要接入客户系统 :: 接口、文档、项目利润 || System integrators :: Connect to customer systems :: Interfaces, documentation, project margin
+| 软件代理商 :: 按账号收费、上手快 :: 续费分成、线索归属 || Software resellers :: Are sold per seat and quick to start :: Renewal share, who owns the lead
+| 行业顾问 :: 解决一个行业的具体问题 :: 案例、口碑、咨询空间 || Industry consultants :: Solve one industry’s problem :: Case studies, reputation, room for advice
+| 社群与活动 :: 面向开发者或创业者 :: 内容质量、参与感 || Communities and events :: Serve developers or founders :: Good content and taking part
+## 怎么推进 || How we work
+1. 看产品 :: 弄清楚谁付费、多久上手、要不要实施。 || Understand the product :: Who pays, how long it takes to start and whether it needs implementation.
+2. 写伙伴画像 :: 说清楚找谁、不找谁。 || Describe the partner :: Who we look for and who we do not.
+3. 准备伙伴资料 :: 一页介绍、演示、报价规则和常见问题。 || Prepare partner material :: A one-page brief, a demo, price rules and common questions.
+4. 约见与试单 :: 每个市场先做一到两家，跑通第一单。 || Meet and trial :: Start with one or two partners per market and close a first deal.
+5. 复盘 :: 看线索、成交和客户使用，决定加人还是换人。 || Review :: Look at leads, deals and usage, then add or change partners.
+## 签约前要谈清楚 || Agree before you sign
+- 线索归谁，保护多久 || Who owns a lead and for how long
+- 谁做第一层客服，多久回复 || Who gives first-line support and how fast
+- 折扣权限和付款周期 || Who may give discounts and when payment is due
+- 客户数据放在哪里，合作结束后怎么处理 || Where customer data is kept and what happens when the partnership ends
+## 我们的连接 || Our connections
+我们通过活动、访谈和社群认识各地的创始人、企业和集成商。访谈和活动记录都在网站上，你可以先看我们和谁聊过。 || We meet founders, companies and integrators through events, interviews and our community. The interviews and events are on this site, so you can see whom we have talked to.
+@link interviews/ || 看创业者访谈 || Read founder interviews
+
+=== singapore-dual-hq
+@title 新加坡双总部与合规落地 || Singapore dual headquarters and compliance setup
+@kind 服务内容 || Service
+@img a/singapore_hq_exterior_1791084944417.jpg
+@lead 研发和供应链留在原来的地方，合同、资金和国际团队放在新加坡。先想清楚分工，再注册公司。 || Keep research and supply where they are. Put contracts, funds and the international team in Singapore. Decide who does what before you register.
+## 两边怎么分工 || Who does what
+| 事项 :: 原总部 :: 新加坡 || Item :: Home headquarters :: Singapore
+| 产品与研发 :: 核心研发 :: 本地化、客户需求 || Product and research :: Core development :: Localisation, customer needs
+| 合同与收款 :: 本国客户 :: 国际客户 || Contracts and payment :: Domestic customers :: International customers
+| 知识产权 :: 看投资人、税务和监管要求决定 :: 看投资人、税务和监管要求决定 || Intellectual property :: Depends on investors, tax and regulation :: Depends on investors, tax and regulation
+| 客户数据 :: 本国数据留在本国 :: 按客户所在地的规定存放 || Customer data :: Domestic data stays at home :: Stored under the rules where the customer is
+| 团队 :: 研发、供应链 :: 销售、合作、客户成功 || Team :: Research, supply chain :: Sales, partnerships, customer success
+## 设立公司的基本要求 || Basic company requirements
+- 至少一名常居新加坡的董事 || At least one director who lives in Singapore
+- 注册后 6 个月内委任公司秘书 || A company secretary within six months of registration
+- 成立后 3 个月内委任审计师，符合豁免条件的除外 || An auditor within three months, unless the company is exempt
+- 收集个人数据，要遵守《个人数据保护法》（PDPA） || If you collect personal data, follow the Personal Data Protection Act (PDPA)
+## 政府支持 || Government support
+EDGE 补助从 2026 年 9 月 30 日开始，合并了原来的 PSG、EDG 和 MRA。每家公司每年最多 10 万新元。申请企业要在新加坡注册，并有至少 30% 的新加坡公民或永久居民持股。刚落地的外资公司通常不符合这一条，不要把补助算进预算。 || The EDGE grant started on 30 September 2026 and replaces PSG, EDG and MRA. Each company can receive up to S$100,000 a year. The applicant must be registered in Singapore with at least 30% ownership by Singapore citizens or permanent residents. A newly arrived foreign company usually does not qualify, so leave the grant out of your budget.
+## 我们负责什么 || What we do
+1. 分工方案 :: 和创始人一起画出两边的职责、合同和资金流。 || Plan :: We map duties, contracts and money flows with the founders.
+2. 找对专业机构 :: 介绍会计、律师、公司秘书和银行，由他们提供持牌服务。 || Find the right advisers :: We introduce accountants, lawyers, company secretaries and banks, who provide the licensed services.
+3. 落地跟进 :: 按清单推进开户、办公和招聘。 || Follow through :: We work down the list: bank account, office, hiring.
+4. 接上市场 :: 带你进入本地活动、企业和伙伴圈。 || Connect :: We bring you into local events, companies and partners.
+本页是一般信息，不是法律或税务意见。 || This page is general information, not legal or tax advice.
+^ ACRA：董事、秘书与审计师要求 || ACRA: directors, secretary and auditor || https://acra.gov.sg/how-to-guides/setting-up-a-local-company/appointing-directors-company-secretary-and-other-key-personnel
+^ 新加坡企业发展局：EDGE 常见问题 || Enterprise Singapore: EDGE FAQs || https://www.enterprisesg.gov.sg/resources/all-faqs/edge-grant
+
+=== asia-channels
+@title 泛亚本地渠道与生态对接 || Local channels and ecosystem links across Asia
+@kind 服务内容 || Service
+@img p/e40-1.jpg
+@lead 每个市场的客户、节奏和信任方式都不一样。我们先告诉你差别在哪里，再介绍人。 || Customers, pace and trust work differently in each market. We explain the differences first, then make introductions.
+## 我们在各地看到的 || What we see on the ground
+| 市场 :: 特点 :: 先找谁 || Market :: What is different :: Whom to meet first
+| 新加坡 :: 决策规范，重视合规和案例，适合做第一个国际客户 :: 商会、企业创新部门、系统集成商 || Singapore :: Formal decisions, strong interest in compliance and case studies. A good first international customer :: Chambers, corporate innovation teams, integrators
+| 马来西亚 :: 中英马来语并用，中小企业多，算力和制造在增长 :: 商会、教育与培训机构、园区 || Malaysia :: Chinese, English and Malay side by side, many smaller companies, growing compute and manufacturing :: Chambers, training providers, industrial parks
+| 印尼 :: 市场大，本地关系和本地语言很重要 :: 工业园区、本地集团 || Indonesia :: A large market where local ties and local language matter :: Industrial estates, local groups
+| 泰国 :: 旅游、医疗健康、农业、汽车与电子有明确场景 :: 行业协会、本地实施方 || Thailand :: Clear uses in tourism, health, farming, cars and electronics :: Trade associations, local implementers
+| 日本 :: 付费意愿强，看重现场支持和长期服务 :: 懂业务流程的驻场伙伴 || Japan :: Willing to pay, expects on-site support and long service :: On-site partners who know the business process
+## 怎么推进 || How we work
+1. 说清楚要什么 :: 客户、代理、实施方，还是投资人。 || Say what you need :: Customers, resellers, implementers or investors.
+2. 先核实双方 :: 我们看过产品和公司，再决定介绍给谁。 || Check both sides :: We look at the product and company before we introduce anyone.
+3. 三方见面 :: 约定议题，会后写下下一步。 || Meet together :: We agree the topic and write down next steps.
+4. 跟进 :: 不合适就直接说，不占用双方时间。 || Follow up :: If it is not a fit, we say so and save everyone time.
+## 走过的地方 || Where we have been
+2026 年我们到过吉隆坡、雅加达、曼谷、东京、上海、深圳和北京，参与了马来西亚东海岸经济特区的投资交流，也考察了印尼的 JABABEKA 园区。 || In 2026 we visited Kuala Lumpur, Jakarta, Bangkok, Tokyo, Shanghai, Shenzhen and Beijing. We joined an investment exchange on Malaysia’s East Coast Economic Region and visited the JABABEKA estate in Indonesia.
+@link tokyo/ || 东京活动 || Tokyo event

@@ -5,8 +5,11 @@ import json,os,re,sys
 from urllib.parse import quote
 sys.path.insert(0,os.path.dirname(__file__))
 from common import *
-import events
+import events,business
 SLUGS=events.make()          # event detail pages come from the list in index.html
+links=business.make()         # detail pages behind the seven businesses, both languages (i18n/business/*.txt)
+s=open('index.html',encoding='utf-8').read();z=business.link(s,links)
+if z!=s: open('index.html','w',encoding='utf-8').write(z)
 J=json.load(open('i18n/en.json'));D,M=J['text'],J['mail'];miss=[]
 B='https://aispacehub.ai/'
 OUT={'index.html':('en/index.html','../','',''),'interviews/index.html':('en/interviews/index.html','../../interviews/','interviews/','../en/interviews/'),
@@ -33,7 +36,7 @@ def url(v,up,page):
     m=re.match(re.escape(B)+r'(?!eva/|tokyo/)((?:[\w-]+/)?(?:#.*)?)$',v)
     if m: return B+'en/'+m[1]
     if not v or re.match(r'(https?:|mailto:|tel:|data:|#|/)',v): return v
-    if re.match(r'(\.\./){0,2}((interviews|go-summit|events/[\w-]+)/)?(#.*)?$',v): return v      # page links stay on the English side
+    if re.match(r'(\.\./){0,2}((interviews|go-summit|events/[\w-]+|business/[\w-]+/[\w-]+)/)?(#.*)?$',v): return v      # page links stay on the English side
     if v in('app.js','globe.js','eva.js'): return v                             # English copies
     return os.path.normpath(up+v)
 def tag(t,up,page):
@@ -127,5 +130,5 @@ for p,(dst,up,_,_) in OUT.items():
     e=e.replace('<span class="mono">Notice Board</span><h3>Notice board</h3>','<h3>Notice board</h3>')
     e=switch(head(e,p,1),p,1)
     os.makedirs(os.path.dirname(dst),exist_ok=True);open(dst,'w',encoding='utf-8').write(e)
-print('built',', '.join(o[0] for o in OUT.values()))
+print('built',', '.join(o[0] for o in OUT.values()),'+ %d business pages x 2'%len(links))
 if miss: print('\nno English yet (%d):'%len(set(miss)));print('\n'.join(sorted(set(miss))))

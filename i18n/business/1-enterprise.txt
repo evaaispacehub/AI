@@ -1,0 +1,158 @@
+@area enterprise || 企业级 AI 业务重构 || Enterprise AI transformation
+
+=== finance
+@title 金融 || Finance
+@h1 金融机构的 AI 方案 || AI for financial institutions
+@kind 行业解决方案 || Industry solution
+@img p/e47-1.jpg
+@lead 从客户经理、合规和运营每天重复的工作开始，先让 AI 做准备，再由人做决定。 || Start with the work that relationship managers, compliance and operations repeat every day. AI prepares, people decide.
+## 从哪里开始 || Where to start
+下面是金融机构常见的四个起点。先选一个，跑通以后再扩大。 || These are four common starting points. Pick one, make it work, then expand.
+| 场景 :: AI 做什么 :: 人负责什么 || Work :: What AI does :: What people do
+| 客户经理跟进 :: 整理会面记录，更新客户资料，提醒下一步 :: 确认内容，决定联系谁、说什么 || Client follow-up :: Writes up meetings, updates client records, suggests next steps :: Confirm the record, decide whom to contact and what to say
+| 开户与尽职调查 :: 读文件、核对字段、列出缺件和疑点 :: 判断风险，批准或退回 || Onboarding and due diligence :: Reads documents, checks fields, lists gaps and concerns :: Judge the risk, approve or return
+| 合规审阅 :: 对照规则标出可能有问题的段落 :: 给出最终意见并留档 || Compliance review :: Flags passages that may breach a rule :: Give the final opinion and keep the record
+| 内部知识问答 :: 从制度和产品文件里找答案，附上出处 :: 维护文件，抽查答案 || Internal knowledge :: Finds answers in policies and product papers, with the source :: Maintain the documents, spot-check answers
+## 监管要点 || What regulators expect
+新加坡金融管理局在 2026 年 10 月 7 日发布了 AI 风险管理指引，2027 年 10 月 7 日生效。金融机构现在做试点，就应该把用途登记、重要性评估和责任人一起定好。 || The Monetary Authority of Singapore issued its AI risk management guidelines on 7 October 2026. They take effect on 7 October 2027. A pilot that starts now should already record each use, assess how material it is and name an owner.
+- 每个 AI 用途都有登记、负责人和重要性评级 || Every AI use is registered, has an owner and is rated for materiality
+- 影响客户的决定保留人工复核 || Decisions that affect clients keep a human review
+- 数据的存放地点、访问权限和日志写进方案 || The plan states where data is stored, who can access it and what is logged
+- 上线前测试，上线后持续监测 || Test before launch, monitor after launch
+## 怎么推进 || How we work
+1. 诊断 :: 访谈业务、合规和技术负责人，选出一个值得先做的流程。 || Diagnose :: We interview business, compliance and technology leads and choose one process worth doing first.
+2. 方案 :: 画出新流程，确定人工复核点、数据范围和衡量标准。 || Design :: We map the new process and set the review points, data scope and measures.
+3. 试点 :: 和技术伙伴一起搭建，用小范围的真实工作测试。 || Pilot :: We build with technology partners and test on a small set of real work.
+4. 评估 :: 对比前后数据，决定扩大、调整还是停止。 || Evaluate :: We compare before and after, then expand, adjust or stop.
+## 现场经验 || From the field
+2026 年 11 月，新加坡华人银行家协会（SCBPA）主办了 CRM Agent 实操工作坊，银行与财富管理从业者现场一步步部署。我们为活动提供了支持。 || In November 2026, the Singapore Chinese Bankers and Professionals group (SCBPA) hosted a hands-on workshop where banking and wealth professionals deployed a CRM agent step by step. We supported the event.
+^ MAS AI 风险管理指引（Linklaters，2026 年 11 月） || MAS guidelines on AI risk management (Linklaters, November 2026) || https://www.linklaters.com/insights/publications/2026/november/mas-finalises-guidelines-on-ai-risk-management-for-financial-institutions
+
+=== education
+@title 教育 || Education
+@h1 学校与教育机构的 AI 方案 || AI for schools and education providers
+@kind 行业解决方案 || Industry solution
+@img a/hero_collaboration_space_1791078709234.jpg
+@lead 让老师少做重复工作，让学生学会用 AI，也学会判断 AI。 || Give teachers time back. Help students use AI and question it too.
+## 从哪里开始 || Where to start
+| 场景 :: AI 做什么 :: 老师负责什么 || Work :: What AI does :: What teachers do
+| 备课 :: 按课程目标起草教案、练习和分层材料 :: 选择、修改，决定怎么教 || Lesson preparation :: Drafts plans, exercises and materials for different levels :: Choose, edit and decide how to teach
+| 作业反馈 :: 标出常见错误，起草评语 :: 复核评分，和学生沟通 || Feedback on work :: Marks common mistakes and drafts comments :: Check the grade and talk to the student
+| 招生与咨询 :: 回答常见问题，整理申请材料 :: 处理特殊情况，做录取决定 || Admissions enquiries :: Answers common questions and sorts applications :: Handle special cases and decide on admission
+| 行政工作 :: 排课草案、会议纪要、通知翻译 :: 确认并发布 || Administration :: Draft timetables, minutes and translated notices :: Confirm and publish
+## 使用原则 || Principles
+新加坡教育部的教育 AI 框架有四个原则，我们用它检查每个校园方案。 || Singapore’s Ministry of Education sets four principles for AI in education. We check every school plan against them.
+- 自主 :: 重要的决定由老师和学生掌握 || Agency :: Teachers and students keep control of important decisions
+- 包容 :: 不同背景和能力的学生都能受益 || Inclusivity :: Students of every background and ability benefit
+- 公平 :: 结果准确、可解释，避免偏见 || Fairness :: Results are accurate, explainable and free from bias
+- 安全 :: 保护学生的隐私和身心健康 || Safety :: Students’ privacy and well-being are protected
+## 可以怎么合作 || Ways to work together
+1. 教师工作坊 :: 用老师自己的课程做练习，当天带走能用的材料。 || Teacher workshop :: Teachers practise on their own courses and leave with material they can use.
+2. 一个学科先试 :: 选一个年级或学科，试用一个学期。 || Pilot in one subject :: Choose one year group or subject and try it for a term.
+3. 校园使用规范 :: 写清可以做什么、不可以做什么、出了问题找谁。 || School guidelines :: State what is allowed, what is not and whom to ask.
+4. 学生项目 :: 连接企业的真实问题，做成课程作业。 || Student projects :: Turn real company problems into coursework.
+@link business/education/schools/ || 教育机构合作 || Partnerships with schools
+^ 新加坡教育部 AI in Education 框架 || AI in Education Ethics Framework, Ministry of Education, Singapore || https://www.learning.moe.edu.sg/ai-in-education/responsible-ai/ai-in-education-ethics-framework/
+
+=== healthcare
+@title 医疗 || Healthcare
+@h1 诊所与医疗机构的 AI 方案 || AI for clinics and healthcare providers
+@kind 行业解决方案 || Industry solution
+@img a/ai_transformation_workshop_1791078740823.jpg
+@lead 先从预约、记录和随访这些不影响诊断的工作做起，把时间还给病人。 || Begin with bookings, notes and follow-up, work that does not affect diagnosis, and give the time back to patients.
+## 从哪里开始 || Where to start
+| 场景 :: AI 做什么 :: 医护负责什么 || Work :: What AI does :: What clinicians and staff do
+| 预约与提醒 :: 多语言回复，改期，发送就诊准备 :: 处理紧急和特殊情况 || Bookings and reminders :: Replies in several languages, reschedules, sends preparation notes :: Handle urgent and special cases
+| 病历记录 :: 把对话整理成记录草稿 :: 医生核对并签署 || Clinical notes :: Turns a consultation into a draft note :: The doctor checks and signs
+| 随访 :: 按计划发送问卷，标出需要关注的回复 :: 护士联系病人 || Follow-up :: Sends questionnaires on schedule and flags replies that need attention :: A nurse contacts the patient
+| 保险与账务 :: 核对文件，列出缺件 :: 确认并提交 || Insurance and billing :: Checks documents and lists what is missing :: Confirm and submit
+## 边界要先划清 || Set the boundaries first
+新加坡卫生部与卫生科学局在 2026 年 3 月 10 日发布了更新版医疗 AI 指引（AIHGle 2.0）。指引区分两类用途：直接影响诊疗的，和诊疗流程里的辅助工作。它也说明了 AI 什么时候算医疗器械。 || Singapore’s Ministry of Health and Health Sciences Authority published updated guidelines for AI in healthcare (AIHGle 2.0) on 10 March 2026. They separate AI that affects clinical decisions from AI that supports the clinical workflow, and explain when AI counts as a medical device.
+- 本页的四个起点都属于辅助工作，不做诊断，也不给治疗建议 || The four starting points above are support work. They do not diagnose or advise on treatment
+- 开发方、使用机构和医护人员的责任写成文件 || The duties of the developer, the provider and the clinicians are written down
+- 病人知道哪里用了 AI，也可以选择由人处理 || Patients know where AI is used and can ask for a person
+- 涉及诊断的产品，先确认是否需要医疗器械注册 || For any product that touches diagnosis, first check whether it must be registered as a medical device
+## 怎么推进 || How we work
+1. 走一遍流程 :: 跟着病人从预约走到随访，记下等待和重复录入的地方。 || Walk the journey :: We follow a patient from booking to follow-up and note every wait and repeated entry.
+2. 选一个点 :: 优先选风险低、每天都发生的工作。 || Choose one point :: We favour low-risk work that happens every day.
+3. 小范围试用 :: 一个科室或一家诊所先用，每份输出由人确认。 || Try it small :: One department or clinic goes first, and a person confirms every output.
+4. 复盘 :: 看节省的时间、出错的次数和病人的反馈。 || Review :: We look at time saved, errors and patient feedback.
+^ AIHGle 2.0 解读（Baker McKenzie，2026 年 3 月） || AIHGle 2.0 overview (Baker McKenzie, March 2026) || https://www.bakermckenzie.com/en/insight/publications/2026/03/singapore-moh-and-hsa-launch-refreshed-ai-in-healthcare-guidelines
+
+=== logistics
+@title 物流 || Logistics
+@h1 贸易与物流企业的 AI 方案 || AI for trade and logistics companies
+@kind 行业解决方案 || Industry solution
+@img a/crossborder_trade_corridor_1791085105600.jpg
+@lead 报价、单据、客户消息，三种语言同时来。先让 AI 接住这些，再谈预测和调度。 || Quotes, documents and customer messages arrive in three languages at once. Let AI handle these first, then look at forecasting and routing.
+## 从哪里开始 || Where to start
+| 场景 :: AI 做什么 :: 人负责什么 || Work :: What AI does :: What people do
+| 询价与报价 :: 读懂邮件和消息，按价格表起草报价 :: 确认价格和条款后发出 || Enquiries and quotes :: Reads emails and messages and drafts a quote from the rate sheet :: Confirm price and terms, then send
+| 订单与发票 :: 从 PDF 和图片提取数据，录入系统，标出不一致 :: 处理例外 || Orders and invoices :: Extracts data from PDFs and images, enters it and flags mismatches :: Handle exceptions
+| 报关材料 :: 核对品名、数量和编码，列出缺件 :: 报关员审核并申报 || Customs papers :: Checks descriptions, quantities and codes, lists what is missing :: The declarant reviews and files
+| 货物查询 :: 用客户的语言回复位置和预计到达时间 :: 处理延误和投诉 || Shipment status :: Replies with location and arrival time in the customer’s language :: Deal with delays and complaints
+## 为什么值得现在做 || Why now
+= 83% :: 东南亚贸易便利化措施的落实率（2025 年） || 83% :: of trade facilitation measures are in place in Southeast Asia (2025)
+= 不到 15% :: 亚太地区在贸易便利化中使用 AI 的比例 || Under 15% :: of Asia-Pacific trade facilitation uses AI
+= 7.5% :: 全面落实数字贸易措施，东盟贸易成本可能降低的幅度 || 7.5% :: possible cut in ASEAN trade costs if digital trade measures are fully in place
+电子单据的基础已经铺好，用 AI 处理这些单据的企业还不多。 || The groundwork for electronic documents is there. Few companies use AI to work on them yet.
+## 怎么推进 || How we work
+1. 收集一周的单据 :: 看清楚数量、格式和常见错误。 || Collect a week of documents :: See the volume, the formats and the usual mistakes.
+2. 先做一种单据 :: 例如供应商发票，用现有系统录入。 || Start with one type :: Supplier invoices, for example, entered in the system you already use.
+3. 人机并行 :: 同一批单据由人和 AI 各做一遍，对比准确率。 || Run side by side :: People and AI process the same batch and we compare accuracy.
+4. 扩大 :: 准确率达标后，再加入报价和客户查询。 || Expand :: Once accuracy is good enough, add quotes and customer enquiries.
+^ 亚行 SEADS，2026 年 6 月 26 日 || ADB SEADS, 26 June 2026 || https://seads.adb.org/news/digital-trade-facilitation-advances-asia-ai-uptake-still-slow
+
+=== data-centres
+@title 数据中心 || Data centres
+@h1 数据中心运营的 AI 方案 || AI for data centre operations
+@kind 行业解决方案 || Industry solution
+@img a/ai_compute_datacenter_1791084817196.jpg
+@lead 用 AI 看懂传感器、减少误报、提前维护。开关设备的决定仍由工程师来做。 || Use AI to read sensors, cut false alarms and plan maintenance. Engineers still decide when to switch equipment.
+## 从哪里开始 || Where to start
+| 场景 :: AI 做什么 :: 工程师负责什么 || Work :: What AI does :: What engineers do
+| 告警管理 :: 合并重复告警，排出优先级，附上可能原因 :: 判断并处理 || Alarms :: Groups repeated alarms, ranks them and suggests causes :: Judge and act
+| 预测性维护 :: 从温度、振动和电流里找出异常趋势 :: 安排检修 || Predictive maintenance :: Finds unusual trends in temperature, vibration and current :: Schedule the repair
+| 能耗分析 :: 找出过度制冷和闲置设备 :: 审批并执行调整 || Energy use :: Finds overcooling and idle equipment :: Approve and make changes
+| 交接与报告 :: 整理值班记录，起草客户月报 :: 核对后发出 || Handover and reports :: Sorts shift logs and drafts customer reports :: Check and send
+## 行业现状 || State of the industry
+Uptime Institute 2026 年的全球调查有 800 多位受访者。结果很清楚：运营者愿意把传感器分析和预测性维护交给 AI，对让 AI 自主控制设备则谨慎得多。 || More than 800 people answered Uptime Institute’s 2026 global survey. Operators trust AI with sensor analytics and predictive maintenance far more than with autonomous control.
+- 一半以上的受访者很难招到合格的人 || More than half struggle to find qualified staff
+- 越来越多的机房出现 30 kW 以上的高密度机柜 || More sites report peak rack densities of 30 kW or higher
+- 平均 PUE 只有很小的改善，老机房拖慢了整体进度 || Average PUE improved only slightly, held back by older sites
+## 怎么推进 || How we work
+1. 盘点数据 :: 列出现有的监控系统、采样频率和缺口。 || Review the data :: List monitoring systems, sampling rates and gaps.
+2. 只读试点 :: AI 只读数据、给建议，不接控制权。 || Read-only pilot :: AI reads data and gives advice. It has no control.
+3. 对照历史事件 :: 用过去的故障检验能不能提前发现。 || Test on past incidents :: Check whether it would have caught earlier faults.
+4. 写进流程 :: 把有效的建议放进工单和值班流程。 || Build it in :: Put the useful advice into work orders and shift routines.
+@link business/compute/singapore/ || 看各国数据中心市场 || See data centre markets by country
+^ Uptime Institute 2026 年全球数据中心调查 || Uptime Institute Global Data Center Survey 2026 || https://www.businesswire.com/news/home/20260728112406/en/
+
+=== government
+@title 政府 || Government
+@h1 政府与公共机构的 AI 方案 || AI for government and public bodies
+@kind 行业解决方案 || Industry solution
+@img a/ceo_strategy_salon_1791082520596.jpg
+@lead 帮公务人员更快读懂材料、回复市民。每个智能体都有负责人、权限和记录。 || Help officers read faster and reply to residents sooner. Every agent has an owner, set permissions and a record.
+## 从哪里开始 || Where to start
+| 场景 :: AI 做什么 :: 公务人员负责什么 || Work :: What AI does :: What officers do
+| 市民咨询 :: 从公开政策里找答案，附出处，多语言回复 :: 处理个案和投诉 || Public enquiries :: Finds answers in published policy, cites them and replies in several languages :: Handle individual cases and complaints
+| 文件与会议 :: 摘要、对比版本、起草纪要 :: 核对并定稿 || Papers and meetings :: Summarises, compares versions, drafts minutes :: Check and finalise
+| 申请受理 :: 检查材料是否齐全，分派到对应部门 :: 审批 || Applications :: Checks that files are complete and routes them :: Approve or reject
+| 招商与产业研究 :: 整理企业名单和行业资料 :: 判断并接洽 || Investment promotion research :: Compiles company lists and sector notes :: Judge and make contact
+## 可以参考的做法 || Examples to learn from
+= 过半 :: 新加坡 15 万名公务人员中，经常使用政府 AI 助手 Pair 的比例 || Over half :: of Singapore’s 150,000 public officers regularly use Pair, the government’s AI chatbot
+= 28 项 :: 马来西亚《国家 AI 行动计划 2026–2030》的国家级举措 || 28 :: national initiatives in Malaysia’s National AI Action Plan 2026–2030
+新加坡正在为公务人员的智能体建立登记册，记录每个智能体归谁管、做了什么。2026 年 1 月发布的智能体治理框架也给出了四条要求。 || Singapore is building a registry that records who owns each officer’s agent and what it does. Its framework for agentic AI, launched in January 2026, sets out four requirements.
+- 先评估风险，限制智能体的权限 || Assess risks first and limit what agents can do
+- 关键步骤由人批准 || People approve the key steps
+- 全过程有技术控制和测试 || Technical controls and tests cover the whole life cycle
+- 使用者知道自己在用 AI，并接受培训 || Users know they are using AI and are trained
+## 怎么推进 || How we work
+1. 分级 :: 先按数据敏感度，把工作分成可以用、有限制和不可以用。 || Classify :: Sort work by data sensitivity: allowed, restricted, not allowed.
+2. 培训 :: 用公开资料做练习，建立共同的使用规范。 || Train :: Practise on public material and agree common rules.
+3. 单部门试点 :: 选一个服务窗口或内部流程。 || Pilot in one unit :: Choose one service counter or internal process.
+4. 公开评估 :: 记录准确率、处理时间和市民反馈，再决定是否推广。 || Evaluate openly :: Record accuracy, handling time and public feedback before scaling.
+^ 新加坡公务人员 AI 智能体登记册（The Star，2026 年 6 月 2 日） || AI agent registry for Singapore’s public officers (The Star, 2 June 2026) || https://www.thestar.com.my/aseanplus/aseanplus-news/2026/06/02/singapore-to-create-a-registry-of-ai-agents-for-150000-public-officers-amid-ai-push
+^ 新加坡智能体 AI 治理框架（2026 年 1 月 22 日） || Model AI Governance Framework for Agentic AI (22 January 2026) || https://www.mddi.gov.sg/newsroom/singapore-launches-new-model-ai-governance-framework-for-agentic-ai--/
+^ 马来西亚国家 AI 行动计划 || Malaysia National AI Action Plan || https://ai.gov.my/faq/national-ai-action-plan-2026-2030-fact-sheet/

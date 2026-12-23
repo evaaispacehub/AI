@@ -17,6 +17,8 @@ const acts={1:'1',2:'2',3:'5',4:'3',5:'4'};
 $$('.act').forEach(b=>b.onclick=()=>{tab(acts[b.dataset.act]);$('.xtabs').scrollIntoView({block:'start'})});
 $$('[data-xgo]').forEach(a=>a.addEventListener('click',()=>tab(a.dataset.xgo)));
 $$('.hexb').forEach(b=>b.onclick=()=>{$$('.hexb').forEach(x=>x.classList.toggle('on',x===b));$$('.pjd').forEach(p=>p.classList.toggle('on',p.dataset.pjd===b.dataset.pj))});
+// links back from the business pages: #business-0 to #business-6 open that business
+const bz=location.hash.match(/^#business-([0-6])$/);if(bz){$$('.hexb')[bz[1]].click();addEventListener('load',()=>document.getElementById('explore').scrollIntoView())}
 $$('.xall').forEach(b=>b.onclick=()=>$$('details',b.closest('.xp')).forEach(d=>d.open=b.dataset.all==='1'));
 // filters and search
 const pick=(box,sel,f)=>$$(sel,box).forEach(b=>b.addEventListener('click',()=>{$$(sel,box).forEach(x=>x.classList.toggle('on',x===b));f(b)}));

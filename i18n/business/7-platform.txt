@@ -1,0 +1,101 @@
+@area platform || AI 应用与平台生态 || AI applications and platform
+
+=== hub
+@title AI SPACEHUB 平台 || AI SPACEHUB platform
+@kind 即将上线 || Coming soon
+@img a/project_hex_cluster_bg.jpg
+@fact 状态 || 产品设计与原型阶段 || Status || Product design and prototype
+@action 预登记 || Pre-register
+@lead 说出你想解决的事，平台帮你找到合适的工具、做法和人。 || Say what you want to solve. The platform helps you find the tool, the method and the people.
+## 要解决的问题 || The problem
+AI 工具越来越多，选对却越来越难。企业不知道从哪里开始，开发者找不到真正的用户，服务商很难证明自己做得好。 || There are more AI tools and choosing gets harder. Companies do not know where to begin, builders cannot find real users and service providers struggle to prove their work.
+## 四个部分 || Four parts
+| 部分 :: 你可以做什么 || Part :: What you can do
+| 应用与 Agent :: 按任务查找，看适用场景、限制和价格 || Apps and agents :: Search by task, see uses, limits and price
+| 工作流与资源 :: 复制一套做法，改成自己的 || Workflows and resources :: Copy a method and make it yours
+| 学习 :: 找到课程和实操练习 || Learning :: Find courses and hands-on practice
+| 服务伙伴 :: 找到能帮你实施的人 || Service partners :: Find people who can implement it
+## 使用的样子 || How it will work
+1. 描述任务 :: 例如“把每天 50 封询价邮件变成报价”。 || Describe the task :: For example, “turn 50 enquiry emails a day into quotes.”
+2. 看建议 :: 平台给出工具、工作流和大致投入。 || See suggestions :: Tools, workflows and a rough idea of effort.
+3. 先试 :: 用示例数据跑一遍。 || Try it :: Run it on sample data.
+4. 需要时找人 :: 联系培训或实施伙伴。 || Ask for help :: Contact a training or implementation partner.
+## 预登记以后 || After you pre-register
+开放内测时，我们会按你填写的任务分批邀请。请在留言里写下你最想解决的一件事。 || When testing opens, we will invite people in groups based on the tasks they describe. Use the message box to tell us the one thing you most want to solve.
+
+=== apps-agents
+@title 应用与 Agent 生态 || App and agent ecosystem
+@kind 即将上线 || Coming soon
+@img a/rebuild.jpg
+@fact 状态 || 征集首批应用 || Status || Collecting the first apps
+@topic 提交应用：应用与 Agent 生态 || Submit an app: app and agent ecosystem
+@action 提交应用 || Submit an app
+@lead 每个应用都说明能做什么、不能做什么、数据去哪里。 || Every app states what it does, what it cannot do and where your data goes.
+## 收录哪些应用 || What we list
+| 类别 :: 例子 || Category :: Examples
+| 客户与销售 :: 客服、跟进、报价 || Customers and sales :: Support, follow-up, quotes
+| 财务与行政 :: 发票、对账、会议纪要 || Finance and administration :: Invoices, reconciliation, minutes
+| 内容与营销 :: 图文、视频、多语言 || Content and marketing :: Images, video, several languages
+| 数据与研究 :: 分析、检索、报告 || Data and research :: Analysis, search, reports
+| 行业应用 :: 教育、物流、零售、医疗行政 || Industry :: Education, logistics, retail, healthcare administration
+## 每个应用的说明 || What each listing shows
+- 适合的任务和不适合的任务 || Tasks it suits and tasks it does not
+- 需要连接哪些系统，要什么权限 || Systems it connects to and permissions it needs
+- 数据存在哪里，会不会用于训练 || Where data is stored and whether it is used for training
+- 哪些步骤需要人确认 || Which steps need a person to confirm
+- 价格方式和退出方法 || How it is priced and how to leave
+## 开发者怎样提交 || How to submit
+1. 提交 :: 名称、链接、解决的问题和测试账号。 || Submit :: Name, link, the problem it solves and a test account.
+2. 试用 :: 我们用真实任务测试，记录结果。 || Trial :: We test it on a real task and record the result.
+3. 补充说明 :: 你确认限制、数据和价格信息。 || Complete the details :: You confirm limits, data and price.
+4. 上线 :: 平台开放后进入首批目录。 || Go live :: It joins the first directory when the platform opens.
+
+=== workflows
+@title 工作流与应用资源库 || Library of workflows and app resources
+@kind 即将上线 || Coming soon
+@img a/ai_market_analytics_1791085084998.jpg
+@fact 状态 || 整理首批工作流 || Status || Preparing the first workflows
+@topic 预登记：工作流与应用资源库 || Pre-registration: library of workflows and app resources
+@action 预登记 || Pre-register
+@lead 别人跑通的做法，拿来改一改就能用。 || Take a method that already works, adjust it and use it.
+## 首批计划收录 || Planned for the first release
+| 工作流 :: 输入 :: 输出 || Workflow :: Input :: Output
+| 询价变报价 :: 客户邮件、价格表 :: 报价草稿，等人确认 || Enquiry to quote :: Customer email, price list :: A draft quote for approval
+| 会议变行动 :: 录音或记录 :: 待办、负责人、期限 || Meeting to actions :: Recording or notes :: Tasks, owners, deadlines
+| 发票核对 :: 发票、订单 :: 差异清单 || Invoice check :: Invoices, orders :: A list of differences
+| 活动运营 :: 报名表 :: 提醒、签到、会后跟进 || Event operations :: Sign-up form :: Reminders, check-in, follow-up
+| 一稿多用 :: 一篇文章 :: 各平台版本和多语言版本 || One draft, many uses :: One article :: Versions for each platform and language
+## 每套工作流包含 || What each workflow includes
+- 步骤图和每一步的提示词 || A step diagram and the prompt for each step
+- 示例数据，先试再用 || Sample data, so you can try it first
+- 常见错误和检查方法 || Common errors and how to check
+- 最后更新日期和测试过的工具 || Date of last update and tools tested
+## 分享你的工作流 || Share yours
+如果你有一套每周都在用的做法，可以提交给我们。我们会注明作者，发布前请你确认。 || If you have a method you use every week, send it to us. We credit the author and check with you before release.
+
+=== partner-network
+@title 教育、服务与实施伙伴网络 || Network of education, service and implementation partners
+@kind 即将上线 || Coming soon
+@img a/hero_collaboration_space_1791078709234.jpg
+@fact 状态 || 邀请首批伙伴 || Status || Inviting the first partners
+@topic 加入伙伴网络 || Join the partner network
+@action 申请加入 || Apply to join
+@lead 工具买得到，会装、会教、会维护的人不好找。我们把这些人聚在一起。 || Tools are easy to buy. People who can install, teach and maintain them are harder to find. We are bringing them together.
+## 三类伙伴 || Three kinds of partner
+| 伙伴 :: 做什么 :: 适合谁加入 || Partner :: What they do :: Who should join
+| 教育 :: 培训员工、设计课程 :: 讲师、学校、培训机构 || Education :: Train staff, design courses :: Trainers, schools, training providers
+| 服务 :: 流程诊断、合规、数据整理 :: 顾问、律师、会计、行业专家 || Service :: Process review, compliance, data preparation :: Consultants, lawyers, accountants, industry experts
+| 实施 :: 搭建、接系统、长期维护 :: 工程师、集成商、AI 工作室 || Implementation :: Build, integrate, maintain :: Engineers, integrators, AI studios
+## 加入的标准 || What we ask for
+- 有一个可以演示的作品，或一位可以联系的客户 || One project you can demonstrate, or one client we can contact
+- 能说清楚范围、价格和交付时间 || Clear scope, price and delivery time
+- 遵守数据规则，不用客户数据训练模型 || You follow data rules and do not train models on client data
+- 出了问题，有明确的负责人 || A named person answers when something goes wrong
+## 加入流程 || How to join
+1. 申请 :: 介绍团队、擅长的行业和服务地区。 || Apply :: Tell us about your team, industries and regions.
+2. 看作品 :: 演示一个完成的项目。 || Show your work :: Demonstrate one finished project.
+3. 小项目试合作 :: 双方看质量和沟通。 || Try a small project :: Both sides judge quality and communication.
+4. 进入目录 :: 平台上线后展示你的专长和案例。 || Join the directory :: Your skills and cases appear when the platform opens.
+## 企业怎样找伙伴 || For companies looking for help
+平台上线之前，可以直接告诉我们你的问题。我们会从现有的合作圈里推荐合适的人。 || You do not have to wait for the platform. Tell us your problem and we will suggest someone from our current circle.
+@link business/education/company-workshops/ || 先从一场工作坊开始 || Start with a workshop
