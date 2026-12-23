@@ -48,28 +48,4 @@ function lines(){const lt=R.classList.contains('light'),c=$(lt?'#ltlines':'#star
  const ln=(a,b)=>{if(!a||!b)return;g.strokeStyle=`rgba(${40+r()*60|0},${120+r()*60|0},255,${.07+r()*.17})`;g.beginPath();g.moveTo(...a);g.lineTo(...b);g.stroke()};
  pt.forEach((p,i)=>{const e=(i+1)%X;if(e)ln(p,pt[i+1]);ln(p,pt[i+X]);if(e)ln(p,pt[i+X+1])})}
 lines();let lt;addEventListener('resize',()=>{clearTimeout(lt);lt=setTimeout(()=>{lines();upd()},150)});
-// globe: city positions are latitude and longitude
-const C=[['SINGAPORE',1.35,103.82,2,'新加坡'],['KUALA LUMPUR',3.14,101.69,1,'吉隆坡'],['JAKARTA',-6.2,106.85,1,'雅加达'],['BANGKOK',13.75,100.5,1,'曼谷'],['MANILA',14.6,120.98,1,'马尼拉'],['BEIJING',39.9,116.4,0,'北京'],['SHANGHAI',31.23,121.47,0,'上海'],['HANGZHOU',30.27,120.15,0,'杭州'],['SHENZHEN',22.54,114.06,0,'深圳'],['HONG KONG',22.32,114.17,0,'香港'],['TOKYO',35.68,139.69,0,'东京'],['SEOUL',37.57,126.98,0,'首尔'],['HO CHI MINH',10.82,106.63,0,'胡志明市'],['DUBAI',25.2,55.27,0,'迪拜'],['RIYADH',24.7,46.7,0,'利雅得'],['SYDNEY',-33.87,151.21,0,'悉尼'],['MUNICH',48.14,11.58,0,'慕尼黑'],['LONDON',51.5,-.13,0,'伦敦']];
-const gc=$('#globe'),gx=gc.getContext('2d'),gi=$('#ginfo'),rd=Math.PI/180;let lon=108,lat=12,S=0,hot=-1,dr=null,vis=true,pts=[];
-const land=window.LAND||[];
-const pj=(la,lo,k=1)=>{const a=la*rd,b=(lo-lon)*rd,t=lat*rd,r=S*.46*k,z=Math.sin(t)*Math.sin(a)+Math.cos(t)*Math.cos(a)*Math.cos(b);return[S/2+r*Math.cos(a)*Math.sin(b),S/2-r*(Math.cos(t)*Math.sin(a)-Math.sin(t)*Math.cos(a)*Math.cos(b)),z]};
-const vec=(a,o)=>[Math.cos(a*rd)*Math.cos(o*rd),Math.cos(a*rd)*Math.sin(o*rd),Math.sin(a*rd)];
-const arcs=C.slice(1).map(c=>{const a=vec(C[0][1],C[0][2]),b=vec(c[1],c[2]),w=Math.acos(a.reduce((s,x,i)=>s+x*b[i],0));return Array.from({length:41},(_,i)=>{const t=i/40,p=Math.sin((1-t)*w)/Math.sin(w),q=Math.sin(t*w)/Math.sin(w),v=a.map((x,j)=>p*x+q*b[j]);return[Math.asin(Math.max(-1,Math.min(1,v[2])))/rd,Math.atan2(v[1],v[0])/rd,1+Math.sin(Math.PI*t)*w*.13]})});
-function draw(){const D=Math.min(2,devicePixelRatio||1),w=gc.clientWidth;if(!w)return;if(S!==w||gc.width!==(w*D|0)){S=w;gc.width=gc.height=w*D|0}
- gx.setTransform(D,0,0,D,0,0);gx.clearRect(0,0,S,S);const r=S*.46,m=S/2;let g=gx.createRadialGradient(m,m,r*.94,m,m,r*1.08);g.addColorStop(0,'rgba(74,125,255,.55)');g.addColorStop(1,'rgba(74,125,255,0)');gx.fillStyle=g;gx.fillRect(0,0,S,S);
- g=gx.createRadialGradient(m-r*.2,m-r*.25,r*.1,m,m,r);g.addColorStop(0,'#0c1c4a');g.addColorStop(1,'#01030a');gx.fillStyle=g;gx.beginPath();gx.arc(m,m,r,0,7);gx.fill();
- const path=(L,st,lw)=>{gx.strokeStyle=st;gx.lineWidth=lw;gx.beginPath();let on=false;for(const q of L){const p=pj(...q);if(p[2]>0||(q[2]>1&&Math.hypot(p[0]-m,p[1]-m)>r)){on?gx.lineTo(p[0],p[1]):gx.moveTo(p[0],p[1]);on=true}else on=false}gx.stroke()};
- for(let o=-180;o<180;o+=30)path(Array.from({length:37},(_,i)=>[i*5-90,o]),'rgba(120,160,255,.09)',1);for(let a=-60;a<=60;a+=30)path(Array.from({length:73},(_,i)=>[a,i*5]),'rgba(120,160,255,.09)',1);
- gx.fillStyle='rgba(120,170,255,.55)';const u=Math.max(1,S/560);for(const q of land){const p=pj(q[0],q[1]);if(p[2]>.04){gx.globalAlpha=.25+p[2]*.7;gx.fillRect(p[0]-u*.7,p[1]-u*.7,u*1.5,u*1.5)}}gx.globalAlpha=1;
- arcs.forEach((a,i)=>path(a,hot===i+1?'#fff':C[i+1][3]?'rgba(255,158,203,.8)':'rgba(110,243,255,.34)',hot===i+1?2:1.1));
- gx.font=`600 ${S<480?10:12}px "JetBrains Mono",monospace`;gx.textBaseline='middle';pts=[];const used=[];
- [...C.keys()].sort((a,b)=>(b===hot)-(a===hot)||C[b][3]-C[a][3]).forEach(i=>{const c=C[i],p=pj(c[1],c[2]);if(p[2]<.05)return;pts.push([i,p[0],p[1]]);const k=i===hot?2:c[3];gx.fillStyle='#fff';gx.beginPath();gx.arc(p[0],p[1],k?4:2.6,0,7);gx.fill();gx.strokeStyle=c[3]===2?'#ff9ecb':'#6ef3ff';gx.lineWidth=1;gx.beginPath();gx.arc(p[0],p[1],k===2?14:k?10:7,0,7);gx.stroke();
-  const tw=gx.measureText(c[0]).width;for(const[x,y]of[[13,0],[-tw-13,0],[13,17],[-tw-13,17],[13,-17],[-tw-13,-17]]){const b=[p[0]+x-4,p[1]+y-9,tw+8,18];if(used.some(o=>b[0]<o[0]+o[2]&&o[0]<b[0]+b[2]&&b[1]<o[1]+o[3]&&o[1]<b[1]+b[3]))continue;used.push(b);if(c[3]||i===hot){gx.fillStyle='rgba(3,6,16,.85)';gx.fillRect(...b)}gx.fillStyle='#fff';gx.fillText(c[0],p[0]+x,p[1]+y);break}})}
-const near=e=>{const b=gc.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;let k=-1,d=20;pts.forEach(p=>{const h=Math.hypot(p[1]-x,p[2]-y);if(h<d){d=h;k=p[0]}});return k};
-const info=()=>{gi.classList.toggle('on',hot>=0);if(hot>=0){gi.innerHTML='<b></b> <i style="font-style:normal"></i><span></span>';gi.children[0].textContent=C[hot][4];gi.children[1].textContent=C[hot][0];gi.children[2].textContent=hot?'连接 新加坡':'全球总部'}};
-gc.style.touchAction='pan-y';gc.onpointerdown=e=>{dr=[e.clientX,e.clientY,lon,lat];gc.setPointerCapture(e.pointerId);gc.classList.add('drag');hot=near(e);info();draw()};
-gc.onpointermove=e=>{if(dr){lon=dr[2]-(e.clientX-dr[0])*.28;lat=Math.max(-55,Math.min(55,dr[3]+(e.clientY-dr[1])*.28));draw()}else{const k=near(e);if(k!==hot){hot=k;info();draw()}}};
-gc.onpointerup=gc.onpointercancel=()=>{dr=null;gc.classList.remove('drag')};gc.onpointerleave=()=>{if(!dr){hot=-1;info()}};
-new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(gc);new ResizeObserver(draw).observe(gc);document.fonts?.ready.then(draw);
-if(!calm){let last=0;const spin=t=>{if(vis&&!dr&&hot<0&&t-last>33){lon+=Math.min(60,t-last)*.0022;last=t;draw()}requestAnimationFrame(spin)};requestAnimationFrame(spin)}
 }
