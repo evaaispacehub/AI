@@ -4,6 +4,14 @@
 - 匹配资源 :: 介绍数据中心、云和电力伙伴，先核实容量是否真的可用 || Match resources :: We introduce data centre, cloud and power partners and check that capacity is really available
 - 项目对接 :: 安排会面和实地考察，跟进到双方做出决定 || Connect the project :: We arrange meetings and site visits and follow up until both sides decide
 我们目前的算力业务集中在马来西亚、印尼、泰国和澳大利亚。 || Our compute work currently centres on Malaysia, Indonesia, Thailand and Australia.
+## 算力租赁与采购 || Compute rental and purchase
+按你的用途寻找可租用或采购的算力。我们先核实供应、交付时间和合同条件，再给你报价。 || We look for compute you can rent or buy for your workload. We check supply, delivery time and contract terms before we quote.
+询价时请在表单里写清楚： || To ask for a quote, please tell us in the form:
+- 用途 :: 训练、微调还是推理 || Use :: Training, fine-tuning or inference
+- 规模和时长 :: 需要多少算力，用多久，什么时候开始 || Size and term :: How much compute, for how long and from when
+- 地点和数据要求 :: 数据可以放在哪个国家，有没有合规限制 || Location and data :: Which countries may hold the data, and any compliance limits
+- 方式 :: 按月租用、长期合同还是购买设备 || Arrangement :: Monthly rental, a long-term contract or buying equipment
+跨境租用和采购要符合出口管制和当地法规，报价前会一起核对。 || Cross-border rental and purchase must meet export controls and local law. We check this with you before quoting.
 
 === singapore
 @title 新加坡 || Singapore
