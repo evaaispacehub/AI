@@ -1300,3 +1300,9 @@ html .log .row.poster[data-img]::before{background-size:cover!important;backgrou
 .hglobe:has(.ginfo.on) .ghint{opacity:0}.ginfo .gst div{display:flex;align-items:baseline;gap:6px}
 @media(max-width:700px){.ginfo{top:calc(100% - 84px);bottom:auto;left:12%;max-width:76%;min-width:0;z-index:3;background:rgba(3,6,16,.94)}.ginfo .gr,.ginfo .ge{display:none}}
 #globe:focus-visible{outline:2px solid #6ef3ff;outline-offset:-8px;border-radius:50%}
+
+/* language switch: always visible in the header, not repeated in the phone menu */
+nav a.lang{display:inline-block!important}.mdin .lang{display:none}
+html[lang=en] .hero .zh{letter-spacing:.02em}
+html[lang=en] .node b{font-size:15px}
+@media(min-width:1101px){html[lang=en] .xtabs button{letter-spacing:0;padding:11px 14px}}
