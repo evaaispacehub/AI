@@ -25,7 +25,7 @@ def mail(z):
 def url(v,up,page):
     if v.startswith('mailto:') and '?subject=' in v:
         a,b=v.split('?subject=',1);return a+'?subject='+quote(mail(unquote(b)))
-    if v.startswith('https://eva.aispacehub.ai/'): return B+'eva/en/' if v.endswith('.ai/') else v
+    if v.startswith('https://eva.aispacehub.ai/'): return 'https://eva.aispacehub.ai/en/' if v.endswith('.ai/') else v
     m=re.match(re.escape(B)+r'(?!eva/)((?:[\w-]+/)?(?:#.*)?)$',v)
     if m: return B+'en/'+m[1]
     if not v or re.match(r'(https?:|mailto:|tel:|data:|#|/)',v): return v
@@ -66,7 +66,8 @@ def once(s,a,b,n=1):
     return s.replace(a,b) if n==0 else s.replace(a,b,n)
 # ---- what every page gets: links between the two languages
 def head(s,p,en):
-    zh=B+OUT[p][2]; e=B+('en/'+OUT[p][2] if p!='eva/index.html' else 'eva/en/')
+    zh=B+OUT[p][2]; e=B+('en/'+OUT[p][2] if p!='eva/index.html' else '')
+    if p=='eva/index.html': e='https://eva.aispacehub.ai/en/'
     if p=='eva/index.html': zh='https://eva.aispacehub.ai/'
     s=re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?','',s)
     alt=''.join(f'<link rel="alternate" hreflang="{l}" href="{u}">' for l,u in(('zh-CN',zh),('en',e),('x-default',zh)))
@@ -86,9 +87,9 @@ def switch(s,p,en):
 JS={'app.js':('en/app.js',[("'p/'","'../p/'"),('已复制','Copied'),('复制邮箱','Copy email address')]),
 'globe.js':('en/globe.js',[("el('b','',c[4]),' '+c[0]","el('b','',c[4])"),("'关闭'","'Close'"),('全球总部 · 以新加坡连接亚洲','Global headquarters · linking Asia from Singapore'),('我们走过的城市','A city we have been to'),('即将到达的城市','Coming soon'),('连接中的城市','A city we are connecting'),('关注中的城市','A city we are watching'),
  ("'场走过的活动'","ev.length>1?'past events':'past event'"),("'场即将举办'","nx.length>1?'upcoming events':'upcoming event'"),('最近：','Latest: '),('看这里的活动 →','See events here →'),('查看该节点 →','See this location →'),('这里还没有活动记录','No events recorded here yet'),("'连接 '","'Connected to '"),('点击看详情','Tap for details')]),
-'eva/eva.js':('eva/en/eva.js',[('img/${','../img/${'),('已复制','Copied'),('复制主页链接','Copy page link'),("writeText('https://eva.aispacehub.ai/')","writeText('https://aispacehub.ai/eva/en/')"),("b.setAttribute('aria-label',r[0])","b.setAttribute('aria-label',r[1])"),("$('.zh',role).textContent=R[i][0];$('.en',role).textContent=R[i][1];","$('.zh',role).textContent=R[i][1];"),
+'eva/eva.js':('eva/en/eva.js',[('img/${','../img/${'),('已复制','Copied'),('复制主页链接','Copy page link'),("writeText('https://eva.aispacehub.ai/')","writeText('https://eva.aispacehub.ai/en/')"),("b.setAttribute('aria-label',r[0])","b.setAttribute('aria-label',r[1])"),("$('.zh',role).textContent=R[i][0];$('.en',role).textContent=R[i][1];","$('.zh',role).textContent=R[i][1];"),
  ('演讲与主持','Speaking and hosting'),('联合主办','Co-hosted'),('全球连接','Around the world'),('Applied AI Summit 圆桌，金沙会展中心','Panel at Applied AI Summit, Sands Expo'),('AI 投资开放麦现场','At the AI Investment Open Mic'),('马来西亚东海岸经济特区 ECER 交流','ECER exchange, East Coast Economic Region, Malaysia'),
- ('AI for Good 论坛 Panel 主持','AI for Good forum, panel moderator'),('《笑看风云行善路》导读会 创业分享嘉宾','Guest speaker, reading session of “笑看风云行善路”'),('翡翠山年度思想峰会「重启新增长」分享','Emerald Insight Summit, “Restarting growth”'),('Emerald Insight Summit，SMU','Singapore Management University'),('白鲸出海 Applied AI Summit 对谈嘉宾','Applied AI Summit by Baijing, panel guest'),('Founder Park AGI Playground 受邀创作者','Founder Park AGI Playground, invited creator'),('Invited creator，Gardens by the Bay','Gardens by the Bay, Singapore'),
+ ('AI for Good 论坛 Panel 主持','AI for Good forum, panel moderator'),('《笑看风云行善路》导读会 创业分享嘉宾','Guest speaker, reading session of “Smiling at the Storms, Walking the Path of Giving”'),('翡翠山年度思想峰会「重启新增长」分享','Emerald Insight Summit, “Restarting growth”'),('Emerald Insight Summit，SMU','Singapore Management University'),('白鲸出海 Applied AI Summit 对谈嘉宾','Applied AI Summit by Baijing, panel guest'),('Founder Park AGI Playground 受邀创作者','Founder Park AGI Playground, invited creator'),('Invited creator，Gardens by the Bay','Gardens by the Bay, Singapore'),
  ('吉隆坡 AI 创业交流局','Kuala Lumpur AI Founders Meetup'),('First Kuala Lumpur meetup，Exchange 106','Our first in the city, Exchange 106'),('全球 AI 投资闭门交流','Closed-door session on global AI investment'),('联合发起「沪新 AI 智能体出海挑战赛」','Co-initiated the Shanghai–Singapore AI Agent Global Challenge'),('Global AI Agent challenge，Shanghai','Shanghai'),('具身智能专场 × ConNeXT','Embodied AI session × ConNeXT'),('Embodied AI: Lab to Industry，YMCA','From lab to industry, YMCA'),('AI × Quant Lab 量化共创实验室','AI × Quant Lab co-creation lab'),('AI 投资开放麦 · AI 未来投资家大赛发布','AI Investment Open Mic · launch of the Future AI Investors Competition'),('AI investment open mic，Singapore','Singapore'),('AI 开放麦 × Ahaya 十字路口','AI Open Mic × Ahaya'),('AI open mic，Singapore','Singapore'),
  ('曼谷 · AI 圈首次线下小聚','Bangkok · first AI meetup'),('First community meetup，Bangkok','Our first in the city'),('吉隆坡 · 马来西亚东海岸 ECER 投资交流','Kuala Lumpur · ECER investment exchange'),('Energy & AI infrastructure，Kuala Lumpur','Energy and AI infrastructure'),('北京 · 全球弗雷德奖暨国际经贸文化合作论坛','Beijing · Global Fred Award and trade and culture forum'),('International trade forum，Beijing','International trade forum'),('雅加达 · JABABEKA 考察与合作洽谈','Jakarta · JABABEKA visit'),('Site visit and partnership talks，Jakarta','Site visit and partnership talks'),('深圳 · AI SpaceHub × OpenMax 中国行','Shenzhen · AI SpaceHub × OpenMax China tour'),('China tour，Shenzhen stop','First stop, Shenzhen'),('东京 · 与 TikTok 直播基地团队交流','Tokyo · exchange with a TikTok livestream base team'),('Partner exchange，Tokyo','Partner exchange'),
  ("'06 月'","'06'"),("'08 月'","'08'"),("'09 月'","'09'"),("'11 月'","'11'"),("'12 月'","'12'")])}
