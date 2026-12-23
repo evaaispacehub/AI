@@ -7,7 +7,8 @@
 @tag AI Talent × Business Network / AI 原生能力进化营
 @action 预登记 || Pre-register
 @fact 形式 || 两天线下，小班，中英双语 || Format || Two days in person, small group, Chinese and English
-@fact 日期与费用 || 确定后公布 || Dates and fee || To be announced
+@fact 日期 || 待定，预登记后第一时间通知 || Dates || To be confirmed. Pre-register and we will tell you first
+@fact 费用 || 每人 S$199，含餐 || Fee || S$199 per person, meals included
 @lead 两天时间，带着真实的企业问题，做出一份能写进简历的 AI 作品。 || In two days, work on a real company problem and finish an AI project you can put on your CV.
 ## 适合谁 || Who it is for
 - 留学生和应届生 :: 想接触企业、找实习和工作 || Students and new graduates :: You want to meet companies and find work
@@ -81,6 +82,7 @@
 @action 预登记 || Pre-register
 @fact 适合阶段 || 有明确方向，正在做第一个产品 || Stage || Clear direction, building a first product
 @fact 批次时间 || 确定后公布 || Next intake || To be announced
+@fact 三天孵化营费用 || S$2,600 || Three-day camp fee || S$2,600
 @lead 先证明有人需要，再谈融资。我们陪早期团队走完问题、产品、用户和收入这四关。 || Prove that someone needs it before you raise money. We help early teams through four tests: problem, product, users and revenue.
 ## 我们在找谁 || Who we look for
 - 有明确的问题和目标用户 || A clear problem and a clear user
