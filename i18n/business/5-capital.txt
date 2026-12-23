@@ -25,6 +25,7 @@
 - 一页项目说明 || A one-page project summary
 - 投资人可能追问的问题 || Questions investors are likely to ask
 - 下一步建议：先做用户、先做收入，还是开始融资 || Advice on what comes first: users, revenue or fundraising
+如有费用，我们会在合作前书面说明。 || If there is a fee, we put it in writing before we start.
 评估帮助创始人做准备，不是估值报告，也不代表投资建议。 || The review helps founders prepare. It is not a valuation or investment advice.
 @link business/capital/introductions/ || 资本对接 || Introductions to capital
 
@@ -49,6 +50,7 @@
 ## 我们办过的交流 || Events we have held
 - 2026 年 11 月 :: 与 Implic Capital、IC Combinator 联合举办闭门交流，参加者有 AI 研究者、创业者和长期投资人 || November 2026 :: A closed session with Implic Capital and IC Combinator for AI researchers, founders and long-term investors
 - 2026 年 8 月 :: AI 投资开放麦，讨论价值会流向哪里 || August 2026 :: AI Investment Open Mic, on where value will go
+如有费用，我们会在合作前书面说明。 || If there is a fee, we put it in writing before we start.
 本页不是募资要约，也不构成投资建议。投资决定和尽职调查由双方自行负责。 || This page is not an offer or investment advice. Both sides make their own decisions and carry out their own due diligence.
 @link business/capital/project-review/ || 先做项目评估 || Start with a project review
 
