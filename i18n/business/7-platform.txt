@@ -5,6 +5,7 @@
 @kind 即将上线 || Coming soon
 @img a/project_hex_cluster_bg.jpg
 @fact 状态 || 产品设计与原型阶段 || Status || Product design and prototype
+@fact 内测时间 || 2027 年第二季度 || Beta || Second quarter of 2027
 @action 预登记 || Pre-register
 @lead 说出你想解决的事，平台帮你找到合适的工具、做法和人。 || Say what you want to solve. The platform helps you find the tool, the method and the people.
 ## 要解决的问题 || The problem
@@ -28,6 +29,7 @@ AI 工具越来越多，选对却越来越难。企业不知道从哪里开始�
 @kind 即将上线 || Coming soon
 @img a/rebuild.jpg
 @fact 状态 || 征集首批应用 || Status || Collecting the first apps
+@fact 内测时间 || 2027 年第二季度 || Beta || Second quarter of 2027
 @topic 提交应用：应用与 Agent 生态 || Submit an app: app and agent ecosystem
 @action 提交应用 || Submit an app
 @lead 每个应用都说明能做什么、不能做什么、数据去哪里。 || Every app states what it does, what it cannot do and where your data goes.
@@ -55,6 +57,7 @@ AI 工具越来越多，选对却越来越难。企业不知道从哪里开始�
 @kind 即将上线 || Coming soon
 @img a/ai_market_analytics_1791085084998.jpg
 @fact 状态 || 整理首批工作流 || Status || Preparing the first workflows
+@fact 内测时间 || 2027 年第二季度 || Beta || Second quarter of 2027
 @topic 预登记：工作流与应用资源库 || Pre-registration: library of workflows and app resources
 @action 预登记 || Pre-register
 @lead 别人跑通的做法，拿来改一改就能用。 || Take a method that already works, adjust it and use it.
@@ -78,6 +81,7 @@ AI 工具越来越多，选对却越来越难。企业不知道从哪里开始�
 @kind 即将上线 || Coming soon
 @img a/hero_collaboration_space_1791078709234.jpg
 @fact 状态 || 邀请首批伙伴 || Status || Inviting the first partners
+@fact 内测时间 || 2027 年第二季度 || Beta || Second quarter of 2027
 @topic 加入伙伴网络 || Join the partner network
 @action 申请加入 || Apply to join
 @lead 工具买得到，会装、会教、会维护的人不好找。我们把这些人聚在一起。 || Tools are easy to buy. People who can install, teach and maintain them are harder to find. We are bringing them together.
