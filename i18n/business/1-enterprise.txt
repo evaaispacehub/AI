@@ -1,4 +1,11 @@
 @area enterprise || 企业级 AI 业务重构 || Enterprise AI transformation
+## 服务与价格 || Services and prices
+| 服务 :: 包含什么 :: 价格 || Service :: What is included :: Price
+| AI 智能体工作坊 :: 2 小时小组课，了解 AI 能分担哪些工作，现场做一个小智能体 :: 每人 S$150–300 || Agent workshop :: A two-hour group class: see which work AI can share and build a small agent :: S$150–300 per person
+| 诊断 :: 1 到 2 周。访谈负责人和 2 到 3 个岗位，画出流程，选一个先做的部门，估算工具、成本和回报 :: S$1,500–3,000，签试点时可抵扣试点费 || Diagnosis :: One to two weeks. We interview the owner and two or three roles, map the work, choose the first department and estimate tools, cost and return :: S$1,500–3,000, credited to the pilot fee if you go ahead
+| 试点 :: 4 到 6 周。为一个部门搭建智能体，接入现有系统，培训员工，定好衡量指标 :: S$8,000–20,000 || Pilot :: Four to six weeks. We build agents for one department, connect your systems, train staff and set measures :: S$8,000–20,000
+| 按月托管 :: 每月监控、调整、加入新流程，并提供成效报告，6 个月起 :: 每月 S$800–2,500，工具费另计 || Managed service :: Monthly monitoring, tuning, new workflows and a results report, for at least six months :: S$800–2,500 a month, tool fees extra
+价格以新加坡元计算，是参考范围。我们了解你的流程和系统后，给出书面报价。 || Prices are guide ranges in Singapore dollars. We give a written quote once we understand your processes and systems.
 
 === finance
 @title 金融 || Finance
