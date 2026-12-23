@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>活动签到 · AI SPACEHUB</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/svg+xml" href="../a/logo.svg">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1430);--ink:light-dark(#0b1430,#f3f6ff);--soft:light-dark(#4a5474,#b4bfdf);--line:light-dark(#6b7694,#8794bd);--field:light-dark(#fff,#16214a);--navy:#0b1430;--aqua:#9edcf0;--bad:light-dark(#b3261e,#ffb4b4)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.65 "PingFang SC","Hiragino Sans","Microsoft YaHei",system-ui,sans-serif}
+:lang(ja) body{font-family:"Hiragino Sans","Yu Gothic",system-ui,sans-serif}
+h1,h2,p{margin:0}
+h1{font-size:clamp(28px,8vw,40px);line-height:1.2;font-weight:900;text-wrap:balance}
+h2{font-size:26px;line-height:1.3;font-weight:900}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #2f57ee;outline-offset:3px}
+.in{width:min(480px,100%);margin:auto;padding-inline:20px}
+header{background:var(--aqua);color:var(--navy);padding-bottom:36px}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:64px;margin-bottom:28px;font-weight:900}
+select{min-height:44px;padding:4px 10px;border:2px solid var(--navy);border-radius:99px;background:var(--aqua);color:var(--navy);font-family:inherit;font-weight:700;font-size:16px;line-height:1.4}
+#date{margin-top:12px;font-weight:700}
+main{padding-block:32px 56px}
+label{display:block;font-weight:700;margin-bottom:18px}
+input:not([type=checkbox]){display:block;width:100%;min-height:54px;margin-top:8px;padding:10px 14px;border:2px solid var(--line);border-radius:10px;background:var(--field);color:var(--ink);font-family:inherit;font-weight:500;font-size:18px;line-height:1.4}
+.ck{display:flex;gap:10px;font-weight:500;font-size:15px;color:var(--soft)}
+.ck input{width:22px;height:22px;flex:none;margin:1px 0 0}
+.hp{position:absolute;left:-9999px}
+.go{width:100%;min-height:56px;border:0;border-radius:99px;background:light-dark(#0b1430,#9edcf0);color:light-dark(#fff,#0b1430);font-family:inherit;font-weight:700;font-size:18px;line-height:1.4;cursor:pointer}
+.go:disabled{opacity:.6}
+.alt{display:block;width:100%;min-height:48px;margin-top:14px;border:0;background:none;color:var(--ink);font-family:inherit;font-weight:500;font-size:16px;line-height:1.5;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.er{color:var(--bad);margin-bottom:16px}
+.er:empty{display:none}
+.msg{padding-block:12px}
+.msg p{margin-top:12px;color:var(--soft)}
+.ok{width:72px;height:72px;margin-bottom:20px;border-radius:50%;background:var(--aqua);color:var(--navy);display:grid;place-items:center}
+</style>
+</head>
+<body>
+<header><div class="in">
+<div class="bar"><span>AI SPACEHUB</span><select id="lang" aria-label="Language / 语言 / 言語"><option value="zh">中文</option><option value="en">English</option><option value="ja">日本語</option></select></div>
+<h1 id="name"></h1><p id="date"></p>
+</div></header>
+<main class="in">
+<form id="find" hidden novalidate><p class="er" role="alert"></p><label><span data-t="q"></span><input name="q" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="160"></label><button class="go" data-t="go"></button><button class="alt" type="button" id="toWalk" data-t="toWalk"></button></form>
+<form id="walk" hidden novalidate><p class="er" role="alert"></p><label><span data-t="nm"></span><input name="name" autocomplete="name" maxlength="80"></label><label><span data-t="em"></span><input name="email" type="email" autocomplete="email" maxlength="160"></label><label><span data-t="co"></span><input name="company" autocomplete="organization" maxlength="160"></label><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><label class="ck"><input type="checkbox" name="consent"><span data-t="cs"></span></label><button class="go" data-t="wgo"></button><button class="alt" type="button" id="toFind" data-t="toFind"></button></form>
+<div id="msg" class="msg" tabindex="-1" role="status" hidden><div class="ok" id="tick" aria-hidden="true"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><h2 id="mt"></h2><p id="mp"></p><button class="alt" type="button" id="again" data-t="more"></button></div>
+<noscript>请打开 JavaScript，或到签到台签到。Please turn on JavaScript, or check in at the desk.</noscript>
+</main>
+<script>
+const API='https://app.aispacehub.ai/api/checkin',$=i=>document.getElementById(i),P=new URLSearchParams(location.search),e=P.get('e')||'',k=P.get('k')||'';
+const T={
+zh:{title:'活动签到',q:'报名时填的邮箱、手机号，或 6 位签到码',go:'签到',toWalk:'没有报名？在这里登记',nm:'姓名',em:'邮箱',co:'公司（可不填）',cs:'同意 AI SPACEHUB 保存以上信息，用于本次活动和后续联系。',wgo:'登记并签到',toFind:'已经报名，直接签到',more:'给下一位签到',wait:'请稍等…',empty:'请填写邮箱、手机号或签到码。',form:'请填写姓名和正确的邮箱，并勾选同意。',none:'没有找到你的报名。请检查有没有输错，或在下面登记。',staff:'请到签到台，工作人员会帮你处理。',busy:'试的次数太多了，请到签到台签到。',net:'网络没有连上，请再试一次，或到签到台签到。',
+ done:['签到成功','欢迎参加，祝你今天有收获。'],again:['你已经签到过了','不用再签，直接入场就可以。'],before:['签到还没有开始','签到在活动当天开放，到时再扫一次现场的二维码。'],after:['签到已经结束','谢谢关注，期待下次活动见。'],link:['请扫现场的签到二维码','这个链接不完整。二维码在活动入口，也可以直接到签到台。']},
+en:{title:'Event check-in',q:'The email or phone you registered with, or your 6-character code',go:'Check in',toWalk:'Not registered? Sign up here',nm:'Name',em:'Email',co:'Company (optional)',cs:'I agree that AI SPACEHUB may keep these details for this event and to contact me afterwards.',wgo:'Sign up and check in',toFind:'Already registered? Check in',more:'Check in another guest',wait:'One moment…',empty:'Enter your email, phone number or check-in code.',form:'Enter your name and a valid email, and tick the box to agree.',none:'We could not find your registration. Check for typos, or sign up below.',staff:'Please go to the check-in desk. Our team will help you.',busy:'Too many attempts. Please check in at the desk.',net:'No connection. Try again, or check in at the desk.',
+ done:['You’re checked in','Welcome, and enjoy the event.'],again:['You’re already checked in','No need to do it again. Come on in.'],before:['Check-in isn’t open yet','It opens on the day of the event. Scan the QR code at the venue again then.'],after:['Check-in has closed','Thank you for your interest. We hope to see you next time.'],link:['Scan the QR code at the venue','This link is incomplete. The code is at the entrance, or you can go to the check-in desk.']},
+ja:{title:'イベント受付',q:'お申し込み時のメールアドレス、電話番号、または6桁の受付コード',go:'受付する',toWalk:'お申し込みがまだの方はこちら',nm:'お名前',em:'メールアドレス',co:'会社名（任意）',cs:'AI SPACEHUB が上記の情報を、本イベントおよび今後のご連絡のために保存することに同意します。',wgo:'登録して受付する',toFind:'お申し込み済みの方はこちら',more:'次の方の受付をする',wait:'少々お待ちください…',empty:'メールアドレス、電話番号、または受付コードを入力してください。',form:'お名前と正しいメールアドレスを入力し、同意にチェックを入れてください。',none:'お申し込みが見つかりませんでした。入力内容をご確認いただくか、下からご登録ください。',staff:'受付カウンターへお越しください。スタッフがご案内します。',busy:'入力回数が上限に達しました。受付カウンターへお越しください。',net:'接続できませんでした。もう一度お試しいただくか、受付カウンターへお越しください。',
+ done:['受付が完了しました','ようこそ。どうぞお楽しみください。'],again:['すでに受付済みです','そのままご入場ください。'],before:['受付はまだ始まっていません','受付はイベント当日に始まります。当日、会場のQRコードをもう一度読み取ってください。'],after:['受付は終了しました','ありがとうございました。次回お会いできるのを楽しみにしています。'],link:['会場のQRコードを読み取ってください','このリンクは不完全です。QRコードは会場入口にあります。受付カウンターでも承ります。']}};
+let L='zh',info=null,msg='',err=['',''];
+function draw(){const t=T[L];document.documentElement.lang=L==='zh'?'zh-CN':L;document.title=t.title+' · AI SPACEHUB';$('lang').value=L;document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t[x.dataset.t]);
+ $('name').textContent=info&&((L==='en'?info.nameEn:L==='ja'?info.nameJa:'')||info.name)||t.title;$('date').textContent=info&&info.date?new Intl.DateTimeFormat({zh:'zh-CN',en:'en-GB',ja:'ja-JP'}[L],{dateStyle:'full',timeZone:'UTC'}).format(new Date(info.date+'T00:00:00Z')):'';
+ document.querySelectorAll('.er').forEach((x,i)=>x.textContent=t[err[i]]||'');if(msg){$('mt').textContent=t[msg][0];$('mp').textContent=t[msg][1];$('tick').hidden=!/done|again/.test(msg);$('again').hidden=!/done|again/.test(msg)}}
+function show(x){for(const i of['find','walk','msg'])$(i).hidden=i!==x}
+function say(m){msg=m;show('msg');draw();$('msg').focus()}
+async function call(b){const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);try{const r=await fetch(API,{method:'POST',signal:c.signal,headers:{'content-type':'application/json'},body:JSON.stringify({e,k,lang:L,...b})});return await r.json()}catch{return{ok:false,why:'net'}}finally{clearTimeout(t)}}
+async function send(f,i,b){const g=f.querySelector('.go');if(g.disabled)return;g.disabled=true;g.textContent=T[L].wait;const r=await call(b);g.disabled=false;if(r.ok){f.reset();err=['',''];say(r.again?'again':'done');return}
+ if(['before','after','link'].includes(r.why))return say(r.why);err[i]=['none','staff','busy','net','form'].includes(r.why)?r.why:'net';draw();f.querySelector('input').focus()}
+$('find').onsubmit=v=>{v.preventDefault();const q=v.target.q.value.trim();if(!q){err[0]='empty';draw();v.target.q.focus();return}send(v.target,0,{act:'find',q})};
+$('walk').onsubmit=v=>{v.preventDefault();const f=v.target,n=f.elements.name.value.trim(),m=f.elements.email.value.trim();if(!n||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)||!f.elements.consent.checked){err[1]='form';draw();(!n?f.elements.name:!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)?f.elements.email:f.elements.consent).focus();return}send(f,1,{act:'walk',name:n,email:m,company:f.elements.company.value.trim(),website:f.elements.website.value,consent:true})};
+$('toWalk').onclick=()=>{const q=$('find').q.value.trim();if(q.includes('@'))$('walk').elements.email.value=q;show('walk');$('walk').elements.name.focus()};$('toFind').onclick=()=>{show('find');$('find').q.focus()};$('again').onclick=()=>{msg='';show('find');draw();$('find').q.focus()};
+$('lang').onchange=v=>{L=v.target.value;try{localStorage.setItem('lang',L)}catch{}draw()};
+{let s;try{s=localStorage.getItem('lang')}catch{}const m=(navigator.language||'').slice(0,2);L=T[location.hash.slice(1)]?location.hash.slice(1):T[s]?s:T[m]?m:'en'}
+draw();
+(async function start(){if(!e||!k)return say('link');const r=await call({act:'info'});if(!r.ok){if(r.why==='net'||r.why==='busy'){show('find');err[0]=r.why;return draw()}return say('link')}info=r;r.phase==='open'?(show('find'),draw()):say(r.phase)})();
+</script>
+</body>
+</html>
