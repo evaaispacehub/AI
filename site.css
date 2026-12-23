@@ -1306,3 +1306,5 @@ nav a.lang{display:inline-block!important}.mdin .lang{display:none}
 html[lang=en] .hero .zh{letter-spacing:.02em}
 html[lang=en] .node b{font-size:15px}
 @media(min-width:1101px){html[lang=en] .xtabs button{letter-spacing:0;padding:11px 14px}}
+/* mid-width windows: keep the globe clear of the heading text */
+@media(min-width:901px) and (max-width:1279px){.hglobe{width:min(100%,calc(100vh - 64px));margin-left:0}}
