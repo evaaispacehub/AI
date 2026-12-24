@@ -136,3 +136,5 @@ figure.net{height:660px;border-radius:24px}.lg{grid-template-columns:1fr 1fr;lef
 @media(max-width:700px){.mt .tag{font-size:clamp(11.5px,3cqw,24px)}.mt [data-p^=r]{--d:8cqw;transform:translate(8cqw,-50%)}.mt [data-p^=r]:after{right:calc(100% + 8cqw - 5px)}}
 @media(max-width:700px){.mt [data-p^=l]{--d:6cqw;transform:translate(calc(-100% - 6cqw),-50%)}.mt [data-p^=l]:after{left:calc(100% + 6cqw - 5px)}}
 .conc .hero .w{z-index:1}
+@media(max-width:700px){.glass .hero>img{margin-top:20px;-webkit-mask-image:linear-gradient(transparent,#000 25%);mask-image:linear-gradient(transparent,#000 25%)}}
+@media(max-width:700px){.ah{gap:24px;font-size:22px}}
