@@ -90,7 +90,7 @@ def page(pg,g,F,C,EN):
     f=F[pg['slug']];q=E(json.dumps([x[g] for x in f['q']],ensure_ascii=False,separators=(',',':')))
     h1=E(H)
     for x in('的 AI 方案','数据中心','算力市场','智能算力市场','进化营','全球渠道网络','全球出海中枢','视频大师课','挑战大赛','100 人计划','零售行业白皮书','AI 慈善白皮书','投资逻辑大赛','生态大会','生态对接','合规落地','量化试验室','伙伴网络','资源库','创造营'):h1=h1.replace(x,f'<b>{x}</b>',1) if h1.count('<b>')==0 else h1
-    if g==0 and h1.find('<b>')>0:h1='<span>'+h1.replace(' · <b>','<b>').replace('<b>','</span><b>',1)
+    if g==0 and h1.find('<b>')>0:h1='<span>'+h1.replace(' · <b>','<b>').replace(' <b>','&nbsp;<b>').replace('<b>','</span><b>',1)
     src=pg['src'] and f'<section class="src"><div class="w"><h2>{("数据来源","Sources")[g]}</h2><div><ul>'+''.join(f'<li><a href="{E(u)}" target="_blank" rel="noopener">{E(t[g])}</a></li>' for u,t in pg['src'])+f'</ul><p>{("数据按来源发布时的口径引用，做决定前请查看原文。","Figures follow each source’s own definitions. Read the original before you decide.")[g]}</p></div></div></section>' or ''
     wa=('提交以后，可以直接加入 WhatsApp 群，第一时间收到消息。','After you send it, you can join our WhatsApp group for the latest news.')[g]
     return f'''<!DOCTYPE html>

@@ -93,7 +93,7 @@ def big(t):
     m=re.match(r'^(.*?)([\d,.]+)\s*(.*)$',t)
     return f'{f"<small>{m[1]}</small>" if m[1] else ""}{m[2]}<small>{m[3]}</small>' if m else t
 def nums(p,s,figs=(),cls='',**k):
-    r=s.of('=');li=''.join(f'<div><dt>{x[1]}</dt><dd{" class=lg" if len(x[0])>(6 if p.th=="col" else 11) else ""}>{big(x[0])}</dd>{fig(figs[i]) if i<len(figs) else ""}</div>' for i,x in enumerate(r))
+    r=s.of('=');li=''.join(f'<div><dt>{x[1]}</dt><dd{" class=lgn" if len(x[0])>(6 if p.th=="col" else 11) else ""}>{big(x[0])}</dd>{fig(figs[i]) if i<len(figs) else ""}</div>' for i,x in enumerate(r))
     b=items(s);ul='<ul class="ck2">'+''.join(f'<li><b>{n}</b></li>' for n,v in b)+'</ul>' if b else '';nt=s.note();a,z=(nt,[]) if not b else ([x[0] for k_,x in s.rows if k_=='p' and x[0] in nt],[])
     return wrap(f'nums n{len(r)} {cls}',s,f'<dl>{li}</dl>{P(a,"nt")}{ul}',False)
 def price(p,s,rng,cls='pan',**k):
@@ -215,13 +215,20 @@ def bands(F,g,W,H):
         for i in range(n-1,0,-1):L+=f'C{f(pos[i][k][1])} {f(y(i-.5))} {f(pos[i-1][k][1])} {f(y(i-.5))} {f(pos[i-1][k][1])} {f(y(i-1))}'
         s+=f'<path d="{L}V0Z" fill="{K[k][0]}" stroke="{K[k][0]}" stroke-width=".6"/>'
     wd=lambda t,z:sum(1 if ord(c)>255 else .52 for c in t)*z+8
+    best={}  # on the short pages each name is written once, where its band is widest
     for i,r in enumerate(rows):
         for k,_ in r:
+            w=pos[i][k][1]-pos[i][k][0]
+            if w>best.get(k,(0,))[0]:best[k]=(w,i)
+    for i,r in enumerate(rows):
+        for k,_ in r:
+            if n<8 and best[k][1]!=i:continue
             a,b=pos[i][k];w=b-a;t=K[k][2+g];z=(13 if m else 18)
             if w>W*.42 and i>=n-2:z=20 if m else 36
             tries=[[t]]
             if g==0 and ' ' in t:q=t.replace('与 ','与|').split('|') if '与 ' in t else t.split(' ');tries+=[q]
             elif g==0 and len(t)>2:q=-(-len(t)//2);tries+=[[t[:q],t[q:]]]+([[t[j:j+2] for j in range(0,len(t),2)]] if len(t)>4 else [])+([list(t)] if len(t)<5 and h>90 else [])
+            elif g==0 and len(t)==2 and h>50:tries+=[list(t)]
             elif ' ' in t:q=t.split(' ');tries+=[[' '.join(q[:-(-len(q)//2)]),' '.join(q[-(-len(q)//2):])],q]
             for ls in tries:
                 if max(wd(x,z) for x in ls)<=w and len(ls)*z*1.25<=h*1.02:
