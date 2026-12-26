@@ -17,6 +17,8 @@ const acts={1:'1',2:'2',3:'5',4:'3',5:'4'};
 $$('.act').forEach(b=>b.onclick=()=>{tab(acts[b.dataset.act]);$('.xtabs').scrollIntoView({block:'start'})});
 $$('[data-xgo]').forEach(a=>a.addEventListener('click',()=>tab(a.dataset.xgo)));
 $$('.hexb').forEach(b=>b.onclick=()=>{$$('.hexb').forEach(x=>x.classList.toggle('on',x===b));$$('.pjd').forEach(p=>p.classList.toggle('on',p.dataset.pjd===b.dataset.pj))});
+// links back from the business pages: #business-0 to #business-6 open that business
+const bz=location.hash.match(/^#business-([0-6])$/);if(bz){$$('.hexb')[bz[1]].click();addEventListener('load',()=>document.getElementById('explore').scrollIntoView())}
 $$('.xall').forEach(b=>b.onclick=()=>$$('details',b.closest('.xp')).forEach(d=>d.open=b.dataset.all==='1'));
 // dated events change status by themselves: upcoming, under way, ended
 $$('[data-when]').forEach(e=>{const[a,b]=e.dataset.when.split('/').map(x=>+new Date(x)),n=Date.now();if(n<a)return;const end=n>b,t=end?'Ended':'In progress';e.querySelectorAll('.ac>span,.xbadge,.os>span,.live>span').forEach(x=>x.textContent=t);

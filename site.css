@@ -1308,3 +1308,13 @@ html[lang=en] .node b{font-size:15px}
 @media(min-width:1101px){html[lang=en] .xtabs button{letter-spacing:0;padding:11px 14px}}
 /* mid-width windows: keep the globe clear of the heading text */
 @media(min-width:901px) and (max-width:1279px){.hglobe{width:min(100%,calc(100vh - 64px));margin-left:0}}
+
+/* tags that open a business detail page */
+.subs a.tg{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px;font-size:14px;text-decoration:none;color:#f3f7ff;border-color:rgba(156,192,255,.6);transition:background .15s,border-color .15s}
+.subs a.tg::after{content:"→";color:#9cc0ff}
+.subs a.tg:hover{background:rgba(74,125,255,.24);border-color:#9cc0ff}
+.subs a.tg:focus-visible{outline:2px solid #6ef3ff;outline-offset:2px}
+html.light .subs a.tg{color:#0b1430;border-color:rgba(29,78,216,.5)}
+html.light .subs a.tg::after{color:#1d4fd8}
+html.light .subs a.tg:hover{background:rgba(29,78,216,.08);border-color:#1d4fd8}
+@media(max-width:620px){.subs a.tg{min-height:44px}}

@@ -1,0 +1,114 @@
+@area capital || AI 投资与资本连接 || AI investment and capital
+
+=== project-review
+@title AI 项目评估与梳理 || AI project review and preparation
+@kind 服务内容 || Service
+@img a/market_intelligence_suite_1791084858411.jpg
+@lead 见投资人之前，先把自己问清楚。我们用八个问题检查项目，并告诉你先补哪一项。 || Question yourself before investors do. We check your project with eight questions and tell you which gap to close first.
+## 八个问题 || Eight questions
+| 方面 :: 我们会问 :: 有力的证据 || Area :: We ask :: Strong evidence
+| 问题 :: 谁在为它付出时间或金钱？ :: 用户原话、现有替代方案 || Problem :: Who spends time or money on it today? :: Users’ words, current alternatives
+| 市场 :: 第一批客户有多少，怎么找到？ :: 自下而上的估算 || Market :: How many first customers are there and how do you reach them? :: A bottom-up estimate
+| 产品 :: 现在能做到什么？ :: 可以打开的 Demo || Product :: What does it do today? :: A demo we can open
+| AI 优势 :: 换一个更强的模型后，你还剩下什么？ :: 数据、流程、渠道 || AI advantage :: What is left when a stronger model arrives? :: Data, workflow, distribution
+| 用户增长 :: 有多少人在持续使用？ :: 留存和使用频率 || Traction :: How many people keep using it? :: Retention and frequency
+| 商业模式 :: 用得越多，赚得越多还是亏得越多？ :: 单个客户毛利 || Business model :: Does more use earn more or lose more? :: Gross margin per customer
+| 创始团队 :: 为什么是你们？ :: 过往作品、分工 || Founders :: Why you? :: Past work, division of roles
+| 执行 :: 接下来三个月交付什么？ :: 按周的计划和记录 || Execution :: What will you ship in three months? :: Weekly plan and record
+## 流程 || Process
+1. 提交资料 :: 项目介绍、Demo 和现有数据。 || Send material :: Deck, demo and the data you have.
+2. 面谈 :: 创始人回答八个问题，我们记录证据和缺口。 || Interview :: Founders answer the eight questions. We note evidence and gaps.
+3. 书面反馈 :: 每一项的判断、理由和要补的内容。 || Written feedback :: A view on each item, the reason and what to add.
+4. 修改材料 :: 一起整理介绍、数据和常见问答。 || Prepare :: We work with you on the deck, data and likely questions.
+## 你会拿到什么 || What you get
+- 八项评估和优先顺序 || Eight findings, in order of priority
+- 一页项目说明 || A one-page project summary
+- 投资人可能追问的问题 || Questions investors are likely to ask
+- 下一步建议：先做用户、先做收入，还是开始融资 || Advice on what comes first: users, revenue or fundraising
+如有费用，我们会在合作前书面说明。 || If there is a fee, we put it in writing before we start.
+评估帮助创始人做准备，不是估值报告，也不代表投资建议。 || The review helps founders prepare. It is not a valuation or investment advice.
+@link business/capital/introductions/ || 资本对接 || Introductions to capital
+
+=== introductions
+@title 资本对接 || Introductions to capital
+@kind 服务内容 || Service
+@img a/private_ceo_roundtable_1791084907186.jpg
+@lead 把合适的项目介绍给合适的投资人。双方都同意，我们才安排见面。 || We introduce the right project to the right investor, and only when both sides agree.
+## 对创始人 || For founders
+- 先看阶段、地区和行业是否吻合，不群发资料 || We match stage, region and sector first. We never mass-mail your deck
+- 见面前帮你了解投资人关注什么 || We tell you what the investor cares about before you meet
+- 见面后收集真实反馈，包括不投的理由 || We collect honest feedback afterwards, including why they passed
+## 对投资人 || For investors
+- 说清楚阶段、金额和不看的方向，我们按条件筛选 || Tell us stage, size and what you avoid. We screen on those terms
+- 项目资料有统一格式，数据注明来源和日期 || Projects come in one format, with sources and dates for the data
+- 可以参加访谈、闭门交流和路演，先认识人，再看项目 || Join interviews, closed sessions and pitch events. Meet the people first
+## 怎么推进 || How it works
+1. 双方登记 :: 创始人提交项目，投资人说明方向。 || Both sides sign up :: Founders submit a project. Investors state their focus.
+2. 筛选 :: 核实基本信息，看证据是否够。 || Screen :: We check basic facts and evidence.
+3. 双向确认 :: 先发一页匿名说明，双方有兴趣再交换资料。 || Mutual consent :: We send an anonymous one-page summary first. Both sides then agree to share more.
+4. 见面与跟进 :: 安排会面，记录下一步。 || Meet and follow up :: We arrange the meeting and note what comes next.
+## 我们办过的交流 || Events we have held
+- 2026 年 11 月 :: 与 Implic Capital、IC Combinator 联合举办闭门交流，参加者有 AI 研究者、创业者和长期投资人 || November 2026 :: A closed session with Implic Capital and IC Combinator for AI researchers, founders and long-term investors
+- 2026 年 8 月 :: AI 投资开放麦，讨论价值会流向哪里 || August 2026 :: AI Investment Open Mic, on where value will go
+如有费用，我们会在合作前书面说明。 || If there is a fee, we put it in writing before we start.
+本页不是募资要约，也不构成投资建议。投资决定和尽职调查由双方自行负责。 || This page is not an offer or investment advice. Both sides make their own decisions and carry out their own due diligence.
+@link business/capital/project-review/ || 先做项目评估 || Start with a project review
+
+=== quant-lab
+@title AI × Quant Lab 量化试验室 || AI × Quant Lab
+@kind 计划介绍 || Programme
+@img p/e19-3.jpg
+@action 我要报名 || Register
+@topic 报名：AI × Quant Lab 量化策略沙龙 || Registration: AI × Quant Lab
+@lead 学生、交易员、研究者和开发者一起，把一个想法从数据做到回测，再一起找它的漏洞。 || Students, traders, researchers and developers take an idea from data to backtest, then look for its flaws together.
+@fact 时间 || 隔周六 14:00–17:30（新加坡时间） || Time || Every other Saturday, 14:00–17:30 SGT
+@fact 地点 || 新加坡 || Location || Singapore
+## 研究路径 || From idea to evidence
+1. 想法 :: 写成可以被证明是错的假设。 || Idea :: State it so that it can be proven wrong.
+2. 数据 :: 检查来源、缺失和未来信息泄漏。 || Data :: Check sources, gaps and look-ahead bias.
+3. 研究 :: 用 AI 协助查文献、写代码、提出因子。 || Research :: Use AI to read papers, write code and suggest factors.
+4. 回测 :: 加入交易成本、滑点和延迟。 || Backtest :: Add costs, slippage and delay.
+5. 同行评审 :: 大家一起判断，这是信号还是噪音。 || Peer review :: Decide together whether it is signal or noise.
+## 讨论的主题 || Topics
+- 时序深度学习 || Deep learning for time series
+- 多因子挖掘与因子失效 || Finding factors, and why they stop working
+- 财报和新闻的情绪量化 || Measuring sentiment in reports and news
+- AI 智能体如何参与研究流程 || How AI agents take part in research
+## 一场活动怎么进行 || How a session runs
+| 时间 :: 环节 || Time :: Part
+| 14:00 :: 理论与架构 || 14:00 :: Theory and architecture
+| 15:15 :: 代码实操 || 15:15 :: Hands-on code
+| 16:30 :: 开放讨论与策略评审 || 16:30 :: Open discussion and strategy review
+## 适合谁 || Who should come
+懂一点 Python 或统计会更容易跟上。没有策略也可以来，带一个问题就行。 || Some Python or statistics helps. You do not need a strategy. Bring a question.
+## 合作范围 || Scope of the partnership
+活动由 AI SPACEHUB 主办，与学生组织 NUS ConNeXT 协同。合作仅限学生社团层面，不是新加坡国立大学的官方项目。活动内容用于学习和研究，不构成投资建议。 || AI SPACEHUB hosts the lab with NUS ConNeXT, a student organisation. The partnership is at student-society level and is not an official National University of Singapore programme. Sessions are for learning and research, not investment advice.
+@link events/quant-lab/ || 查看下一场并报名 || See the next session and register
+
+=== investment-challenge
+@title AI 时代投资逻辑大赛 || AI-Era Investment Thesis Challenge
+@kind 赛事介绍 || Competition
+@img p/e11-2.jpg
+@fact 形式 || 线上，uSMART 官方活动平台 || Format || Online, on uSMART’s official platform
+@fact 赛程与规则 || 以 uSMART 官方页面为准 || Schedule and rules || See uSMART’s official page
+@lead 比的是你怎么想：为什么看好、什么情况下算错、怎样控制风险。 || It is about how you think: why you believe it, when you would be wrong and how you control risk.
+## 一份好的投资逻辑 || What a good thesis contains
+| 部分 :: 要回答的问题 || Part :: Question to answer
+| 观点 :: 用一句话说清楚，你认为会发生什么？ || View :: In one sentence, what do you think will happen?
+| 理由 :: 哪些变化支持它？数据从哪里来？ || Reason :: Which changes support it? Where is the data from?
+| 时间 :: 多久可以验证？ || Time :: How long until you can check it?
+| 反面 :: 出现什么情况，你会承认自己错了？ || Counter-case :: What would make you admit you are wrong?
+| 风险 :: 最多愿意承受多少损失？ || Risk :: How much loss will you accept?
+## AI 可以帮什么 || How AI can help
+- 整理财报、新闻和行业资料 || Sort reports, news and industry data
+- 从反方立场挑战你的观点 || Argue against your view
+- 检查计算和前后矛盾 || Check calculations and contradictions
+判断和责任仍然属于你自己。AI 给出的数字要回到原始来源核对。 || Judgement and responsibility stay with you. Check every number from AI against the original source.
+## 怎样参加 || How to take part
+1. 打开官方页面 :: 查看当前赛程、资格和规则。 || Open the official page :: Read the current schedule, eligibility and rules.
+2. 报名 :: 在 uSMART 平台完成。 || Register :: Complete this on uSMART’s platform.
+3. 写下逻辑 :: 用上面的五个部分整理观点。 || Write your thesis :: Use the five parts above.
+4. 复盘 :: 赛后比较判断和结果，看清是能力还是运气。 || Review :: Compare your judgement with the result. Was it skill or luck?
+## 合作范围 || Scope of the partnership
+我们与 uSMART 的合作仅限于本赛事和约定的专项研讨。投资有风险，本页不构成投资建议。 || Our partnership with uSMART covers only this competition and agreed seminars. Investing carries risk. This page is not investment advice.
+@link events/investment-2026/ || 查看赛事页面 || See the competition page

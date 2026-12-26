@@ -1,0 +1,263 @@
+@area compute || 全球数据中心与算力 || Global data centres and compute
+## 我们可以做什么 || What we can do
+- 梳理需求 :: 把负载、地点、预算和时间写成一页说明 || Define the need :: We put workload, location, budget and timing on one page
+- 匹配资源 :: 介绍数据中心、云和电力伙伴，先核实容量是否真的可用 || Match resources :: We introduce data centre, cloud and power partners and check that capacity is really available
+- 项目对接 :: 安排会面和实地考察，跟进到双方做出决定 || Connect the project :: We arrange meetings and site visits and follow up until both sides decide
+我们目前的算力业务集中在马来西亚、印尼、泰国和澳大利亚。 || Our compute work currently centres on Malaysia, Indonesia, Thailand and Australia.
+## 算力租赁与采购 || Compute rental and purchase
+按你的用途寻找可租用或采购的算力。我们先核实供应、交付时间和合同条件，再给你报价。 || We look for compute you can rent or buy for your workload. We check supply, delivery time and contract terms before we quote.
+询价时请在表单里写清楚： || To ask for a quote, please tell us in the form:
+- 用途 :: 训练、微调还是推理 || Use :: Training, fine-tuning or inference
+- 规模和时长 :: 需要多少算力，用多久，什么时候开始 || Size and term :: How much compute, for how long and from when
+- 地点和数据要求 :: 数据可以放在哪个国家，有没有合规限制 || Location and data :: Which countries may hold the data, and any compliance limits
+- 方式 :: 按月租用、长期合同还是购买设备 || Arrangement :: Monthly rental, a long-term contract or buying equipment
+跨境租用和采购要符合出口管制和当地法规，报价前会一起核对。 || Cross-border rental and purchase must meet export controls and local law. We check this with you before quoting.
+
+=== singapore
+@title 新加坡 || Singapore
+@h1 新加坡数据中心与算力市场 || Data centres and compute in Singapore
+@kind 市场分析 || Market analysis
+@img a/singapore_hq_exterior_1791084944417.jpg
+@lead 名额少、要求高、位置好。适合放总部、控制节点和对延迟敏感的业务，大规模训练通常要看周边。 || Scarce, demanding and well placed. It suits headquarters, control nodes and latency-sensitive work. Large training clusters usually go nearby.
+## 关键数字 || Key figures
+= 200 MW :: 2026 年 8 月分配给四家运营商的新容量，每家 50 MW || 200 MW :: new capacity allocated to four operators in August 2026, 50 MW each
+= 50% :: 新项目的电力至少一半要来自低碳能源 || 50% :: of power for new projects must come from low-carbon sources
+= 4.9% :: 托管机房空置率 || 4.9% :: vacancy in co-location facilities
+## 怎么看这个市场 || Reading the market
+新加坡在 2019 年暂停新建数据中心，2022 年 7 月放宽，2023 年试点分配了 80 MW。第二轮申请 2025 年 12 月开放，结果是 Digital Realty、Equinix、吉宝和 STT GDC 入选，项目在裕廊岛。政府计划在 18 到 24 个月后评估要不要再开一轮。 || Singapore paused new data centres in 2019, relaxed the pause in July 2022 and allocated 80 MW in a 2023 pilot. The second call opened in December 2025. Digital Realty, Equinix, Keppel and ST Telemedia GDC were chosen, with sites on Jurong Island. The government will review the need for another call in 18 to 24 months.
+## 机会与限制 || Openings and limits
+| 方面 :: 情况 :: 对你意味着什么 || Area :: Situation :: What it means for you
+| 供给 :: 新增容量由政府分配 :: 新进入者更现实的路是租用或合作 || Supply :: Government allocates new capacity :: Leasing or partnering is more realistic than building
+| 能源 :: 新建项目要有低碳电力方案，PUE 目标低于 1.3 :: 绿色电力和液冷供应商有机会 || Energy :: New builds need a low-carbon power plan, with a PUE target below 1.3 :: Openings for green power and liquid cooling suppliers
+| 位置 :: 靠近金融、云和区域总部客户 :: 适合推理、控制节点和灾备 || Location :: Close to finance, cloud and regional headquarters :: Suits inference, control nodes and backup
+| 成本 :: 高于周边市场 :: 训练和批处理可以放到柔佛或巴淡 || Cost :: Higher than neighbouring markets :: Put training and batch work in Johor or Batam
+^ 四家运营商获分配（DCD，2026 年 8 月 21 日） || Four operators selected (DCD, 21 August 2026) || https://www.datacenterdynamics.com/en/news/singapore-govt-allocates-200mw-of-power-for-four-data-center-developers-on-jurong-island/
+^ 第二轮申请规则（Morgan Lewis，2026 年 3 月） || Rules of the second call (Morgan Lewis, March 2026) || https://www.morganlewis.com/pubs/2026/03/singapore-announces-data-center-capacity-allocation-call
+^ 空置率：莱坊 2026 年数据（NST，2026 年 8 月 31 日） || Vacancy: Knight Frank 2026 (NST, 31 August 2026) || https://www.nst.com.my/amp/business/economy/2026/08/1522642/johor-data-centre-boom-hits-capacity-wall
+
+=== malaysia
+@title 马来西亚 || Malaysia
+@h1 马来西亚数据中心与算力市场 || Data centres and compute in Malaysia
+@kind 市场分析 || Market analysis
+@img a/malaysia_ai_campus_1791084773156.jpg
+@lead 柔佛已经是亚太第三大市场。现在的问题从“有没有地”变成“有没有电、有没有水、能不能批”。 || Johor is already Asia-Pacific’s third-largest market. The question has moved from land to power, water and approval.
+## 关键数字 || Key figures
+= 1,110 MW :: 柔佛已投运的 IT 容量，仅次于东京和新加坡 || 1,110 MW :: live IT capacity in Johor, behind only Tokyo and Singapore
+= 8,542 MW :: 柔佛的在建与规划容量，区域最大 || 8,542 MW :: Johor’s pipeline, the largest in the region
+= 0.7% :: 柔佛托管机房空置率 || 0.7% :: vacancy in Johor’s co-location facilities
+## 怎么看这个市场 || Reading the market
+马来西亚的数据中心政策正在从广泛招商转向挑选项目，看重用电、用水、可持续和基础设施准备。非 AI 项目从 2024 年起基本停批，据报道约三成的申请被拒绝。100 MW 以上的项目按新电价，能源成本会增加 10% 到 14%。 || Malaysia is moving from open promotion to choosing projects by power use, water use, sustainability and infrastructure readiness. Non-AI proposals have been largely halted since 2024, and close to 30% of proposals were reportedly rejected. New tariffs raise energy costs by 10% to 14% for sites above 100 MW.
+## 机会与限制 || Openings and limits
+| 方面 :: 情况 :: 对你意味着什么 || Area :: Situation :: What it means for you
+| 位置 :: 柔佛紧邻新加坡 :: 新加坡放控制节点，柔佛放训练和大规模推理 || Location :: Johor sits next to Singapore :: Control nodes in Singapore, training and large-scale inference in Johor
+| 电力 :: 供应紧张，电价上升 :: 先确认并网时间，再谈土地 || Power :: Tight supply, rising tariffs :: Confirm the grid date before you discuss land
+| 用水 :: 成为审批条件之一 :: 节水冷却和再生水方案有需求 || Water :: Now part of approval :: Demand for low-water cooling and recycled water
+| 税收 :: 柔佛—新加坡经济特区对 AI 供应链等合格投资给 5% 企业税率，最长 15 年 :: 符合条件的服务和制造企业可以申请 || Tax :: The Johor-Singapore zone offers a 5% corporate tax rate for up to 15 years for qualifying investments, including the AI supply chain :: Qualifying service and manufacturing firms can apply
+## 国家方向 || National direction
+《国家 AI 行动计划 2026–2030》有 28 项举措，目标是新增 30 万到 50 万个 AI 相关岗位，并在 2030 年进入全球 AI 准备度前十。 || The National AI Action Plan 2026–2030 has 28 initiatives. It aims for 300,000 to 500,000 new AI-related jobs and a top-ten place in global AI readiness by 2030.
+^ 莱坊 2026 年数据中心图谱（NST，2026 年 8 月 31 日） || Knight Frank Data Centre Atlas 2026 (NST, 31 August 2026) || https://www.nst.com.my/amp/business/economy/2026/08/1522642/johor-data-centre-boom-hits-capacity-wall
+^ BMI 马来西亚数据中心概览（Business Today，2026 年 10 月 9 日） || BMI’s Malaysia overview (Business Today, 9 October 2026) || https://www.businesstoday.com.my/2026/10/09/bmis-malaysia-data-centre-overview/
+^ 柔新经济特区税务优惠（马来西亚财政部） || Johor-Singapore zone incentives (Ministry of Finance, Malaysia) || https://www.mof.gov.my/portal/en/news/press-release/js-sez-incentive-package-to-drive-high-value-investments-into-johor
+^ 国家 AI 行动计划 || National AI Action Plan || https://ai.gov.my/faq/national-ai-action-plan-2026-2030-fact-sheet/
+
+=== indonesia-thailand
+@title 印尼及泰国 || Indonesia and Thailand
+@h1 印尼与泰国数据中心市场 || Data centres in Indonesia and Thailand
+@kind 市场分析 || Market analysis
+@img a/thailand_tech_gateway_1791084800328.jpg
+@lead 印尼看雅加达和巴淡，泰国看东部走廊。两个市场都还有空位，也都开始挑项目。 || In Indonesia, look at Jakarta and Batam. In Thailand, look at the eastern corridor. Both still have room, and both now choose their projects.
+## 关键数字 || Key figures
+= 约 340 MW :: 雅加达已投运容量，另有约 1.5 GW 在建与规划 || About 340 MW :: live in Jakarta, with a pipeline of about 1.5 GW
+= 400 MW 以上 :: 巴淡的在建与规划容量 || Over 400 MW :: in the pipeline in Batam
+= 7,280 亿泰铢 :: 2025 年泰国 36 个数据中心项目申请的投资额 || THB 728 billion :: across 36 data centre applications in Thailand in 2025
+## 印尼 || Indonesia
+雅加达是主要的规模市场。巴淡到新加坡的延迟低于 5 毫秒，有 15 条以上已建和规划的海缆，经济特区提供最长 20 年的免税期，并允许 100% 外资。2026 年 8 月的报道统计，四家企业在印尼公布的 AI 数据中心容量合计约 2,170 MW，这些是目标，不是已投运容量。 || Jakarta is the main market for scale. Batam is under five milliseconds from Singapore, has more than 15 existing and planned submarine cables, and offers tax holidays of up to 20 years with 100% foreign ownership in its special economic zones. An August 2026 count put the AI capacity announced by four companies at about 2,170 MW. These are targets, not live capacity.
+## 泰国 || Thailand
+2026 年 1 月，泰国投资促进委员会批准了 7 个数据中心项目，总额超过 960 亿泰铢。申请集中在罗勇、春武里和北榄。2025 年底起，享受优惠的项目三年内要让泰国人占管理和专业岗位的一半以上，还要满足 PUE 和用水标准。东部走廊以外的项目优惠更多。 || In January 2026, Thailand’s Board of Investment approved seven data centre projects worth more than THB 96 billion. Applications cluster in Rayong, Chonburi and Samut Prakan. Since late 2025, promoted projects must fill at least half of management and specialist roles with Thai staff within three years and meet PUE and water standards. Projects outside the eastern corridor receive more benefits.
+## 两个市场怎么选 || Choosing between them
+| 你要的是 :: 先看 || If you need :: Look first at
+| 靠近新加坡客户的低延迟容量 :: 巴淡 || Low-latency capacity close to customers in Singapore :: Batam
+| 印尼本地用户和企业客户 :: 雅加达 || Indonesian users and enterprises :: Jakarta
+| 制造业、旅游和医疗的本地推理 :: 泰国 || Local inference for manufacturing, tourism and health :: Thailand
+| 现成的托管空间 :: 两地都有。托管空置率雅加达 20.5%，曼谷 23.3% || Ready co-location space :: Both. Vacancy is 20.5% in Jakarta and 23.3% in Bangkok
+## 我们在当地 || On the ground
+我们在 2026 年考察了雅加达的 JABABEKA 园区，也在曼谷办了第一次 AI 圈线下聚会。 || In 2026 we visited the JABABEKA estate near Jakarta and held our first AI meetup in Bangkok.
+^ BMI 谈巴淡与雅加达（TechNode Global，2026 年 4 月 14 日） || BMI on Batam and Jakarta (TechNode Global, 14 April 2026) || https://technode.global/2026/04/14/bmi-sees-batam-emerging-as-compliance-led-data-center-hub-while-jakarta-retains-structural-dominance/
+^ 印尼四家企业的 AI 项目（Katadata，2026 年 8 月 31 日） || Four AI projects in Indonesia (Katadata, 31 August 2026) || https://katadata.co.id/digital/teknologi/6a955d2909221/indonesia-kebanjiran-proyek-ai-data-center-2170-mw-diburu-empat-pemain-global
+^ 泰国 BOI 批准七个项目（The Nation，2026 年 1 月 15 日） || Thailand approves seven projects (The Nation, 15 January 2026) || https://www.nationthailand.com/business/tech/40061267
+^ 空置率：莱坊 2026 年数据（NST，2026 年 8 月 31 日） || Vacancy: Knight Frank 2026 (NST, 31 August 2026) || https://www.nst.com.my/amp/business/economy/2026/08/1522642/johor-data-centre-boom-hits-capacity-wall
+
+=== australia
+@title 澳大利亚 || Australia
+@h1 澳大利亚数据中心与算力市场 || Data centres and compute in Australia
+@kind 市场分析 || Market analysis
+@img a/ai_market_analytics_1791085084998.jpg
+@lead 需求增长很快，规则也在成形。谁能带来新的电力，谁就更容易落地。 || Demand is growing fast and the rules are taking shape. Projects that bring new power will find it easier to land.
+## 关键数字 || Key figures
+= 5 TWh :: 数据中心目前的年用电量 || 5 TWh :: used by data centres each year today
+= 约 34 TWh :: 澳大利亚能源市场运营机构预计十年后的用电量 || About 34 TWh :: expected in ten years by the market operator, AEMO
+= 225 个 :: 2026 年预测所依据的已知项目 || 225 :: known projects behind the 2026 forecast
+## 怎么看这个市场 || Reading the market
+开发集中在新南威尔士和维多利亚。预测本身也提醒大家谨慎：2025 年以来，超过 40% 的项目退出或在并网流程里倒退；成熟数据中心平均只用到并网容量的一半左右。 || Development concentrates in New South Wales and Victoria. The forecast also urges caution. More than 40% of projects since 2025 have dropped out or slipped back in the connection process, and mature sites use only about half of their connection capacity.
+## 新规则的方向 || Where the rules are heading
+联邦政府在 2026 年 7 月提出全国性标准，预计 2027 年初由议会通过。目前公布的是方向，没有具体门槛。 || The federal government proposed national standards in July 2026 and expects parliament to pass them in early 2027. They set a direction. No thresholds have been published.
+- 按用电量支持新的发电项目 || Support new generation in line with the power used
+- 承担应付的电网成本 || Pay a fair share of grid costs
+- 承担额外的供水设施 || Pay for any extra water infrastructure
+## 机会与限制 || Openings and limits
+| 方面 :: 情况 :: 对你意味着什么 || Area :: Situation :: What it means for you
+| 可再生能源 :: 新标准会推动购电协议和配套发电 :: 能源、储能和数据中心可以一起谈 || Renewables :: New standards will push power purchase agreements and on-site generation :: Energy, storage and data centres can be discussed together
+| 并网 :: 排队项目多，退出也多 :: 核实项目处在哪个阶段 || Grid :: Many projects queue and many leave :: Check which stage a project has reached
+| 客户 :: 政府、金融和科研对本地数据有要求 :: 适合主权云和行业推理 || Customers :: Government, finance and research want data kept locally :: Suits sovereign cloud and industry inference
+^ AEMO 预测（iTnews，2026 年 8 月 25 日） || AEMO forecast (iTnews, 25 August 2026) || https://www.itnews.com.au/news/aemo-predicts-seven-fold-rise-in-data-centre-power-use-over-next-decade-628396
+^ 全国标准提案（CommBank，2026 年 7 月 21 日） || Proposed national standards (CommBank, 21 July 2026) || https://www.commbank.com.au/articles/newsroom/2026/July/new-rules-aim-to-keep-the-data-centre-power-boom-off-your-bill.html
+
+=== germany
+@title 德国 || Germany
+@h1 德国数据中心与算力市场 || Data centres and compute in Germany
+@kind 市场分析 || Market analysis
+@img a/europe_munich_london_skyline.jpg
+@lead 进入欧洲工业客户的主要入口。规则细，手续长，客户一旦选定就合作很久。 || The main door to Europe’s industrial customers. Rules are detailed and approvals slow, but customers stay for years.
+## 关键数字 || Key figures
+= 3,300 MW :: 2026 年 IT 接入容量，2025 年是 2,980 MW || 3,300 MW :: IT connected load in 2026, up from 2,980 MW in 2025
+= 670 MW :: 其中用于 AI 和高性能计算的容量，占 20% || 670 MW :: of that is for AI and high-performance computing, a 20% share
+= 235 亿欧元 :: 2026 年数据中心投资，比上一年增加 57% || €23.5 billion :: invested in 2026, up 57% on the year before
+## 怎么看这个市场 || Reading the market
+联邦政府在 2026 年 3 月 18 日通过数据中心战略，目标是到 2030 年把总容量增加一倍，AI 和高性能计算容量增加到四倍。Bitkom 按目前趋势估计，2030 年会达到约 5,500 MW，比目标少约 500 MW。黑森州约有 1,200 MW，法兰克福一带是核心；勃兰登堡在建约 1,300 MW。 || On 18 March 2026 the federal government adopted a data centre strategy. By 2030 it wants to double total capacity and quadruple AI and high-performance computing. On current trends, Bitkom expects about 5,500 MW, roughly 500 MW short. Hesse has about 1,200 MW, centred on the Frankfurt area. Brandenburg has about 1,300 MW under construction.
+## 机会与限制 || Openings and limits
+| 方面 :: 情况 :: 对你意味着什么 || Area :: Situation :: What it means for you
+| 并网 :: 计划从先到先得改成按项目成熟度排序 :: 准备充分的项目会更快 || Grid :: First come, first served is to give way to project readiness :: Well-prepared projects will move faster
+| 能效 :: 政府准备修订能效法，PUE 要求会更务实 :: 关注修订进度，余热利用仍是加分项 || Efficiency :: The efficiency act is to be revised with more practical PUE rules :: Watch the revision. Reusing waste heat still helps
+| 数据主权 :: 政府采购倾向欧洲供应商 :: 海外公司最好找德国或欧洲伙伴 || Data sovereignty :: Public buyers lean towards European suppliers :: Foreign companies should find a German or European partner
+| 工业客户 :: 制造、汽车和化工需要本地推理 :: 用一个工厂场景切入 || Industrial customers :: Manufacturing, cars and chemicals need local inference :: Enter with one factory use case
+^ Bitkom 德国数据中心报告（2026 年 11 月 3 日） || Bitkom on German data centres (3 November 2026) || https://www.bitkom.org/index%2ephp/Presse/Presseinformation/KI-Boom-treibt-Rechenzentren-in-Deutschland
+^ 德国数据中心战略解读（Ashurst Perkins Coie） || Germany’s data centre strategy explained (Ashurst Perkins Coie) || https://www.ashurstperkinscoie.com/en/insights/germany-national-data-centre-strategy/
+
+=== china
+@title 中国 || China
+@h1 中国智能算力市场 || AI compute in China
+@kind 市场分析 || Market analysis
+@img a/china_hardware_hub_1791084756800.jpg
+@lead 全球第二大智能算力市场，也是模型、硬件和应用团队最密集的地方。我们看重的是把这里的技术带到海外。 || The world’s second-largest AI compute market, with a dense mix of models, hardware and app teams. We focus on taking that technology abroad.
+## 关键数字 || Key figures
+= 2,185 EFLOPS :: 智能算力规模（FP16，2026 年 6 月底），同比增长 177% || 2,185 EFLOPS :: of AI compute (FP16, end of June 2026), up 177% in a year
+= 1,556 万架 :: 在用标准机架（2026 年 6 月） || 15.56 million :: standard racks in use (June 2026)
+= 71.4% :: 全国算力设施整体上架率 || 71.4% :: of rack space is filled nationwide
+## 八大枢纽 || Eight national hubs
+“东数西算”工程在 2022 年启动，八个枢纽集中了全国八成以上的智能算力。 || The East Data, West Computing project began in 2022. Its eight hubs hold more than 80% of the country’s AI compute.
+| 枢纽 :: 集群 :: 特点 || Hub :: Cluster :: Known for
+| 京津冀 :: 张家口 :: 单向时延控制在 2 毫秒内 || Beijing-Tianjin-Hebei :: Zhangjiakou :: One-way latency within two milliseconds
+| 长三角 :: 芜湖 :: 通用、智能、超级和量子计算 || Yangtze River Delta :: Wuhu :: General, AI, super and quantum computing
+| 粤港澳大湾区 :: 韶关 :: 承接港澳数据运算 || Greater Bay Area :: Shaoguan :: Processes data from Hong Kong and Macao
+| 成渝 :: 天府、重庆 :: 与新疆的风光能源联动 || Chengdu-Chongqing :: Tianfu, Chongqing :: Linked to wind and solar power in Xinjiang
+| 内蒙古 :: 和林格尔 :: 绿电占比超过 85% || Inner Mongolia :: Horinger :: More than 85% green power
+| 贵州 :: 贵安 :: 水电和天然冷却 || Guizhou :: Gui’an :: Hydropower and natural cooling
+| 甘肃 :: 庆阳 :: 以国产芯片为主 || Gansu :: Qingyang :: Mostly domestic chips
+| 宁夏 :: 中卫 :: 干燥凉爽，适合自然冷却 || Ningxia :: Zhongwei :: Dry and cool, good for free cooling
+## 两个方向的机会 || Openings in both directions
+- 走出去 :: 模型、推理服务、机房设备和冷却方案进入东南亚 || Outbound :: Models, inference services, equipment and cooling enter Southeast Asia
+- 走进来 :: 海外企业在中国运营，需要本地云、本地模型和合规方案 || Inbound :: Foreign companies operating in China need local cloud, local models and a compliance plan
+- 跨境之前 :: 先确认数据出境、出口管制和客户所在地的规定 || Before crossing borders :: Check data export rules, export controls and the rules where the customer is
+^ 工信部数据（新华网，2026 年 7 月 20 日） || Ministry of Industry data (Xinhua, 20 July 2026) || https://www.news.cn/tech/20260720/63025e398f234092b9876272271417fb/c.html
+^ 八大枢纽（新华网，2026 年 10 月 28 日） || The eight hubs (Xinhua, 28 October 2026) || https://www.news.cn/liangzi/20261028/10b2f863eb2944ec9966c36c8df1cb15/c.html
+
+=== japan
+@title 日本 || Japan
+@h1 日本数据中心与算力市场 || Data centres and compute in Japan
+@kind 市场分析 || Market analysis
+@img a/tokyo_hardware_showcase_1791084919837.jpg
+@lead 需求明确，愿意付费。真正的瓶颈是并网时间，还有能把 AI 装进业务流程的人。 || Demand is clear and customers pay. The bottlenecks are grid connection and people who can fit AI into a business process.
+## 关键数字 || Key figures
+= 6.16 GW :: 2034 财年数据中心用电需求预测，2025 财年是 0.47 GW || 6.16 GW :: forecast data centre demand in fiscal 2034, from 0.47 GW in fiscal 2025
+= 约 90% :: 集中在东京和大阪的数据中心比例 || About 90% :: of data centres are in Tokyo and Osaka
+= 最长 10 年 :: 部分地区的并网等待时间 || Up to 10 years :: wait for a grid connection in some areas
+## 怎么看这个市场 || Reading the market
+东京和大阪的土地与电网都很紧，政府正在推动数据中心分散到其他地区。五年 2,100 亿日元的支持计划，对在两地以外、使用 100% 脱碳电力的运营者，补助最高可达投资成本的一半。把计算任务在各地机房之间实时调度的试验也已经开始。 || Land and grid are tight in Tokyo and Osaka, so the government wants data centres to spread out. A five-year, JPY 210 billion programme can cover up to half of investment costs outside the two cities for operators on 100% decarbonised power. Trials that shift computing between sites in real time have also begun.
+## 机会与限制 || Openings and limits
+| 方面 :: 情况 :: 对你意味着什么 || Area :: Situation :: What it means for you
+| 选址 :: 北海道、九州等地受到更多关注 :: 与地方政府和电力公司一起谈 || Location :: Regions such as Hokkaido and Kyushu draw more interest :: Talk with local government and the utility together
+| 并网 :: 有企业申请的容量比实际需要多 :: 核实排队的真实进度 || Grid :: Some operators ask for more capacity than they need :: Verify real progress in the queue
+| 企业客户 :: 看重质量、现场支持和长期合同 :: 软件要搭配驻场和行业方案 || Enterprise customers :: They value quality, on-site support and long contracts :: Pair software with on-site staff and an industry solution
+## 我们在东京看到的 || What we saw in Tokyo
+2026 年 6 月，我们在东京和当地的直播电商团队交流。他们的说法很直接：日本不缺 AI 工具，缺的是懂业务、能把 AI 用进流程的人。 || In June 2026 we met a live-commerce team in Tokyo. They were direct: Japan has plenty of AI tools. It lacks people who know the business and can put AI into the process.
+@link tokyo/ || 东京活动 || Tokyo event
+^ 日本数据中心瓶颈与政策（Shulman Advisory，2026 年 3 月 3 日） || Bottlenecks and policy (Shulman Advisory, 3 March 2026) || https://shulman-advisory.com/japans-data-center-build-out-bottlenecks-and-strategic-direction/
+
+=== south-korea
+@title 韩国 || South Korea
+@h1 韩国数据中心与算力市场 || Data centres and compute in South Korea
+@kind 市场分析 || Market analysis
+@img a/ai_compute_datacenter_1791084817196.jpg
+@lead 政府目标很大，由大集团主导。外部公司的机会在设备、软件和首都圈以外的配套。 || The government’s target is large and big groups lead. Openings for others lie in equipment, software and support outside the capital region.
+## 关键数字 || Key figures
+= 18.4 GW :: 政府提出的 2035 年 AI 数据中心容量目标 || 18.4 GW :: government target for AI data centre capacity by 2035
+= 8.4 GW :: 其中 2029 年前的第一阶段，计划投资 550 万亿韩元 || 8.4 GW :: in phase one by 2029, with KRW 550 trillion of planned investment
+= 2027 年 2 月 :: AI 数据中心特别法预计生效 || February 2027 :: when the AI data centre special act is due to take effect
+## 特别法改变了什么 || What the special act changes
+国会在 2026 年 5 月 7 日通过了 AI 数据中心特别法。 || The National Assembly passed the act on 7 May 2026.
+- 各项许可由科学技术信息通信部一个窗口受理 || One window at the Ministry of Science and ICT handles permits
+- 主管部门逾期未处理，视为批准 || A permit counts as granted if it is not processed in time
+- 一定规模以下的新建和扩建项目，免做电力系统影响评估 || New or expanded sites below a set size skip the power impact assessment
+- 首都圈以外的项目可以直接向可再生能源发电方购电 || Sites outside the capital region can buy power directly from renewable generators
+## 机会与限制 || Openings and limits
+| 方面 :: 情况 :: 对你意味着什么 || Area :: Situation :: What it means for you
+| 主导者 :: SK、GS 和 Naver 负责第一阶段 :: 从供应商或合作方切入 || Who leads :: SK, GS and Naver run phase one :: Enter as a supplier or partner
+| 电网 :: 西南地区缺少输电线路和变电站 :: 储能和电力设备有需求 || Grid :: The south-west lacks lines and substations :: Demand for storage and power equipment
+| 项目进度 :: SKT 与 AWS 的蔚山项目计划 2027 年下半年投运 :: 可以当作观察市场的第一个指标 || Progress :: SKT’s Ulsan site with AWS plans to open in the second half of 2027 :: A first signal to watch
+目标很大，能不能按时完成要看电网和资金。做决定前，请以已开工的项目为准。 || The targets are ambitious and depend on grid and funding. Base decisions on projects already under construction.
+^ 18.4 GW 计划（Light Reading，2026 年 6 月 30 日） || The 18.4 GW plan (Light Reading, 30 June 2026) || https://www.lightreading.com/data-centers/south-korea-plans-massive-18-4gw-ai-data-center-buildout-by-2035
+^ 特别法内容（亚洲经济，2026 年 5 月 8 日） || The special act (Asia Business Daily, 8 May 2026) || https://view.asiae.co.kr/en/article/2026050810223387429
+^ 电网与企业分工（亚洲经济，2026 年 6 月 30 日） || Grid and company roles (Asia Business Daily, 30 June 2026) || https://view.asiae.co.kr/en/article/2026063010193043188
+
+=== vietnam
+@title 越南 || Vietnam
+@h1 越南数据中心与算力市场 || Data centres and compute in Vietnam
+@kind 市场分析 || Market analysis
+@img a/vietnam_hcmc_skyline.jpg
+@lead 起点低、增长快，外资可以全资进入。先把数据规则和电力弄清楚。 || A small base, quick growth and room for full foreign ownership. Get data rules and power clear first.
+## 关键数字 || Key figures
+= 221 MW :: 41 个在运数据中心的总电力容量 || 221 MW :: total power capacity across 41 active data centres
+= 100% :: 视业务内容，外资可以全资持有数据中心企业 || 100% :: foreign ownership is possible, depending on the activity
+= 10 条 :: 到 2030 年计划拥有的国际海缆 || 10 :: submarine cables planned by 2030
+## 正在建设的项目 || Projects under way
+| 项目 :: 容量 :: 进度 || Project :: Capacity :: Status
+| Viettel，胡志明市 :: 140 MW :: 2025 年动工，计划 2030 年完成 || Viettel, Ho Chi Minh City :: 140 MW :: Started in 2025, due in 2030
+| CMC Telecom，胡志明市 :: 首期 30 MW，可扩到 120 MW :: 已获批准 || CMC Telecom, Ho Chi Minh City :: 30 MW, expandable to 120 MW :: Approved
+| STT GDC 与 VNG :: 60 MW :: 计划 2026 年完成 || STT GDC and VNG :: 60 MW :: Due in 2026
+## 规则变化 || Rule changes
+| 规则 :: 生效时间 :: 关注点 || Rule :: In force :: Why it matters
+| 《电信法》中有关数据中心的规定 :: 2024 年 7 月 :: 没有设外资比例上限 || Telecommunications Law, data centre rules :: July 2024 :: Sets no foreign ownership ceiling
+| 《个人数据保护法》 :: 2026 年 1 月 1 日 :: 个人数据的处理和跨境 || Personal Data Protection Law :: 1 January 2026 :: Handling personal data and moving it abroad
+| 《投资法》 :: 2026 年 3 月 1 日 :: 投资手续 || Law on Investment :: 1 March 2026 :: Investment procedures
+| 《网络安全法》 :: 2026 年 7 月 1 日 :: 系统与数据安全义务 || Cybersecurity Law :: 1 July 2026 :: Duties on systems and data security
+另外，2025 年第 57 号法令允许大用电户直接向可再生能源发电方购电。 || Decree 57 of 2025 also lets large users buy power directly from renewable generators.
+## 适合谁先进入 || Who should go first
+- 已经有越南用户，需要降低延迟的应用公司 || App companies with users in Vietnam who need lower latency
+- 服务制造企业的本地推理和边缘计算团队 || Teams that offer local inference and edge computing to manufacturers
+- 能带电力、冷却或运维能力的设备与服务商 || Suppliers who bring power, cooling or operations skills
+^ 美国商务部：越南数据中心 || US Department of Commerce: Vietnam data centres || https://www.trade.gov/market-intelligence/vietnam-data-centers
+^ 越南数据中心法规要点（Duane Morris，2026 年 10 月 7 日） || Vietnam data centre rules (Duane Morris, 7 October 2026) || https://blogs.duanemorris.com/vietnam/2026/10/07/vietnam-data-centers-what-you-must-know-before-investing-building-operating/
+
+=== united-states
+@title 美国 || United States
+@h1 美国数据中心与算力市场 || Data centres and compute in the United States
+@kind 市场分析 || Market analysis
+@img a/market_intelligence_suite_1791084858411.jpg
+@lead 全球最大的市场，也决定了别处的价格和供应。多数亚洲公司更适合先做用户，再考虑投资。 || The largest market in the world sets prices and supply elsewhere. Most Asian companies should begin as customers and consider investment later.
+## 关键数字 || Key figures
+= 176 TWh :: 2023 年数据中心用电量，约占全国 4.4% || 176 TWh :: used by data centres in 2023, about 4.4% of US electricity
+= 11.8% :: 2030 年预计占比，基准情景；预测区间 9.5% 到 15.3% || 11.8% :: expected share in 2030 in the reference case, within a range of 9.5% to 15.3%
+= 649 TWh :: 2030 年预计用电量，基准情景 || 649 TWh :: expected use in 2030 in the reference case
+## 怎么看这个市场 || Reading the market
+劳伦斯伯克利国家实验室在 2026 年 6 月更新了预测。区间很宽，说明 AI 服务器的数量、利用率和寿命都还不确定。电力已经成为扩张速度的主要限制。 || Lawrence Berkeley National Laboratory updated its forecast in June 2026. The wide range shows how uncertain the number, use and lifetime of AI servers still are. Power has become a main limit on how fast the market can grow.
+## 三种进入方式 || Three ways in
+| 方式 :: 适合 :: 先确认 || Route :: Suits :: Check first
+| 租用云和推理服务 :: 有美国用户的应用公司 :: 数据位置、合同期限、退出条款 || Rent cloud and inference :: App companies with US users :: Data location, contract length, exit terms
+| 托管 :: 已有自己设备和稳定负载 :: 可用电力和扩容时间 || Co-location :: Companies with their own equipment and steady load :: Available power and time to expand
+| 供应设备和服务 :: 冷却、配电、运维企业 :: 认证、关税、本地售后 || Supply equipment and services :: Cooling, power and operations companies :: Certification, tariffs, local support
+## 对亚洲公司的影响 || What it means for companies in Asia
+- 美国需求会影响全球设备的交货时间和价格，采购要留出余量 || US demand affects delivery times and prices worldwide, so allow a margin when you buy
+- 跨境使用先进算力，要先确认出口管制和最终用途 || Check export controls and end use before using advanced compute across borders
+- 训练放在美国、推理靠近亚洲用户，是值得比较的组合 || Training in the US with inference close to users in Asia is worth comparing
+^ 劳伦斯伯克利国家实验室报告（2026 年 6 月） || Lawrence Berkeley National Laboratory report (June 2026) || https://eta-publications.lbl.gov/publications/united-states-data-center-energy-2025
+^ 美国国会研究处问答（2026 年 5 月更新） || Congressional Research Service FAQ (updated May 2026) || https://www.everycrsreport.com/reports/R48646.html

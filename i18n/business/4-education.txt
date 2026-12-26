@@ -1,0 +1,192 @@
+@area education || AI 教育与创业孵化 || AI education and startup incubation
+
+=== ai-talent-camp
+@title AI 原生能力进化营 || AI Talent × Business Network
+@kind 课程与大纲 || Course and syllabus
+@img p/e11-1.jpg
+@tag AI Talent × Business Network / AI 原生能力进化营
+@action 预登记 || Pre-register
+@fact 形式 || 两天线下，小班，中英双语 || Format || Two days in person, small group, Chinese and English
+@fact 日期 || 待定，预登记后第一时间通知 || Dates || To be confirmed. Pre-register and we will tell you first
+@fact 费用 || 每人 S$199，含餐 || Fee || S$199 per person, meals included
+@lead 两天时间，带着真实的企业问题，做出一份能写进简历的 AI 作品。 || In two days, work on a real company problem and finish an AI project you can put on your CV.
+## 适合谁 || Who it is for
+- 留学生和应届生 :: 想接触企业、找实习和工作 || Students and new graduates :: You want to meet companies and find work
+- 职场人士 :: 想把 AI 真正用进每天的工作 || Working professionals :: You want AI in your daily work
+- 想创业的人 :: 想找到方向、队友和资源 || Aspiring founders :: You want direction, teammates and support
+不要求会写代码。 || You do not need to code.
+## 开课前：先测一测 || Before the course: a skills check
+线上检测约 25 分钟，得到两张能力图：AI 能力六项，创业能力六项。自评不计分，只看答对的题和做对的任务。 || An online check of about 25 minutes gives you two skill charts: six AI skills and six founder skills. Self-ratings do not count. Only correct answers and completed tasks do.
+| AI 能力 :: 创业能力 || AI skills :: Founder skills
+| 判断什么时候该用 AI :: 找到真问题和真用户 || Knowing when to use AI :: Finding a real problem and real users
+| 和 AI 协作到可以交付 :: 用 AI 快速做出原型 || Working with AI until the result is ready :: Building a prototype quickly with AI
+| 核查 AI 的错误 :: 获得第一批用户 || Checking AI for mistakes :: Reaching first users
+| 搭建自动化流程 :: 算清商业模式和 AI 成本 || Building automated workflows :: Working out the business model and AI costs
+| 保护数据，承担责任 :: 沟通、说服和成交 || Handling data responsibly :: Communicating, persuading and closing
+| 选对场景，算清投入产出 :: 每周迭代 || Choosing uses and judging return :: Improving every week
+## 第一天：看懂 || Day 1: Understand
+1. 岗位正在怎样改变 :: AI 能做什么、不能做什么，企业现在需要哪些人。 || How jobs are changing :: What AI can and cannot do, and whom companies need now.
+2. 限时简报练习 :: 读一份长报告，20 分钟交一页决策简报，导师点评。 || Timed briefing :: Read a long report, deliver a one-page decision brief in 20 minutes and get mentor feedback.
+3. 找错练习 :: 从 AI 写的报告里找出数字、引用和逻辑错误。 || Find the errors :: Spot wrong numbers, sources and logic in an AI-written report.
+4. 从业者分享与晚餐交流 :: 创始人和企业管理者讲真实经历。 || Speakers and dinner :: Founders and company leaders share real experience.
+## 第二天：做出来 || Day 2: Build
+1. 企业出题 :: 企业带来正在面对的真实问题。 || Company brief :: Companies bring problems they face today.
+2. 分组搭建 :: 每组配导师，完成流程、方案或 Demo。 || Build in teams :: Each team has a mentor and finishes a workflow, plan or demo.
+3. 向企业汇报 :: 3 分钟讲清问题、方案、证据和请求。 || Present to the company :: Three minutes on the problem, solution, proof and request.
+4. 复测与下一步 :: 再测一次，找到适合你的路径。 || Check again :: Repeat the skills check and choose your next step.
+## 你会带走什么 || What you take away
+- 入营前和结营后的两份能力报告 || Skill reports from before and after the course
+- 一份围绕企业问题的 AI 作品 || An AI project built on a company problem
+- 企业和导师的书面反馈 || Written feedback from the company and mentors
+- 结营证书 || A certificate
+## 结营以后 || After the course
+三条路径：找实习和工作、参加企业挑战、进入创业孵化。推荐依据是已经验证的能力，不是分数排名。 || Three paths follow: internships and jobs, company challenges or the startup incubator. We recommend people on verified skills, not on a ranking.
+@link business/education/incubator/ || AI 创业孵化器 || AI startup incubator
+
+=== ai-creation-camp
+@title AI 人才创造营 || AI Creation Camp
+@kind 课程与大纲 || Course and syllabus
+@img a/thailand_tech_gateway_1791084800328.jpg
+@tag AI Creation Camp / AI 人才创造营
+@action 预登记 || Pre-register
+@fact 形式 || 线下项目制，新加坡与马来西亚 || Format || Project-based, in person, in Singapore and Malaysia
+@fact 日期与费用 || 确定后公布 || Dates and fee || To be announced
+@lead 从一个想法开始，用 AI 做出作品并公开展示。内容、应用、工作流都可以。 || Start with an idea, make it with AI and show it in public. It can be content, an app or a workflow.
+## 和进化营有什么不同 || How it differs from AI Talent × Business Network
+| 课程 :: 重点 :: 结果 || Course :: Focus :: Result
+| AI 原生能力进化营 :: 解决企业的问题 :: 一份企业方案或 Demo || AI Talent × Business Network :: Solving a company’s problem :: A plan or demo for the company
+| AI 人才创造营 :: 做出自己的作品 :: 一件公开展示的作品 || AI Creation Camp :: Making something of your own :: A piece shown in public
+## 课程大纲 || Syllabus
+1. 选题 :: 从自己的经历和目标用户里找题目，写一页作品说明。 || Choose a subject :: Find it in your experience and your audience, then write a one-page brief.
+2. 工具与流程 :: 按文字、图像、视频、应用四类认识工具，搭出自己的制作流程。 || Tools and workflow :: Learn tools for text, image, video and apps, and set up your own process.
+3. 第一版 :: 当天做出能看、能用的初稿，互相测试。 || First version :: Finish something people can see or use that day and test each other’s work.
+4. 反馈与修改 :: 导师和真实用户提意见，至少改两轮。 || Feedback and revision :: Mentors and real users respond. You revise at least twice.
+5. 版权与责任 :: 素材来源、人物肖像、AI 标注和平台规则。 || Rights and responsibility :: Source material, likeness, AI labels and platform rules.
+6. 展示 :: 公开讲解作品，收集第一批用户的反应。 || Show :: Present your work and collect reactions from first users.
+## 三个创作方向 || Three tracks
+- 内容 :: 短片、品牌视频、图文 || Content :: Short films, brand videos, articles
+- 应用 :: 网页、小工具、聊天助手 || Apps :: Web pages, small tools, chat assistants
+- 工作流 :: 把一件重复的事自动化 || Workflows :: Automate one repeated task
+## 怎样算完成 || What counts as finished
+- 作品可以公开打开或播放 || Anyone can open or play it
+- 至少有一位不认识你的人用过或看过，并给出反馈 || At least one stranger has used or watched it and given feedback
+- 能说清楚哪些由 AI 完成，哪些由你决定 || You can say what AI did and what you decided
+## 合作方 || Partners
+新加坡的人才创造营是我们与 NVIC 新益国际学院共建的三大平台之一。马来西亚的课程与马来西亚汉文化中心合作。 || In Singapore, the camp is one of three platforms we are building with NVIC. In Malaysia, we work with the Malaysian Han Culture Centre.
+@link business/education/aigc-masterclass/ || 马来西亚 AIGC 视频大师课 || AIGC video masterclass, Malaysia
+
+=== incubator
+@title AI 创业孵化器 || AI startup incubator
+@kind 计划介绍 || Programme
+@img p/e33-2.jpg
+@action 预登记 || Pre-register
+@fact 适合阶段 || 有明确方向，正在做第一个产品 || Stage || Clear direction, building a first product
+@fact 批次时间 || 确定后公布 || Next intake || To be announced
+@fact 三天孵化营费用 || S$2,600 || Three-day camp fee || S$2,600
+@lead 先证明有人需要，再谈融资。我们陪早期团队走完问题、产品、用户和收入这四关。 || Prove that someone needs it before you raise money. We help early teams through four tests: problem, product, users and revenue.
+## 我们在找谁 || Who we look for
+- 有明确的问题和目标用户 || A clear problem and a clear user
+- 创始人能自己用 AI 做出原型 || Founders who can build a prototype with AI
+- 愿意每周交付、每周面对用户 || Willing to ship and face users every week
+- 从第一天就考虑多个市场 || Thinking about more than one market from day one
+## 四个阶段 || Four stages
+1. 检测与面谈 :: 看能力、项目和团队，确定是否合适。 || Skills check and interview :: We look at skills, project and team and decide on fit.
+2. 三天孵化营 :: 集中把想法做成 Demo，补上商业模式。 || Three-day camp :: Turn the idea into a demo and work out the business model.
+3. 路演 :: 向投资人和企业展示，拿到直接反馈。 || Pitch day :: Present to investors and companies and hear what they think.
+4. 90 天陪跑 :: 每周看用户、收入和产品进展，对接试点客户。 || 90 days of support :: Weekly review of users, revenue and product, with introductions to pilot customers.
+## 三天孵化营大纲 || Three-day camp syllabus
+| 时间 :: 内容 :: 当天交付 || Day :: Topics :: Due by evening
+| 第一天 :: 用户访谈、问题验证、范围取舍 :: 一页问题说明，包含用户原话 || Day 1 :: User interviews, checking the problem, cutting scope :: A one-page problem statement in users’ own words
+| 第二天 :: 用 AI 搭建产品，处理异常，请外人试用 :: 能完成一个核心动作的 Demo || Day 2 :: Build with AI, handle errors, let outsiders try it :: A demo that completes one key task
+| 第三天 :: 定价、AI 调用成本、获客、路演练习 :: 收支测算和 3 分钟路演 || Day 3 :: Pricing, cost of AI calls, finding customers, pitch practice :: Unit economics and a three-minute pitch
+## 我们看重的证据 || The evidence we value
+| 关卡 :: 证据 || Test :: Evidence
+| 问题 :: 至少 5 次用户访谈，知道他们现在怎么解决、花多少钱 || Problem :: At least five user interviews, showing how they solve it now and what it costs
+| 产品 :: 可以演示，也有外部用户用过 || Product :: A working demo that outsiders have used
+| 获客 :: 72 小时内获得 20 个真实注册 || Reaching users :: 20 real sign-ups within 72 hours
+| 收入 :: 算得清每个客户的毛利 || Revenue :: You can work out the gross margin per customer
+## 入选后得到什么 || What selected teams receive
+- 导师和创始人同伴 || Mentors and fellow founders
+- 企业试点和合作伙伴的引荐 || Introductions to pilot customers and partners
+- 路演和投资人交流机会 || Pitch events and meetings with investors
+- 新加坡落地与东南亚市场的建议 || Advice on Singapore and Southeast Asia
+孵化器是我们与 NVIC 新益国际学院共建的三大平台之一。合作条件会在入选前书面说明。 || The incubator is one of three platforms we are building with NVIC. We put the terms in writing before you join.
+@link business/capital/project-review/ || AI 项目评估与梳理 || AI project review and preparation
+
+=== aigc-masterclass
+@title 马来西亚 AIGC 视频大师课 || AIGC video masterclass, Malaysia
+@kind 课程与大纲 || Course and syllabus
+@img a/malaysia_ai_campus_1791084773156.jpg
+@action 预登记 || Pre-register
+@fact 地点 || 马来西亚 || Location || Malaysia
+@fact 时间 || 2026–2027 年，开课日期确定后公布 || Time || 2026–2027, dates to be announced
+@fact 合作方 || 马来西亚汉文化中心 || Partner || Malaysian Han Culture Centre
+@lead 从脚本到成片，学会用 AI 做一支可以发布的视频。 || From script to final cut, learn to make a video with AI that is ready to publish.
+## 适合谁 || Who it is for
+- 品牌和市场人员 :: 需要持续产出视频 || Brand and marketing teams :: You need a steady flow of video
+- 创作者 :: 想提高效率，尝试新的风格 || Creators :: You want to work faster and try new styles
+- 教育与文化机构 :: 想把内容做成影像 || Education and culture organisations :: You want to put your content on screen
+不要求有拍摄或剪辑经验。 || No filming or editing experience is needed.
+## 课程大纲 || Syllabus
+| 单元 :: 学什么 :: 练习 || Unit :: What you learn :: Exercise
+| 1. 创意与脚本 :: 确定观众、信息和时长，用 AI 起草多个版本 :: 一份 30 秒脚本 || 1. Idea and script :: Set the audience, message and length, then draft versions with AI :: A 30-second script
+| 2. 分镜与画面 :: 镜头语言、角色和场景保持一致 :: 6 到 8 个分镜 || 2. Storyboard and image :: Shots, and keeping characters and settings consistent :: Six to eight frames
+| 3. 生成视频 :: 图生视频、动作和镜头控制、挑选素材 :: 一组可用镜头 || 3. Generating video :: Image to video, motion and camera control, choosing takes :: A set of usable shots
+| 4. 声音 :: 配音、音乐、音效和多语言字幕 :: 中文、英文或马来文版本 || 4. Sound :: Voice, music, effects and subtitles in several languages :: A version in Chinese, English or Malay
+| 5. 剪辑成片 :: 节奏、字幕、不同平台的画幅 :: 横版和竖版各一支 || 5. Final edit :: Pace, captions and formats for each platform :: One horizontal and one vertical cut
+| 6. 版权与发布 :: 素材授权、人物肖像、AI 标注 :: 发布前检查表 || 6. Rights and release :: Licences, likeness and AI labels :: A checklist before release
+## 结课作品 || Final work
+一支 30 到 60 秒的原创视频，附脚本、分镜和制作说明。可以参加我们的作品展示和 AIGC 赛事。 || One original video of 30 to 60 seconds with its script, storyboard and production notes. You can enter it in our showcases and AIGC contests.
+@link business/content/gpss-aigc/ || GPSS AIGC 挑战大赛 || GPSS AIGC Challenge
+
+=== schools
+@title 教育机构合作 || Partnerships with schools
+@kind 合作方式 || Partnership
+@img a/ai_transformation_workshop_1791078740823.jpg
+@action 咨询 || Enquire
+@lead 学校有学生和课程，我们有企业、创始人和真实问题。合在一起，学生就能做真项目。 || Schools have students and courses. We bring companies, founders and real problems. Together, students work on real projects.
+## 四种合作 || Four ways to partner
+| 方式 :: 学校提供 :: 我们提供 || Way :: The school provides :: We provide
+| 联合课程 :: 学分、场地、师资 :: 课程内容、业界讲师、案例 || Joint course :: Credit, space, teachers :: Content, industry speakers, cases
+| 实践项目 :: 学生团队、指导老师 :: 企业题目、评审、反馈 || Practical project :: Student teams, supervisors :: Company briefs, judges, feedback
+| 教师培训 :: 参与老师和课程目标 :: 工具练习、教案共创、使用规范 || Teacher training :: Teachers and course goals :: Tool practice, joint lesson plans, usage rules
+| 人才创造营与孵化 :: 招募、校园网络 :: 导师、路演、企业与投资人连接 || Camps and incubation :: Recruitment, campus network :: Mentors, pitch events, companies and investors
+## 从谈到开课 || From first talk to first class
+1. 目标 :: 确认学生是谁，希望他们学会什么。 || Goals :: Who the students are and what they should learn.
+2. 方案 :: 写清课程、分工、费用、数据和证书。 || Plan :: Set out content, roles, cost, data and certificates.
+3. 试讲 :: 先办一场公开课或工作坊。 || Trial :: Run one open class or workshop first.
+4. 开课 :: 每周收集学生反馈，及时调整。 || Teach :: Collect student feedback weekly and adjust.
+5. 复盘 :: 看学生作品、企业反馈和后续机会。 || Review :: Look at student work, company feedback and what follows.
+## 现有合作 || Current partners
+- NVIC 新益国际学院 :: 共建 AI 创业孵化器、AI 人才创造营和 AI 创业创新研究院 || NVIC :: Building an AI startup incubator, an AI Creation Camp and an AI entrepreneurship and innovation institute
+- 马来西亚汉文化中心 :: AIGC 视频大师课和工作坊 || Malaysian Han Culture Centre :: AIGC video masterclass and workshops
+- NUS ConNeXT :: 学生组织，共同举办研讨。仅限学生社团层面，不代表新加坡国立大学 || NUS ConNeXT :: A student organisation that co-hosts discussions with us. This is a student-society activity and does not represent the National University of Singapore
+@link business/enterprise/education/ || 学校的 AI 方案 || AI for schools
+
+=== company-workshops
+@title 企业工作坊 || Company workshops
+@kind 课程与大纲 || Course and syllabus
+@img p/e44-2.jpg
+@action 咨询 || Enquire
+@fact 形式 || 到企业现场，2 小时、半天或一天 || Format || At your office: two hours, half a day or a full day
+@fact 语言 || 中文、英文 || Languages || Chinese and English
+@lead 用你们自己的工作做练习。结束时，每个部门都有一件可以马上交给 AI 的事。 || Practise on your own work. By the end, each department has one task it can hand to AI right away.
+## 三种工作坊 || Three workshops
+| 工作坊 :: 适合 :: 做什么 || Workshop :: For :: What happens
+| 管理层工作坊 :: 老板和部门负责人 :: 看清哪些岗位和流程先改，排出优先级 || Leadership :: Owners and department heads :: See which roles and processes to change first and rank them
+| 部门实操 :: 销售、客服、财务、运营、市场 :: 用真实文件做一个可复用的流程 || Department practice :: Sales, support, finance, operations, marketing :: Build one reusable workflow with real files
+| 智能体搭建 :: 已经用过 AI 的团队 :: 现场做一个小智能体，学会测试和维护 || Agent building :: Teams already using AI :: Build a small agent and learn to test and maintain it
+## 半天工作坊大纲 || Half-day syllabus
+1. 盘点工作 :: 每人写下每周重复最多的三件事。 || List the work :: Everyone writes down the three tasks they repeat most each week.
+2. 看示范 :: 用同行业的例子，看 AI 怎样完成、在哪里会出错。 || See an example :: An example from your industry shows how AI does it and where it fails.
+3. 动手做 :: 按部门分组，用脱敏后的文件搭流程。 || Build :: Teams by department build a workflow with files stripped of personal data.
+4. 检查输出 :: 核对事实、数字和语气，写成检查表。 || Check the output :: Check facts, numbers and tone, then write a checklist.
+5. 数据规则 :: 哪些可以放进 AI，哪些不可以。 || Data rules :: What may go into AI and what may not.
+6. 定下 30 天计划 :: 一件事、一个负责人、一个衡量标准。 || Set a 30-day plan :: One task, one owner, one measure.
+## 课前需要准备 || Before the workshop
+- 参加人数、岗位和现在使用的工具 || Number of people, their roles and current tools
+- 两到三份可以用于练习的真实文件 || Two or three real files to practise with
+- 一位内部负责人，课后继续推动 || One internal owner to carry it forward
+## 工作坊以后 || After the workshop
+想继续的企业，可以做一次流程诊断，再选一个部门用 4 到 6 周试点。 || If you want to continue, we can diagnose your processes, then pilot one department over four to six weeks.
+@link business/enterprise/finance/ || 看行业方案 || See industry solutions

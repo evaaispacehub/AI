@@ -1,0 +1,171 @@
+@area content || 内容与生态活动 || Content and ecosystem events
+
+=== founder-interviews
+@title AI 创业访谈 100 人计划 || 100 AI Founders interview series
+@kind 计划介绍 || Programme
+@img p/e53-1.jpg
+@fact 进度 || 已上线 22 期，目标 100 人 || Progress || 22 episodes online, aiming for 100 people
+@fact 发布平台 || YouTube、小红书、视频号 || Where to watch || YouTube, Xiaohongshu, WeChat Channels
+@topic 报名受访：AI 创业访谈 100 人计划 || Join: 100 AI Founders interview series
+@action 报名受访 || Be interviewed
+@lead 和正在做事的人坐下来聊：他们看到什么问题，做错过什么，为什么还在继续。 || We sit down with people who are building and ask what they saw, what went wrong and why they keep going.
+## 我们想采访谁 || Whom we interview
+- 创业者 :: 已经有产品或用户，愿意讲真实过程 || Founders :: With a product or users, and willing to share how it really went
+- 投资人 :: 愿意讲判断依据，也讲看错的时候 || Investors :: Ready to explain their judgement, including the misses
+- 研究者 :: 能把研究讲给外行听 || Researchers :: Able to explain their work to outsiders
+- 企业实践者 :: 在公司里真正推动过 AI 落地 || Practitioners :: They have put AI to work inside a company
+## 会聊什么 || What we talk about
+1. 起点 :: 你在哪里看到这个问题？ || The beginning :: Where did you see the problem?
+2. 产品 :: 第一位用户是谁，他为什么留下来？ || The product :: Who was the first user, and why did they stay?
+3. 转折 :: 哪个决定现在会做得不一样？ || The turn :: Which decision would you make differently now?
+4. AI 与团队 :: 哪些事交给 AI，哪些还是自己做？ || AI and the team :: What do you hand to AI and what do you still do yourself?
+5. 市场 :: 为什么选这个国家，下一站去哪里？ || The market :: Why this country, and where next?
+## 从报名到上线 || From sign-up to release
+1. 提交介绍 :: 你是谁，在做什么，最想聊的一件事。 || Tell us about you :: Who you are, what you do and the one thing you want to discuss.
+2. 会前沟通 :: 确认主题和不方便公开的内容。 || Call before filming :: Agree the topic and what must stay private.
+3. 录制 :: 线下或线上对谈。 || Record :: In person or online.
+4. 确认 :: 发布前请你核对事实、姓名和职务。 || Check :: You confirm facts, names and titles before release.
+5. 发布 :: 剪辑后发到各平台，并收进网站。 || Publish :: We post it on our channels and add it to this site.
+@link interviews/ || 看已上线的访谈 || Watch the interviews
+
+=== gpss-aigc
+@title GPSS AIGC 挑战大赛 || GPSS AIGC Challenge
+@kind 赛事介绍 || Competition
+@img p/e25-3.jpg
+@fact 首次举办 || 2026 年 10 月，新加坡 F1 赛季期间 || First held || October 2026, during Singapore’s F1 season
+@fact 下一届 || 时间确定后公布 || Next edition || To be announced
+@fact 合作方 || Edge Mediatech · OGBC Group || Partner || Edge Mediatech · OGBC Group
+@action 预登记 || Pre-register
+@lead 用 AI 做一支赛车视频。比速度感，也比创意。 || Make a racing video with AI. Speed counts, and so does imagination.
+## 这是什么比赛 || What it is
+2026 年 10 月，我们与 Edge Mediatech 在新加坡 F1 赛季期间发起 GPSS 电竞嘉年华和 AIGC 赛车视频挑战。现场可以体验模拟赛车，创作者用 AI 完成赛车主题视频。 || In October 2026, during Singapore’s F1 season, we launched the GPSS esports carnival and AIGC racing video challenge with Edge Mediatech. Visitors tried racing simulators while creators made racing videos with AI.
+## 适合谁参加 || Who can enter
+- AI 视频创作者和学生 || AI video creators and students
+- 设计、广告和影视从业者 || People in design, advertising and film
+- 喜欢赛车、想第一次做视频的人 || Racing fans making their first video
+## 创作时可以想的四件事 || Four things to think about
+| 方面 :: 自问 || Aspect :: Ask yourself
+| 故事 :: 观众前三秒会看到什么？ || Story :: What will viewers see in the first three seconds?
+| 速度 :: 镜头和声音有没有让人感到快？ || Speed :: Do the shots and sound feel fast?
+| 一致 :: 车、人物和赛道前后是否一致？ || Consistency :: Do car, driver and track stay the same?
+| 权利 :: 音乐、车队标志和人物肖像有没有授权？ || Rights :: Are music, team logos and likenesses cleared?
+## 下一届的规则 || Rules for the next edition
+主题、作品要求、评审、奖项和截止时间会一起公布。先预登记，公布后我们会发邮件通知你。 || We will publish the theme, requirements, judges, prizes and deadline together. Pre-register and we will email you.
+## 品牌与场地合作 || Brands and venues
+可以合作的方式：出题、提供场地或工具、担任评审、展示获奖作品。 || You can set a brief, provide a venue or tools, join the judges or show the winning videos.
+@link business/education/aigc-masterclass/ || 先学 AIGC 视频制作 || Learn to make AIGC videos
+
+=== ecosystem-conference
+@title 2027 全球 AI 生态大会 || 2027 Global AI Ecosystem Conference
+@kind 大会介绍 || Conference
+@img a/apac_summit_keynote_1791082507771.jpg
+@fact 时间 || 2027 年第二季度，日期确定后公布 || Time || Second quarter of 2027, date to be announced
+@fact 地点 || 新加坡，场地确定后公布 || Location || Singapore, venue to be announced
+@topic 预登记：全球首届 AI 生态大会 · 新加坡站 || Pre-registration: Global AI Ecosystem Conference · Singapore
+@action 预登记 || Pre-register
+@lead 把做模型的、用模型的、投模型的和建机房的请到同一个地方，谈具体的合作。 || We bring together people who build models, use them, invest in them and run the data centres, to talk about working together.
+## 四个议题 || Four themes
+| 议题 :: 要讨论的问题 || Theme :: Questions
+| 算力与模型 :: 模型怎样跨市场部署？电力和数据规则怎样影响选址？ || Compute and models :: How do models move across markets? How do power and data rules shape location?
+| 企业应用 :: 哪些行业已经看到可以验证的回报？ || Business use :: Which industries see returns that can be checked?
+| 资本 :: 钱会投向哪里，退出靠什么？ || Capital :: Where does money go and how does it exit?
+| 多市场落地 :: 从新加坡到东南亚，怎样找到第一批客户？ || Many markets :: From Singapore to Southeast Asia, how do you find first customers?
+## 一天的安排（拟定） || The day (draft)
+| 时间 :: 内容 || Time :: Programme
+| 09:00 :: 开幕：算力基础设施与大模型跨境部署 || 09:00 :: Opening: compute infrastructure and models across borders
+| 11:00 :: 企业转型：可以验证的商业回报 || 11:00 :: Business transformation: returns you can check
+| 14:00 :: 资本与生态：多市场落地 || 14:00 :: Capital and ecosystem: entering many markets
+| 16:30 :: 项目洽谈与交流 || 16:30 :: Project meetings and networking
+## 怎样参与 || Ways to take part
+- 参会 :: 先预登记，时间和票务公布后通知你 || Attend :: Pre-register and we will tell you when dates and tickets are out
+- 演讲 :: 带一个真实案例，有数据，也讲失败 || Speak :: Bring a real case with data, including what failed
+- 展示 :: 初创团队现场演示产品 || Exhibit :: Start-ups show working products
+- 合作 :: 赞助、协办、媒体和社群伙伴 || Partner :: Sponsors, co-hosts, media and communities
+@link events/ai-summit/ || 查看大会页面 || See the conference page
+
+=== ai-for-good
+@title AI 向善 · AI 慈善白皮书 || AI for Good and AI Philanthropy White Paper
+@kind 研究计划 || Research plan
+@img p/e27-2.jpg
+@fact 阶段 || 提案与前期研究 || Stage || Proposal and early research
+@fact 发布时间 || 立项后公布 || Release || To be announced once the project is confirmed
+@topic 参与研究：AI 向善 · AI 慈善白皮书 || Take part: AI for Good and AI Philanthropy White Paper
+@action 参与研究 || Take part
+@lead 公益机构怎样用好 AI，又怎样不伤害它们想帮助的人？ || How can charities use AI well without harming the people they serve?
+## 为什么要做 || Why we are doing this
+英国的调查提供了一个参照：慈善机构用 AI 已经很普遍，治理却没有跟上。 || A UK survey gives a useful reference. Most charities already use AI, but governance lags behind.
+= 79% :: 经常使用 AI 的英国公益机构（2026 年） || 79% :: of UK charities use AI routinely (2026)
+= 44% :: 没有采取任何措施管理 AI 风险 || 44% :: take no action to manage AI risks
+= 35% :: 认为不信任 AI 工具是障碍，前一年是 15% || 35% :: cite lack of trust in AI tools, up from 15% a year earlier
+我们想弄清楚，新加坡和东南亚的情况有什么不同。 || We want to learn how Singapore and Southeast Asia differ.
+## 三条研究主线 || Three lines of research
+- 数据向善 :: 怎样使用受助者数据，又保护他们的隐私和尊严 || Data for good :: Using beneficiaries’ data while protecting privacy and dignity
+- 无障碍 :: 老人、残障人士和不会说英语的人能不能用上 AI 服务 || Accessibility :: Whether older people, people with disabilities and non-English speakers can use AI services
+- 小机构 :: 没有技术人员的机构，从哪件事开始 || Small organisations :: Where to begin without technical staff
+## 白皮书大纲（拟定） || Outline (draft)
+1. 现状 :: 新加坡和东南亚公益机构怎样使用 AI。 || Today :: How charities in Singapore and Southeast Asia use AI.
+2. 案例 :: 有效的做法和停掉的项目。 || Cases :: What worked and what was stopped.
+3. 风险 :: 偏见、隐私、误导和依赖。 || Risks :: Bias, privacy, misinformation and dependence.
+4. 资金 :: 捐赠人和企业怎样支持 AI 公益。 || Funding :: How donors and companies can support AI for good.
+5. 工具 :: 一页自查表和一份使用规范模板。 || Tools :: A one-page self-check and a template for usage rules.
+## 邀请谁参与 || Who can contribute
+公益机构、受助者代表、研究者、基金会、企业社会责任团队和 AI 开发者。可以接受访谈、提供案例，或审阅初稿。 || Charities, people they serve, researchers, foundations, corporate responsibility teams and AI developers. You can give an interview, share a case or review a draft.
+## 合作说明 || About the partnership
+我们与 Alliance for Good 的合作目前是提案，双方确认后再公布联合发布计划。 || Our work with Alliance for Good is a proposal. We will announce any joint release once both sides confirm.
+^ Charity Digital Skills Report 2026（Civil Society，2026 年 7 月 9 日） || Charity Digital Skills Report 2026 (Civil Society, 9 July 2026) || https://www.civilsociety.co.uk/news/trust-issues-rise-as-charities-ai-adoption-continues.html
+
+=== retail-white-paper
+@title AI + 新加坡零售行业白皮书 || AI + Singapore Retail White Paper
+@kind 研究计划 || Research plan
+@img a/ai_market_analytics_1791085084998.jpg
+@fact 阶段 || 课题策划与案例调研 || Stage || Planning and case research
+@fact 发布时间 || 确定后公布 || Release || To be announced
+@topic 参与调研：AI + 新加坡零售行业白皮书 || Take part: AI + Singapore Retail White Paper
+@action 参与调研 || Take part
+@lead 零售商用 AI 到底赚到了什么？我们去店里问，把投入和结果写清楚。 || What do retailers really gain from AI? We ask in the shops and write down the cost and the result.
+## 行业背景 || Background
+= 27,500 家以上 :: 新加坡零售企业（2023 年） || Over 27,500 :: retail enterprises in Singapore (2023)
+= S$422 亿 :: 行业产出（2023 年） || S$42.2 billion :: sector output (2023)
+= 23.4% :: 新加坡中小企业的 AI 采用率，前一年是 14.5% || 23.4% :: of Singapore SMEs use AI, up from 14.5% a year earlier
+2026 年 5 月，新加坡更新了零售业数字化计划，目标是帮助 2,000 多家中小零售商。新计划按前台、后台和公司管理分类，并加入更多 AI 工具。 || In May 2026 Singapore refreshed its digital plan for retail, aiming to help more than 2,000 smaller retailers. Tools are now grouped by front of house, back of house and corporate, with more AI among them.
+## 我们要回答的问题 || Questions we want to answer
+| 环节 :: 问题 || Area :: Question
+| 门店 :: 客流感知和 AI 导购有没有带来更多成交？ || Shop floor :: Do footfall sensing and AI assistants lead to more sales?
+| 库存 :: 需求预测能不能减少缺货和积压？ || Stock :: Does demand forecasting cut shortages and excess?
+| 营销 :: AI 内容省下的时间，有没有变成销售？ || Marketing :: Does time saved on content turn into sales?
+| 员工 :: 店员的工作怎样改变，谁来培训？ || Staff :: How do jobs change and who trains people?
+| 成本 :: 多久收回投入，哪些项目应该停？ || Cost :: How long is payback and which projects should stop?
+## 大纲（拟定） || Outline (draft)
+1. 零售业现状 :: 租金、人手、线上线下。 || The sector today :: Rent, staff, online and offline.
+2. AI 应用地图 :: 按门店、库存、营销和管理分类。 || Map of AI uses :: By shop floor, stock, marketing and management.
+3. 案例 :: 每个案例写明投入、时间、结果和教训。 || Cases :: Each states cost, time, result and lesson.
+4. 东盟比较 :: 新加坡、马来西亚和印尼的差别。 || ASEAN comparison :: How Singapore, Malaysia and Indonesia differ.
+5. 行动清单 :: 小店、连锁和商场各自先做什么。 || Action list :: What small shops, chains and malls should do first.
+## 邀请零售商参与 || Retailers, join us
+接受 45 分钟访谈，说说你试过什么。数据可以匿名，引用之前会请你确认。参与者会提前看到相关章节。 || Give us 45 minutes and tell us what you tried. Your data can stay anonymous, and we confirm every quote with you. Contributors see the relevant chapter early.
+^ 零售业数字化计划更新（新加坡企业发展局，2026 年 5 月 26 日） || Refreshed Retail Industry Digital Plan (Enterprise Singapore, 26 May 2026) || https://www.enterprisesg.gov.sg/-/media/esg/files/media-centre/media-releases/2026/may/mr02626_refreshed-industry-digital-plan-to-support-retailers-in-accelerating-technology-adoption.pdf
+^ 新加坡企业 AI 采用率（TechNode Global，2026 年 10 月 5 日） || AI adoption in Singapore (TechNode Global, 5 October 2026) || https://technode.global/2026/10/05/singapores-digital-economy-reaches-19-3-of-gdp-as-ai-adoption-deepens-imda/
+
+=== partnerships
+@title 生态合作 || Ecosystem partnerships
+@kind 合作方式 || Partnership
+@img p/e35-2.jpg
+@action 提交合作想法 || Send your idea
+@lead 告诉我们你有什么、想做成什么。先从一件小事合作，做好了再谈长期。 || Tell us what you have and what you want to achieve. Begin with one small project. Talk long term once it works.
+## 可以一起做的事 || What we can do together
+| 合作 :: 适合谁 :: 例子 || Together :: For whom :: Example
+| 联合活动 :: 社群、商会、企业 :: 沙龙、闭门会、工作坊 || Joint events :: Communities, chambers, companies :: Salons, closed sessions, workshops
+| 赛事与黑客松 :: 技术公司、学校、品牌 :: 出题、评审、提供工具 || Contests and hackathons :: Technology companies, schools, brands :: Briefs, judging, tools
+| 内容 :: 媒体、创作者、研究机构 :: 访谈、报告、白皮书 || Content :: Media, creators, researchers :: Interviews, reports, white papers
+| 场地 :: 园区、酒店、共创空间 :: 提供场地，共同招募观众 || Venues :: Parks, hotels, shared spaces :: Provide space and recruit the audience together
+| 产品 :: AI 公司 :: 社群试用、反馈、企业介绍 || Products :: AI companies :: Community trials, feedback, introductions to companies
+## 怎样开始 || How to start
+1. 写三句话 :: 你是谁，想做什么，希望什么时候完成。 || Write three sentences :: Who you are, what you want to do and by when.
+2. 一次沟通 :: 确认目标、观众和分工。 || One call :: Agree the goal, audience and roles.
+3. 写清楚 :: 名称、标志、费用、数据和对外说法，双方书面确认。 || Put it in writing :: Names, logos, cost, data and public wording, confirmed by both sides.
+4. 执行与复盘 :: 活动后分享数据，决定要不要继续。 || Deliver and review :: Share results and decide whether to continue.
+## 我们的原则 || Our principles
+- 合作身份如实写，主办、联合主办、支持分开标明 || We state roles exactly: host, co-host or supporter
+- 对方没有确认，不使用对方的名字和标志 || We never use a name or logo without consent
+- 参加者的联系方式不转给第三方 || We do not pass on participants’ contact details
+@link go-summit/ || 正在支持的活动：GO SUMMIT || An event we support: GO SUMMIT
