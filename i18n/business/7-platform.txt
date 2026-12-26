@@ -62,12 +62,28 @@ AI 工具越来越多，选对却越来越难。企业不知道从哪里开始�
 @action 预登记 || Pre-register
 @lead 别人跑通的做法，拿来改一改就能用。 || Take a method that already works, adjust it and use it.
 ## 首批计划收录 || Planned for the first release
-| 工作流 :: 输入 :: 输出 || Workflow :: Input :: Output
-| 询价变报价 :: 客户邮件、价格表 :: 报价草稿，等人确认 || Enquiry to quote :: Customer email, price list :: A draft quote for approval
-| 会议变行动 :: 录音或记录 :: 待办、负责人、期限 || Meeting to actions :: Recording or notes :: Tasks, owners, deadlines
-| 发票核对 :: 发票、订单 :: 差异清单 || Invoice check :: Invoices, orders :: A list of differences
-| 活动运营 :: 报名表 :: 提醒、签到、会后跟进 || Event operations :: Sign-up form :: Reminders, check-in, follow-up
-| 一稿多用 :: 一篇文章 :: 各平台版本和多语言版本 || One draft, many uses :: One article :: Versions for each platform and language
+| 工作流 :: 输入 :: 输出 :: 人来确认 || Workflow :: Input :: Output :: A person confirms
+| 询价变报价 :: 客户邮件、价格表 :: 报价草稿 :: 价格和交期 || Enquiry to quote :: Customer email, price list :: A draft quote :: Price and delivery date
+| 客服回复 :: 客户问题、常见问答 :: 附出处的回复草稿 :: 退款和投诉 || Support replies :: Customer question, FAQs :: A draft reply with its source :: Refunds and complaints
+| 会议变行动 :: 录音或记录 :: 待办、负责人、期限 :: 分工对不对 || Meeting to actions :: Recording or notes :: Tasks, owners, deadlines :: Who does what
+| 发票核对 :: 发票、订单 :: 差异清单 :: 是否付款 || Invoice check :: Invoices, orders :: A list of differences :: Whether to pay
+| 合同初查 :: 合同、公司的条款清单 :: 缺少和不一致的条款 :: 是否接受，必要时问律师 || First contract check :: Contract, your list of terms :: Missing and conflicting terms :: Whether to accept, with a lawyer if needed
+| 活动运营 :: 报名表 :: 提醒、签到表、会后跟进 :: 名单和发送时间 || Event operations :: Sign-up form :: Reminders, check-in list, follow-up :: The list and when to send
+| 一稿多用 :: 一篇文章 :: 各平台版本和多语言版本 :: 事实和翻译 || One draft, many uses :: One article :: Versions for each platform and language :: Facts and translation
+| 每周数据报告 :: 销售或运营表格 :: 图表、变化和待查的问题 :: 原因和结论 || Weekly data report :: Sales or operations sheets :: Charts, changes and questions to check :: Causes and conclusions
+## 拆开看一套：询价变报价 || Inside one workflow: enquiry to quote
+1. 读邮件 :: 找出产品、数量、地点和期限。 || Read the email :: Find the product, quantity, place and deadline.
+2. 查价格表 :: 只用最新一版。查不到就标出来，不猜。 || Check the price list :: Use the latest version only. Flag what is missing and never guess.
+3. 写草稿 :: 套用公司的报价格式。 || Write the draft :: Use the company’s quote format.
+4. 列出疑点 :: 折扣、缺货和客户没说清的地方。 || List the doubts :: Discounts, stock and anything the customer left unclear.
+5. 人来确认 :: 销售看过、改好，再发给客户。 || A person confirms :: Sales checks it, corrects it, then sends it.
+## 先从哪一套开始 || Where to start
+| 如果你 :: 先试 || If you :: Try first
+| 每天回答很多相同的问题 :: 客服回复 || Answer the same questions every day :: Support replies
+| 客户等报价要等很久 :: 询价变报价 || Keep customers waiting for quotes :: Enquiry to quote
+| 开完会，没有人跟进 :: 会议变行动 || Leave meetings with no follow-up :: Meeting to actions
+| 月底对账总要加班 :: 发票核对 || Work late to reconcile at month end :: Invoice check
+| 一篇内容要发很多平台 :: 一稿多用 || Post one piece on many platforms :: One draft, many uses
 ## 每套工作流包含 || What each workflow includes
 - 步骤图和每一步的提示词 || A step diagram and the prompt for each step
 - 示例数据，先试再用 || Sample data, so you can try it first
