@@ -89,7 +89,7 @@ def switch(s,p,en):
     if p=='eva/index.html': return once(s,'</nav></header>',a+'</nav></header>')
     return once(s,'</a></header>','</a>'+a+'</header>')
 # ---- English copies of the scripts
-JS={'app.js':('en/app.js',[("'p/'","'../p/'"),('已复制','Copied'),('复制邮箱','Copy email address')]),
+JS={'app.js':('en/app.js',[("'p/'","'../p/'"),('已复制','Copied'),('复制邮箱','Copy email address'),("'已结束'","'Ended'"),("'进行中'","'In progress'")]),
 'globe.js':('en/globe.js',[("el('b','',c[4]),' '+c[0]","el('b','',c[4])"),("'关闭'","'Close'"),('全球总部 · 以新加坡连接亚洲','Global headquarters · linking Asia from Singapore'),('我们走过的城市','A city we have been to'),('即将到达的城市','Coming soon'),('连接中的城市','A city we are connecting'),('关注中的城市','A city we are watching'),
  ("'场走过的活动'","ev.length>1?'past events':'past event'"),("'场即将举办'","nx.length>1?'upcoming events':'upcoming event'"),('最近：','Latest: '),('看这里的活动 →','See events here →'),('查看该节点 →','See this location →'),('这里还没有活动记录','No events recorded here yet'),("'连接 '","'Connected to '"),('点击看详情','Tap for details')]),
 'eva/eva.js':('eva/en/eva.js',[('img/${','../img/${'),('已复制','Copied'),('复制主页链接','Copy page link'),("writeText('https://eva.aispacehub.ai/')","writeText('https://eva.aispacehub.ai/en/')"),("b.setAttribute('aria-label',r[0])","b.setAttribute('aria-label',r[1])"),("$('.zh',role).textContent=R[i][0];$('.en',role).textContent=R[i][1];","$('.zh',role).textContent=R[i][1];"),

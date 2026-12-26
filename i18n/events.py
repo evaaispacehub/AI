@@ -32,7 +32,7 @@ footer{border-top:1px solid var(--l);padding:22px var(--g);font-size:15px;color:
 @media(max-width:940px){.hero,main{grid-template-columns:minmax(0,1fr)}.hero img{order:-1;max-height:300px;min-height:0}aside{position:static}}'''
 def make():
     s=open('index.html',encoding='utf-8').read()
-    ds=re.findall(r'<details class="ar2" data-c="(?:upcoming|ongoing)".*?</details>',s,re.S);out=[]
+    ds=re.findall(r'<details class="ar2" data-c="(?:upcoming|ongoing|prep)".*?</details>',s,re.S);out=[]
     for slug,keys,topic,kind,title in EV:
         m=[d for d in ds if any(k in one('<h4>(.*?)</h4>',d) for k in keys)]
         assert m,slug

@@ -18,6 +18,10 @@ $$('.act').forEach(b=>b.onclick=()=>{tab(acts[b.dataset.act]);$('.xtabs').scroll
 $$('[data-xgo]').forEach(a=>a.addEventListener('click',()=>tab(a.dataset.xgo)));
 $$('.hexb').forEach(b=>b.onclick=()=>{$$('.hexb').forEach(x=>x.classList.toggle('on',x===b));$$('.pjd').forEach(p=>p.classList.toggle('on',p.dataset.pjd===b.dataset.pj))});
 $$('.xall').forEach(b=>b.onclick=()=>$$('details',b.closest('.xp')).forEach(d=>d.open=b.dataset.all==='1'));
+// dated events change status by themselves: upcoming, under way, ended
+$$('[data-when]').forEach(e=>{const[a,b]=e.dataset.when.split('/').map(x=>+new Date(x)),n=Date.now();if(n<a)return;const end=n>b,t=end?'已结束':'进行中';e.querySelectorAll('.ac>span,.xbadge,.os>span,.live>span').forEach(x=>x.textContent=t);
+ if(e.matches('details')){const f=$('#x3f'),k=end?'past':'ongoing',sp=c=>$('[data-c="'+c+'"]',f)?.lastChild;const o=sp(e.dataset.c),p=sp(k);if(o&&p){o.textContent=' '+(parseInt(o.textContent)-1);p.textContent=' '+(parseInt(p.textContent)+1)}e.dataset.c=k}
+ if(end&&!e.matches('a'))e.querySelectorAll('.pub,.x3 .btn').forEach(x=>x.hidden=true)});
 // filters and search
 const pick=(box,sel,f)=>$$(sel,box).forEach(b=>b.addEventListener('click',()=>{$$(sel,box).forEach(x=>x.classList.toggle('on',x===b));f(b)}));
 const f3=$('#x3f');if(f3){let c='all',r='all';const go=()=>{let n=0;$$('.xp[data-p="3"] details').forEach(d=>{const h=(c!=='all'&&d.dataset.c!==c)||(r!=='all'&&!(d.dataset.r||'').split(/[ ,]/).includes(r));d.hidden=h;n+=!h});const e=$('.xp[data-p="3"] .xempty');if(e)e.hidden=n>0};pick(f3,'button[data-c]',b=>{c=b.dataset.c;go()});pick(f3,'button[data-r]',b=>{r=b.dataset.r;go()})}
