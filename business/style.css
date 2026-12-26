@@ -138,3 +138,13 @@ figure.net{height:660px;border-radius:24px}.lg{grid-template-columns:1fr 1fr;lef
 .conc .hero .w{z-index:1}
 @media(max-width:700px){.glass .hero>img{margin-top:20px;-webkit-mask-image:linear-gradient(transparent,#000 25%);mask-image:linear-gradient(transparent,#000 25%)}}
 @media(max-width:700px){.ah{gap:24px;font-size:22px}}
+/* several days on one scale (video masterclass) */
+.days h3{font-size:clamp(22px,2.200vw,30px);margin:44px 0 18px}.days h3:first-of-type{margin-top:0}.days .off{opacity:.62}.days time{font-size:clamp(20px,2vw,28px)}.gold .days li{border-left-color:#4a1207;background:linear-gradient(#fbe3bd,#0000)}.gold .days .off,.gold .days .end{background:none}
+/* minutes beside each step of a workshop */
+.mins li p:first-of-type{display:inline-block;padding:2px 14px;border-radius:99px;background:#7a3a0a;color:#fff;font-size:15px;font-weight:500;margin:4px 0 8px}.mins li p+p{display:block}
+/* the workflow library */
+.kit ul,.cards.kit.n8 ul{grid-template-columns:repeat(4,1fr)}.kit h3{font-size:24px}.kit li p{font-size:16px}
+.flow .steps.n5 li:nth-child(5) :is(i,div){background:#7355a6}.flow .steps.n5 li:nth-child(1){margin-top:144px}.flow .steps.n5 li:nth-child(2){margin-top:108px}.flow .steps.n5 li:nth-child(3){margin-top:72px}.flow .steps.n5 li:nth-child(4){margin-top:36px}
+.flow .choose b,.flow .choose li:last-child b{font-family:"Source Serif 4","Noto Serif SC",serif;font-size:clamp(24px,3vw,40px);font-weight:900;color:#a2452f}.flow .choose li:nth-child(2) b{color:#40518f}.flow .choose li:nth-child(3) b{color:#8a6410}.flow .choose li:nth-child(4) b{color:#3f6f73}.flow .choose li:nth-child(5) b{color:#7355a6}
+@media(max-width:1000px){.kit ul,.cards.kit.n8 ul{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.cards.kit.n8 ul{grid-template-columns:1fr}.flow .steps.n5 li:nth-child(n){margin-top:0}.gold .days li{border-left-color:var(--ac);background:none}.days .end{padding-left:20px}}

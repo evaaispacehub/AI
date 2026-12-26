@@ -128,6 +128,15 @@ def clock(p,s,ends,cls='',**k):
     m=lambda x:int(x[:2])*60+int(x[3:]);r=s.of('|')[1:];st=[m(x[0]) for x in r]+[ends]
     li=''.join(f'<li style="flex:{st[i+1]-st[i]} 1 0"><time>{x[0]}</time><b>{x[1]}</b></li>' for i,x in enumerate(r))
     return wrap(f'clock {cls}',s,f'<ol>{li}<li class="end"><time>{ends//60:02d}:{ends%60:02d}</time></li></ol>')
+def days(p,s,cls='',**k):
+    """several days, each drawn to scale on the same line; the last row of a day is when it ends"""
+    m=lambda x:int(x[:2])*60+int(x[3:]);D={}
+    for d,t,c in s.of('|')[1:]:D.setdefault(d,[]).append((t,c))
+    o=''
+    for d,r in D.items():
+        li=''.join(f'<li style="flex:{m(r[i+1][0])-m(t)} 1 0"{" class=off" if m(t)==780 else ""}><time>{t}</time><b>{c}</b></li>' for i,(t,c) in enumerate(r[:-1]))
+        o+=f'<h3>{d}</h3><ol>{li}<li class="end"><time>{r[-1][0]}</time></li></ol>'
+    return wrap(f'clock days {cls}',s,o)
 def mw(p,s,data,cls='',**k):
     li=''.join(f'<li><h3>{n}</h3><div class="br pl"><i style="width:{a/1.4:.1f}%"></i><u style="width:{b/1.4:.1f}%"></u></div><p><b>{v[0][1]}</b>{v[1][1]}</p></li>' for (n,v),(a,b) in zip(items(s),data))
     return wrap('mw '+cls,s,f'<ul>{li}</ul>')
@@ -288,9 +297,9 @@ LAY={
 'ai-talent-camp':[dict(pic='mountain'),(0,cards,dict(pics=['people','chart','seed'])),(1,radar,dict(cls='pan')),((2,3),two,dict(pics=['lesson','app'])),(4,cards,dict(pics=['docs','app','talk','grade'],cls='pan')),(5,prose,dict(pic='target'))],
 'ai-creation-camp':[dict(pic='creation'),(0,ledger,{}),(1,steps,dict(pics=['script','flow','app','talk','shield','stage'],cls='pan')),(2,cards,dict(pics=['cut','chart','flow'])),(3,checks,dict(pic='grade')),(4,prose,dict(photo='e44-2'))],
 'incubator':[dict(pic='incubator'),(0,checks,dict(pic='people')),(1,steps,dict(pics=['target','app','stage','calendar'],cls='pan')),(2,ledger,dict(cls='days')),(3,gates,dict(cls='pan')),(4,checks,dict(photo='e33-2'))],
-'aigc-masterclass':[dict(pic='video'),(0,cards,dict(pics=['chart','camera','lesson'])),(1,reel,dict(pics=['script','board','camera','sound','cut','shield'])),(2,prose,dict(pic='stage'))],
+'aigc-masterclass':[dict(pic='video'),(0,cards,dict(pics=['chart','camera','lesson'])),(1,reel,dict(pics=['script','board','camera','sound','cut','shield'])),(2,days,{}),(3,checks,dict(cls='pan',pic='grade')),(4,prose,dict(pic='stage'))],
 'schools':[dict(pic='schools'),(0,relay,dict(pics=['lesson','flow','people','seed'])),(1,steps,dict(pics=['target','docs','talk','calendar','chart'],cls='pan')),(2,cards,{})],
-'company-workshops':[dict(pic='workshops'),(0,cards,dict(pics=['chart','folder','app'],lab=False)),(1,steps,dict(pics=['folder','talk','flow','grade','shield','calendar'],cls='pan')),(2,checks,dict(pic='docs')),(3,prose,{})],
+'company-workshops':[dict(pic='workshops'),(0,cards,dict(pics=['chart','folder','app'])),(1,steps,dict(pics=['folder','talk','flow','grade','shield','calendar'],cls='pan mins')),((2,3),two,dict(pics=['target','app'])),(4,checks,dict(pic='docs')),(5,prose,{})],
 'project-review':[dict(pic='review'),(0,wall,dict(pics=['target','chart','app','flow','seed','coin','people','calendar'])),(1,steps,{}),(2,checks,dict(cls='pan',pic='docs'))],
 'introductions':[dict(pic='intro'),((0,1),two,{}),(2,steps,{}),(3,checks,dict(cls='pan',photo='e33-2'))],
 'quant-lab':[dict(pic='quant'),(0,steps,{}),(1,topics,dict(cls='pan')),(2,clock,dict(ends=1050)),((3,4),two,dict(cls='pl'))],
@@ -303,7 +312,7 @@ LAY={
 'partnerships':[{},(0,cards,dict(pics=['stage','board','camera','pin','app'],lab=False)),(1,steps,{}),(2,checks,dict(photo='e35-2'))],
 'hub':[dict(flow=FLOW['hub'],h=920,hm=820),(0,prose,{}),(1,cards,dict(pics=['app','flow','lesson','people'],lab=False,cls='pan')),(2,steps,{}),(3,prose,dict(pic='mail',cls='pan'))],
 'apps-agents':[dict(flow=FLOW['apps']),(0,cards,dict(pics=['chat','folder','camera','chart','city'],lab=False)),(1,checks,dict(cls='pan',pic='rules')),(2,steps,{})],
-'workflows':[dict(flow=FLOW['wf']),(0,relay,dict(pics=['mail','calendar','scan','people','board'])),(1,checks,dict(cls='pan',pic='flow')),(2,prose,dict(pic='docs'))],
+'workflows':[dict(flow=FLOW['wf']),(0,cards,dict(pics=['mail','chat','calendar','scan','docs','people','board','chart'],cls='kit')),(1,steps,dict(cls='pan')),(2,choose,{}),(3,checks,dict(cls='pan',pic='flow')),(4,prose,dict(pic='folder'))],
 'partner-network':[dict(flow=FLOW['net']),(0,relay,dict(pics=['lesson','shield','flow'])),(1,checks,dict(cls='pan',pic='target')),(2,steps,{}),(3,prose,dict(pic='talk'))],
 }
 def body(p):

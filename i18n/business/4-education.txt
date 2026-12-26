@@ -119,6 +119,7 @@
 @img a/malaysia_ai_campus_1791084773156.jpg
 @action 预登记 || Pre-register
 @fact 地点 || 马来西亚 || Location || Malaysia
+@fact 形式 || 两天线下课，六个单元（拟定） || Format || Two days in person, six units (planned)
 @fact 时间 || 2026–2027 年，开课日期确定后公布 || Time || 2026–2027, dates to be announced
 @fact 合作方 || 马来西亚汉文化中心 || Partner || Malaysian Han Culture Centre
 @lead 从脚本到成片，学会用 AI 做一支可以发布的视频。 || From script to final cut, learn to make a video with AI that is ready to publish.
@@ -129,12 +130,33 @@
 不要求有拍摄或剪辑经验。 || No filming or editing experience is needed.
 ## 课程大纲 || Syllabus
 | 单元 :: 学什么 :: 练习 || Unit :: What you learn :: Exercise
-| 1. 创意与脚本 :: 确定观众、信息和时长，用 AI 起草多个版本 :: 一份 30 秒脚本 || 1. Idea and script :: Set the audience, message and length, then draft versions with AI :: A 30-second script
-| 2. 分镜与画面 :: 镜头语言、角色和场景保持一致 :: 6 到 8 个分镜 || 2. Storyboard and image :: Shots, and keeping characters and settings consistent :: Six to eight frames
+| 1. 创意与脚本 :: 确定观众、信息和时长，用 AI 起草多个版本，挑一版改到能念出来 :: 一份 30 到 60 秒的脚本 || 1. Idea and script :: Set the audience, message and length, draft versions with AI, then edit one until it reads well aloud :: A script of 30 to 60 seconds
+| 2. 分镜与画面 :: 先做角色和场景的参考图，再画分镜，前后保持一致 :: 6 到 8 个分镜 || 2. Storyboard and image :: Make reference images of the characters and setting first, then draw frames that match :: Six to eight frames
 | 3. 生成视频 :: 图生视频、动作和镜头控制、挑选素材 :: 一组可用镜头 || 3. Generating video :: Image to video, motion and camera control, choosing takes :: A set of usable shots
 | 4. 声音 :: 配音、音乐、音效和多语言字幕 :: 中文、英文或马来文版本 || 4. Sound :: Voice, music, effects and subtitles in several languages :: A version in Chinese, English or Malay
 | 5. 剪辑成片 :: 节奏、字幕、不同平台的画幅 :: 横版和竖版各一支 || 5. Final edit :: Pace, captions and formats for each platform :: One horizontal and one vertical cut
 | 6. 版权与发布 :: 素材授权、人物肖像、AI 标注 :: 发布前检查表 || 6. Rights and release :: Licences, likeness and AI labels :: A checklist before release
+## 两天怎么安排（拟定） || The two days (planned)
+| 天 :: 时间 :: 内容 || Day :: Time :: Content
+| 第一天：从想法到镜头 :: 10:00 :: 创意与脚本 || Day 1: from idea to shots :: 10:00 :: Idea and script
+| 第一天：从想法到镜头 :: 11:30 :: 分镜与画面 || Day 1: from idea to shots :: 11:30 :: Storyboard and image
+| 第一天：从想法到镜头 :: 13:00 :: 午休 || Day 1: from idea to shots :: 13:00 :: Lunch
+| 第一天：从想法到镜头 :: 14:00 :: 生成视频 || Day 1: from idea to shots :: 14:00 :: Generating video
+| 第一天：从想法到镜头 :: 16:30 :: 看镜头，互相点评 || Day 1: from idea to shots :: 16:30 :: Review the shots
+| 第一天：从想法到镜头 :: 17:30 :: 结束 || Day 1: from idea to shots :: 17:30 :: End
+| 第二天：从镜头到成片 :: 10:00 :: 声音 || Day 2: from shots to final cut :: 10:00 :: Sound
+| 第二天：从镜头到成片 :: 11:30 :: 粗剪 || Day 2: from shots to final cut :: 11:30 :: Rough cut
+| 第二天：从镜头到成片 :: 13:00 :: 午休 || Day 2: from shots to final cut :: 13:00 :: Lunch
+| 第二天：从镜头到成片 :: 14:00 :: 精剪和画幅 || Day 2: from shots to final cut :: 14:00 :: Fine cut and formats
+| 第二天：从镜头到成片 :: 15:30 :: 版权与发布 || Day 2: from shots to final cut :: 15:30 :: Rights and release
+| 第二天：从镜头到成片 :: 16:30 :: 放映与讲评 || Day 2: from shots to final cut :: 16:30 :: Screening and feedback
+| 第二天：从镜头到成片 :: 17:30 :: 结束 || Day 2: from shots to final cut :: 17:30 :: End
+## 发布前看五点 || Five checks before release
+- 前三秒就知道在讲什么 || The first three seconds say what it is about
+- 人物、服装和场景前后一致 || People, clothes and settings stay the same
+- 关掉声音看字幕，也能看懂 || It still makes sense with the sound off
+- 每个素材都说得出来源和授权 || Every asset has a known source and licence
+- 按平台要求标明用了 AI || AI use is labelled the way the platform asks
 ## 结课作品 || Final work
 一支 30 到 60 秒的原创视频，附脚本、分镜和制作说明。可以参加我们的作品展示和 AIGC 赛事。 || One original video of 30 to 60 seconds with its script, storyboard and production notes. You can enter it in our showcases and AIGC contests.
 @link business/content/gpss-aigc/ || GPSS AIGC 挑战大赛 || GPSS AIGC Challenge
@@ -172,20 +194,32 @@
 @fact 语言 || 中文、英文 || Languages || Chinese and English
 @lead 用你们自己的工作做练习。结束时，每个部门都有一件可以马上交给 AI 的事。 || Practise on your own work. By the end, each department has one task it can hand to AI right away.
 ## 三种工作坊 || Three workshops
-| 工作坊 :: 适合 :: 做什么 || Workshop :: For :: What happens
-| 管理层工作坊 :: 老板和部门负责人 :: 看清哪些岗位和流程先改，排出优先级 || Leadership :: Owners and department heads :: See which roles and processes to change first and rank them
-| 部门实操 :: 销售、客服、财务、运营、市场 :: 用真实文件做一个可复用的流程 || Department practice :: Sales, support, finance, operations, marketing :: Build one reusable workflow with real files
-| 智能体搭建 :: 已经用过 AI 的团队 :: 现场做一个小智能体，学会测试和维护 || Agent building :: Teams already using AI :: Build a small agent and learn to test and maintain it
-## 半天工作坊大纲 || Half-day syllabus
-1. 盘点工作 :: 每人写下每周重复最多的三件事。 || List the work :: Everyone writes down the three tasks they repeat most each week.
-2. 看示范 :: 用同行业的例子，看 AI 怎样完成、在哪里会出错。 || See an example :: An example from your industry shows how AI does it and where it fails.
-3. 动手做 :: 按部门分组，用脱敏后的文件搭流程。 || Build :: Teams by department build a workflow with files stripped of personal data.
-4. 检查输出 :: 核对事实、数字和语气，写成检查表。 || Check the output :: Check facts, numbers and tone, then write a checklist.
-5. 数据规则 :: 哪些可以放进 AI，哪些不可以。 || Data rules :: What may go into AI and what may not.
-6. 定下 30 天计划 :: 一件事、一个负责人、一个衡量标准。 || Set a 30-day plan :: One task, one owner, one measure.
+| 工作坊 :: 适合 :: 时长 :: 带走什么 || Workshop :: For :: Length :: You leave with
+| 管理层工作坊 :: 老板和部门负责人 :: 2 小时 :: 一张清单：先改哪几个流程，谁负责 || Leadership :: Owners and department heads :: Two hours :: A list of which processes to change first and who owns them
+| 部门实操 :: 销售、客服、财务、运营、市场 :: 半天 :: 一个可复用的流程和一份检查表 || Department practice :: Sales, support, finance, operations, marketing :: Half a day :: One reusable workflow and a checklist
+| 智能体搭建 :: 已经用过 AI 的团队 :: 一天 :: 一个测试过的小智能体和维护说明 || Agent building :: Teams already using AI :: A full day :: A small tested agent and notes on how to maintain it
+## 部门实操：半天大纲 || Department practice: half-day syllabus
+1. 盘点工作 :: 30 分钟 :: 每人写下每周重复最多的三件事。 || List the work :: 30 minutes :: Everyone writes down the three tasks they repeat most each week.
+2. 看示范 :: 30 分钟 :: 用同行业的例子，看 AI 怎样完成、在哪里会出错。 || See an example :: 30 minutes :: An example from your industry shows how AI does it and where it fails.
+3. 动手做 :: 75 分钟 :: 按部门分组，用脱敏后的文件搭流程。 || Build :: 75 minutes :: Teams by department build a workflow with files stripped of personal data.
+4. 检查输出 :: 30 分钟 :: 核对事实、数字和语气，写成检查表。 || Check the output :: 30 minutes :: Check facts, numbers and tone, then write a checklist.
+5. 数据规则 :: 20 分钟 :: 哪些可以放进 AI，哪些不可以。 || Data rules :: 20 minutes :: What may go into AI and what may not.
+6. 定下 30 天计划 :: 25 分钟 :: 一件事、一个负责人、一个衡量标准。 || Set a 30-day plan :: 25 minutes :: One task, one owner, one measure.
+## 管理层工作坊：2 小时 || Leadership: two hours
+- 看同行怎么用 :: 25 分钟。哪些有效，哪些停掉了。 || See what peers do :: 25 minutes. What works and what was stopped.
+- 列出耗时的流程 :: 30 分钟。每个部门写三个。 || List slow processes :: 30 minutes. Three from each department.
+- 打分排序 :: 35 分钟。看价值、难度和风险。 || Score and rank :: 35 minutes. By value, effort and risk.
+- 定负责人和边界 :: 30 分钟。谁来推动，哪些数据不能用。 || Set owners and limits :: 30 minutes. Who leads and which data is off limits.
+## 智能体搭建：一天 || Agent building: a full day
+- 选一件事 :: 1 小时。写清目标，以及什么情况要交给人。 || Choose one task :: 1 hour. State the goal and when a person takes over.
+- 准备资料和指令 :: 1.5 小时。整理文件，写第一版。 || Prepare files and instructions :: 1.5 hours. Sort the files and write a first version.
+- 搭建并接上工具 :: 1.5 小时。先只读取，不自动发送。 || Build and connect tools :: 1.5 hours. Read only at first, nothing sent automatically.
+- 用十个真实例子测试 :: 1.5 小时。记录错误，逐条修正。 || Test on ten real cases :: 1.5 hours. Record the errors and fix them one by one.
+- 写维护说明 :: 30 分钟。谁检查，多久更新一次。 || Write maintenance notes :: 30 minutes. Who checks it and how often it is updated.
 ## 课前需要准备 || Before the workshop
 - 参加人数、岗位和现在使用的工具 || Number of people, their roles and current tools
 - 两到三份可以用于练习的真实文件 || Two or three real files to practise with
+- 确认哪些数据可以带到课上 || Agreement on which data may be used in class
 - 一位内部负责人，课后继续推动 || One internal owner to carry it forward
 ## 工作坊以后 || After the workshop
 想继续的企业，可以做一次流程诊断，再选一个部门用 4 到 6 周试点。 || If you want to continue, we can diagnose your processes, then pilot one department over four to six weeks.
