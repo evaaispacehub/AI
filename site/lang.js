@@ -17,7 +17,7 @@ function english(node) {
   if (node.nodeType !== 1 || node.tagName === 'SCRIPT' || node.closest('[lang]:not(html)')) return;
   for (const a of ['aria-label', 'alt', 'title', 'placeholder']) { const v = node.getAttribute(a); if (v && HAN.test(v)) node.setAttribute(a, say(v)); }
   const h = node.tagName === 'A' && node.getAttribute('href');
-  if (h && /^(business|interviews|go-summit|events)\//.test(h)) node.setAttribute('href', `en/${h}`); else if (h && h.startsWith('tokyo/')) node.setAttribute('href', h.replace('#zh', '#en'));
+  if (h && /^(business|go-summit|events)\//.test(h)) node.setAttribute('href', `en/${h}`); else if (h && h.startsWith('tokyo/')) node.setAttribute('href', h.replace('#zh', '#en'));
   else if (h && h.startsWith('mailto:') && h.includes('?subject=')) { const [to, subject] = h.split('?subject='); node.setAttribute('href', `${to}?subject=${encodeURIComponent(say(decodeURIComponent(subject)))}`); }
   node.childNodes.forEach(english);
 }
