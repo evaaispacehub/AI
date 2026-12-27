@@ -1,18 +1,17 @@
 """Build the English site from the Chinese pages.  Run from the repo root:  python3 i18n/build.py
 Chinese text is the source. English lives in i18n/en.json (Chinese -> English).
+The home, about, gateway and events pages are not built here: they hold both languages, with English in site/words.js.
 New Chinese text without English is listed at the end and stays Chinese until it is added."""
 import json,os,re,sys
 from urllib.parse import quote
 sys.path.insert(0,os.path.dirname(__file__))
 from common import *
 import events,business
-SLUGS=events.make()          # event detail pages come from the list in index.html
+SLUGS=events.make()          # event detail pages come from the list in i18n/events.html
 links=business.make()         # detail pages behind the seven businesses, both languages (i18n/business/*.txt)
-s=open('index.html',encoding='utf-8').read();z=business.link(s,links)
-if z!=s: open('index.html','w',encoding='utf-8').write(z)
 J=json.load(open('i18n/en.json'));D,M=J['text'],J['mail'];miss=[]
 B='https://aispacehub.ai/'
-OUT={'index.html':('en/index.html','../','',''),'interviews/index.html':('en/interviews/index.html','../../interviews/','interviews/','../en/interviews/'),
+OUT={'interviews/index.html':('en/interviews/index.html','../../interviews/','interviews/','../en/interviews/'),
 'go-summit/index.html':('en/go-summit/index.html','../../go-summit/','go-summit/','../en/go-summit/'),'eva/index.html':('eva/en/index.html','../','eva/','en/')}
 for x in SLUGS: OUT[f'events/{x}/index.html']=(f'en/events/{x}/index.html',f'../../../events/{x}/',f'events/{x}/',f'../../en/events/{x}/')
 def tr(z):
@@ -78,7 +77,7 @@ def head(s,p,en):
     if p=='eva/index.html': e='https://eva.aispacehub.ai/en/'
     if p=='eva/index.html': zh='https://eva.aispacehub.ai/'
     s=re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?','',s)
-    alt=''.join(f'<link rel="alternate" hreflang="{l}" href="{u}">' for l,u in(('zh-CN',zh),('en',e),('x-default',zh)))
+    alt=''.join(f'<link rel="alternate" hreflang="{l}" href="{u}">' for l,u in(('zh-CN',zh),('en',e),('x-default',e)))
     c=re.search(r'<link rel="canonical" href="[^"]*">',s)
     if c: s=s.replace(c[0],(f'<link rel="canonical" href="{e}">' if en else c[0])+alt,1)
     else: s=once(s,'<title>',(f'<link rel="canonical" href="{e}">' if en else '')+alt+'<title>')
@@ -86,9 +85,8 @@ def head(s,p,en):
     return s
 def switch(s,p,en):
     s=re.sub(r'<a class="lang"[^>]*>.*?</a>','',s)
-    to=(OUT[p][3],'../../../'+OUT[p][2])[en] if p.startswith('events/') else {'index.html':('en/','../'),'interviews/index.html':('../en/interviews/','../../interviews/'),'go-summit/index.html':('../en/go-summit/','../../go-summit/'),'eva/index.html':('en/','../')}[p][en]
+    to=(OUT[p][3],'../../../'+OUT[p][2])[en] if p.startswith('events/') else {'interviews/index.html':('../en/interviews/','../../interviews/'),'go-summit/index.html':('../en/go-summit/','../../go-summit/'),'eva/index.html':('en/','../')}[p][en]
     a=f'<a class="lang" href="{to}" lang="{"zh-CN" if en else "en"}" hreflang="{"zh-CN" if en else "en"}">{"中文" if en else "EN"}</a>'
-    if p=='index.html': return once(s,'<button type="button" class="theme"',a+'<button type="button" class="theme"')
     if p=='eva/index.html': return once(s,'</nav></header>',a+'</nav></header>')
     return once(s,'</a></header>','</a>'+a+'</header>')
 # ---- English copies of the scripts
@@ -123,5 +121,14 @@ for p,(dst,up,_,_) in OUT.items():
     e=re.sub(r'(<b>([^<]*)</b>)<small>([^<]*)</small>',same,e)
     e=switch(head(e,p,1),p,1)
     os.makedirs(os.path.dirname(dst),exist_ok=True);open(dst,'w',encoding='utf-8').write(e)
+# ---- links back to the pages that hold both languages, and the language of a first visit
+HOME={'business-%d'%i:'gate.html#'+g for i,g in enumerate(('manage','find','use','learn','invest','talk','find'))}|{'events':'events.html','past':'events.html#past','contact':'#contact'}
+def doors(p):
+    s=open(p,encoding='utf-8').read();up='../'*p.count('/');back={up,up[3:]} if p.startswith('en/') else {up}
+    s=re.sub(r'href="((?:\.\./)+)(?:#([\w-]+))?"',lambda m:'href="'+up+(HOME[m[2]] if m[2] else '')+'"' if m[1] in back else m[0],s)
+    tag='<script src="'+up+'language.js"></script>'
+    if tag not in s: s=once(s,'<title>',tag+'<title>')
+    open(p,'w',encoding='utf-8').write(s)
+for p in[x for q,o in OUT.items() if q!='eva/index.html' for x in(q,o[0])]+[g+l[2]+'index.html' for l in links for g in('','en/')]: doors(p)
 print('built',', '.join(o[0] for o in OUT.values()),'+ %d business pages x 2'%len(links))
 if miss: print('\nno English yet (%d):'%len(set(miss)));print('\n'.join(sorted(set(miss))))

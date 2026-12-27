@@ -1,11 +1,12 @@
 # AI SPACEHUB website
 
-Static site: open `index.html`. No build step.
+Static site on GitHub Pages. Merging to `main` puts it live.
 
-- `index.html` page content
-- `home.css` home page styles, light and dark
-- `home.js` theme, menu, search, photo viewer, old links
-- `atlas.js` the globe, drawn from `world.js`; city counts come from the events on the page
-- `world.js` coastlines, from Natural Earth (public domain)
-- `p/` event photos
-- `business/` detail pages of the seven businesses, made from `i18n/business/*.txt`. Edit the text there, then run `python3 i18n/build.py`
+- `index.html` home: the globe and the six gateways. `about.html`, `gate.html` (one page per gateway, `gate.html#use`), `events.html`
+- `site/` styles and scripts of these four pages
+  - `lang.js` English opens first; the button switches and is remembered. The text in the pages is Chinese, `words.js` holds the English
+  - `gateways.js` the gateways, their businesses and links; `past.js` every past event; `events-by-city.js` the events shown on the globe
+  - `globe.js` draws the globe from `world.js` (Natural Earth, public domain) with three.js (MIT)
+- `language.js` first language and switch for the pages with one address per language (`/x/` Chinese, `/en/x/` English)
+- `business/` detail pages, made from `i18n/business/*.txt`; `events/` detail pages, made from `i18n/events.html`. Edit the text there, then run `python3 i18n/build.py`
+- `signup.js` the enquiry and sign-up form. `p/`, `c/` event photos

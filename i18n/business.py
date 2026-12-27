@@ -6,7 +6,7 @@ Lines in a page:  @key …      settings (title, h1, kind, img, tag, lead, actio
                   1. a :: b   numbered step    | a :: b     table row (first row is the header)
                   = big :: x  key figure       ^ name || name || url   source
 The questions in each page's form are in i18n/business/forms.cfg.
-Anything else is a paragraph.  Lines between @area and the first page are added to the end of every page in that business.  build.py runs this and links the tags."""
+Anything else is a paragraph.  Lines between @area and the first page are added to the end of every page in that business.  build.py runs this."""
 import glob,json,os,re,sys
 from html import escape as E
 HERE=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,HERE)
@@ -34,12 +34,11 @@ def forms():
         for x in cur: o[x]['q'].append(q)
     return o
 def captions():
-    """{photo: (date and role, event)} from the event list on the home page"""
-    s=open('index.html',encoding='utf-8').read();o={}
-    t=lambda x:' '.join(re.sub('<[^>]+>',' ',x).split())
-    for row in s.split('<li class="past"')[1:]:
-        ph=re.search(r'data-photos="([^"]+)"',row);d=re.search(r'<time datetime="(\d+)-([\d-]+)">.*?</time><span>(.*?)</span>',row);m=re.search(r'<h4>(.*?)</h4>',row,re.S)
-        for x in ph[1].split(): o[x]=(d[2].replace('-','.'),f'{d[1]} · {t(d[3])}',t(m[1]))
+    """{photo: (date, year and role, event)} from the list of past events in site/past.js"""
+    s=open('site/past.js',encoding='utf-8').read();o={}
+    for e in json.loads(s[s.index('['):s.rindex(']')+1]):
+        d=re.match(r'(\d+) 月(?: (\d+) 日)?',e['when']);day='.'.join(x.zfill(2) for x in d.groups() if x)
+        for x in e['photos']: o[x]=(day,'2026 · '+e['role'],E(e['title'],quote=False))
     return o
 def bi(s,where):
     p=[x.strip() for x in s.split(' || ')]
@@ -76,7 +75,7 @@ def page(pg,g,F,C,EN):
     full=f'{pg["title"][0]}（{a["name"][0]}）',f'{pg["title"][1]} ({a["name"][1]})'
     topic=pg['topic'][g] if 'topic' in pg else (('预登记：','Pre-registration: ') if kind=='预登记' else ('咨询：','Enquiry: '))[g]+full[g]
     zh,en=B+path,B+'en/'+path;me=(zh,en)[g]
-    alt=''.join(f'<link rel="alternate" hreflang="{l}" href="{u}">' for l,u in(('zh-CN',zh),('en',en),('x-default',zh)))
+    alt=''.join(f'<link rel="alternate" hreflang="{l}" href="{u}">' for l,u in(('zh-CN',zh),('en',en),('x-default',en)))
     sw=('../../../en/'+path,'../../../../'+path)[g]
     ln=lambda u:(home+u if not u.startswith('tokyo/') else root+u+('#zh','#en')[g])
     more=''.join(f'<a href="{ln(u)}">{E(t[g])}</a>' for u,t in pg['links'])
@@ -125,12 +124,3 @@ def make():
                 open(p+'index.html','w',encoding='utf-8').write(page(pg,g,F,C,EN))
             links.append((a['name'][0],pg.get('tag',pg['title'][0]),path))
     return links
-def link(s,links):
-    """turn the tags of the seven businesses on the home page into links"""
-    n=0
-    for name,tag,path in links:
-        i=s.index(f'<h3>{name}</h3>');j=s.index('<ul class="work-topics">',i);k=s.index('</ul>',j);seg=s[j:k]
-        new,c=re.subn(r'<li>(?:<a href="[^"]*">)?'+re.escape(tag)+r'(?:</a>)?</li>',lambda m:f'<li><a href="{path}">{tag}</a></li>',seg)
-        if c!=1: sys.exit(f'business: tag not found on the home page: {name} / {tag}')
-        s=s[:j]+new+s[k:];n+=1
-    return s

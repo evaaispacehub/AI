@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Make the event detail pages from the event list in index.html.  build.py runs this first.
+"""Make the event detail pages from the event list in i18n/events.html.  build.py runs this first.
 Each page: what it is, agenda, time, place, and the registration form (signup.js)."""
 import os,re
 from html import escape
@@ -28,7 +28,7 @@ aside{align-self:start;position:sticky;top:24px}.f{background:#fff;border:1px so
 footer{border-top:1px solid var(--l);padding:22px var(--g);font-size:15px;color:var(--m)}footer a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:940px){.hero,main{grid-template-columns:minmax(0,1fr)}.hero img{order:-1;max-height:300px;min-height:0}aside{position:static}}'''
 def make():
-    s=open('index.html',encoding='utf-8').read()
+    s=open('i18n/events.html',encoding='utf-8').read()
     ds=re.findall(r'<details class="plan".*?</details>',s,re.S);out=[]
     for slug,keys,topic,kind,title in EV:
         m=[d for d in ds if any(k in one('<h3>(.*?)</h3>',d) for k in keys)]
