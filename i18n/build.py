@@ -1,6 +1,6 @@
 """Build the English site from the Chinese pages.  Run from the repo root:  python3 i18n/build.py
 Chinese text is the source. English lives in i18n/en.json (Chinese -> English).
-The home, about, gateway and events pages are not built here: they hold both languages, with English in site/words.js.
+The home, about, gateway, events and interviews pages are not built here: they hold both languages, with English in site/words.js.
 New Chinese text without English is listed at the end and stays Chinese until it is added."""
 import json,os,re,sys
 from urllib.parse import quote
@@ -11,8 +11,7 @@ SLUGS=events.make()          # event detail pages come from the list in i18n/eve
 links=business.make()         # detail pages behind the seven businesses, both languages (i18n/business/*.txt)
 J=json.load(open('i18n/en.json'));D,M=J['text'],J['mail'];miss=[]
 B='https://aispacehub.ai/'
-OUT={'interviews/index.html':('en/interviews/index.html','../../interviews/','interviews/','../en/interviews/'),
-'go-summit/index.html':('en/go-summit/index.html','../../go-summit/','go-summit/','../en/go-summit/'),'eva/index.html':('eva/en/index.html','../','eva/','en/')}
+OUT={'go-summit/index.html':('en/go-summit/index.html','../../go-summit/','go-summit/','../en/go-summit/'),'eva/index.html':('eva/en/index.html','../','eva/','en/')}
 for x in SLUGS: OUT[f'events/{x}/index.html']=(f'en/events/{x}/index.html',f'../../../events/{x}/',f'events/{x}/',f'../../en/events/{x}/')
 def tr(z):
     k=z.strip()
@@ -85,7 +84,7 @@ def head(s,p,en):
     return s
 def switch(s,p,en):
     s=re.sub(r'<a class="lang"[^>]*>.*?</a>','',s)
-    to=(OUT[p][3],'../../../'+OUT[p][2])[en] if p.startswith('events/') else {'interviews/index.html':('../en/interviews/','../../interviews/'),'go-summit/index.html':('../en/go-summit/','../../go-summit/'),'eva/index.html':('en/','../')}[p][en]
+    to=(OUT[p][3],'../../../'+OUT[p][2])[en] if p.startswith('events/') else {'go-summit/index.html':('../en/go-summit/','../../go-summit/'),'eva/index.html':('en/','../')}[p][en]
     a=f'<a class="lang" href="{to}" lang="{"zh-CN" if en else "en"}" hreflang="{"zh-CN" if en else "en"}">{"中文" if en else "EN"}</a>'
     if p=='eva/index.html': return once(s,'</nav></header>',a+'</nav></header>')
     return once(s,'</a></header>','</a>'+a+'</header>')
@@ -126,6 +125,7 @@ HOME={'business-%d'%i:'gate.html#'+g for i,g in enumerate(('manage','find','use'
 def doors(p):
     s=open(p,encoding='utf-8').read();up='../'*p.count('/');back={up,up[3:]} if p.startswith('en/') else {up}
     s=re.sub(r'href="((?:\.\./)+)(?:#([\w-]+))?"',lambda m:'href="'+up+(HOME[m[2]] if m[2] else '')+'"' if m[1] in back else m[0],s)
+    s=re.sub(r'href="(?:\.\./)+interviews/((?:#[\w-]+)?)"',lambda m:'href="'+up+'interviews.html'+m[1]+'"',s)
     tag='<script src="'+up+'language.js"></script>'
     if tag not in s: s=once(s,'<title>',tag+'<title>')
     open(p,'w',encoding='utf-8').write(s)

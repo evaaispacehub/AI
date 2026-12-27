@@ -67,9 +67,9 @@ function sift(g) { filter = filter === g ? null : g; globe.filter(filter); chips
 for (const g of GATE_KEYS) { const b = make('button', { type: 'button', textContent: GATES[g][0], onclick: () => sift(g) }); b.dataset.g = g; b.setAttribute('aria-pressed', 'false'); b.style.setProperty('--c', GATES[g][1]); chips.append(b); }
 $('.close').onclick = () => pick(null); addEventListener('keydown', e => { if (e.key === 'Escape') pick(null); });
 // links shared before this home page: the sections now have pages of their own
-const MOVED = { business: '#now', explore: '#now', platform: '#now', events: 'events.html', eva: 'events.html', hackathon: 'events.html', archive: 'events.html#past', past: 'events.html#past', talks: 'interviews/', voices: 'interviews/', notes: 'interviews/#notes', about: 'about.html', faq: 'about.html', roadmap: 'about.html', future: 'about.html', partners: '#contact' };
+const MOVED = { business: '#now', explore: '#now', platform: '#now', events: 'events.html', eva: 'events.html', hackathon: 'events.html', archive: 'events.html#past', past: 'events.html#past', talks: 'interviews.html', voices: 'interviews.html', notes: 'interviews.html#notes', about: 'about.html', faq: 'about.html', roadmap: 'about.html', future: 'about.html', partners: '#contact' };
 ['manage', 'find', 'use', 'learn', 'invest', 'talk', 'find'].forEach((g, i) => { MOVED[`business-${i}`] = `gate.html#${g}`; });
-const old = () => { const to = MOVED[location.hash.slice(1)]; if (to) location.replace(to.startsWith('interviews') && lang === 'en' ? `en/${to}` : to); }; addEventListener('hashchange', old); old();
+const old = () => { const to = MOVED[location.hash.slice(1)]; if (to) location.replace(to); }; addEventListener('hashchange', old); old();
 const fromHash = () => pick(CITIES.find(c => c.id === location.hash.slice(1)) || null, false); addEventListener('popstate', fromHash); if (location.hash) fromHash();
 if (location.search.includes('still')) window.test = { globe, pick: id => pick(CITIES.find(c => c.id === id) || null, false), sift, show };
 
