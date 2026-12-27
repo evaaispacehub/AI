@@ -1,6 +1,5 @@
 const $ = q => document.querySelector(q), t = pair => pair[lang === 'en' ? 1 : 0];
 const make = (tag, props = {}, ...kids) => { const el = Object.assign(document.createElement(tag), props); el.append(...kids); return el; };
-const TOPIC = { found: ['创业者', '#ffd23f'], pay: ['AI 与支付', '#ff6b8f'], invest: ['投资人', '#5b97ff'], mind: ['研究者与教育', '#c07bff'], field: ['产业与算力', '#25e0c8'] };
 const out = { target: '_blank', rel: 'noopener' }, watch = e => e.site === 'YouTube' ? '在 YouTube 观看' : '在小红书观看';
 const stage = $('.stage'), wave = $('.wave'), tape = $('.tape'), line = [...TALKS].reverse();
 let at = line.length - 1, topic = '';
@@ -37,20 +36,19 @@ function tune(i, move) {
 }
 tune(at); tape.scrollLeft = 1e5;
 
-// The shelf: covers that go straight to the video
+// The shelf: covers that go straight to the video, filtered by the map
 const rack = $('.rack'), covers = TALKS.map(e => {
   const li = make('li', {}, make('a', { href: e.url, ...out }, make('span', { className: 'cover' }, make('img', { src: e.img, alt: '', loading: 'lazy', width: 960, height: 540 }), make('i', { textContent: `${e.min} ${lang === 'en' ? 'min' : '分钟'}` })), make('b', { textContent: t(e.title) }), make('small', { textContent: t(e.who) })));
   li.style.setProperty('--k', TOPIC[e.gate][1]); rack.append(li); return li;
 });
-rack.append(make('li', { className: 'join' }, make('a', { href: 'mailto:service@aispacehub.ai?subject=%E8%AE%BF%E8%B0%88%E5%98%89%E5%AE%BE' }, make('b', { textContent: '下一位聊谁？' }), make('span', { textContent: '推荐访谈嘉宾' }))));
-for (const [key, name, hue, n] of [['', '全部', '#fff', TALKS.length], ...Object.entries(TOPIC).map(([k, [name, hue]]) => [k, name, hue, TALKS.filter(e => e.gate === k).length])]) {
-  const b = make('button', { type: 'button', ariaPressed: !key }, make('span', { textContent: name }), make('small', { textContent: n })); b.style.setProperty('--k', hue); $('.picks').append(b);
-  b.onclick = () => {
-    topic = key; for (const o of $('.picks').children) o.ariaPressed = o === b;
-    covers.forEach((li, i) => { li.hidden = !!key && TALKS[i].gate !== key; }); spots.forEach((s, i) => s.classList.toggle('dim', !!key && line[i].gate !== key));
-    const keep = !key || line[at].gate === key ? at : line.findLastIndex(e => e.gate === key); at = -1; tune(keep, true);
-  };
+function pick(key) {
+  topic = key; rack.classList.toggle('all', !key); $('.found button').hidden = !key;
+  const n = TALKS.filter(e => !key || e.gate === key).length;
+  $('.found h3').textContent = lang === 'en' ? `${key ? say(TOPIC[key][0]) : 'All'}: ${n} episodes` : `${key ? TOPIC[key][0] : '全部'} ${n} 期`;
+  covers.forEach((li, i) => { li.hidden = !!key && TALKS[i].gate !== key; }); spots.forEach((s, i) => s.classList.toggle('dim', !!key && line[i].gate !== key));
+  const keep = !key || line[at].gate === key ? at : line.findLastIndex(e => e.gate === key); at = -1; tune(keep, true);
 }
+$('.found button').onclick = () => { chart.choose(''); };
 
 // Notes open in a reader
 const read = $('.read'); let page = 0;
