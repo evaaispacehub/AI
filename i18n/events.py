@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Make the event detail pages from the event list in index.html.  build.py runs this first.
+"""Make the event detail pages from the event list in i18n/events.html.  build.py runs this first.
 Each page: what it is, agenda, time, place, and the registration form (signup.js)."""
 import os,re
 from html import escape
@@ -10,11 +10,8 @@ EV=[('quant-lab',['Quant Lab：'],'报名：AI × Quant Lab 量化策略沙龙',
 ('salons',['行业沙龙 ·'],'预登记：AI 创业者与行业沙龙系列','预登记','AI 创业者与行业沙龙系列')]
 SHORT={'quant-lab':'AI × Quant Lab 量化策略沙龙'}
 ANCHOR=['payments','creative','industry','founders']
-def part(d,name):
-    m=re.search(r'<div class="mono xsub"><span>'+name+r'</span></div>(.*?)(?=<div class="mono xsub">|<div class="x3">)',d,re.S)
-    return m[1].strip() if m else ''
-def agenda(d): return ''.join(f'<li><time>{a}</time><p>{b}</p></li>' for a,b in re.findall(r'<b class="mono">(.*?)</b><span>(.*?)</span>',part(d,'议程')))
-def topics(d): return ''.join(f'<li>{t}</li>' for t in re.findall(r'<span class="tg">(.*?)</span>',part(d,'议题')))
+def agenda(d): return ''.join(f'<li><time>{a}</time><p>{b}</p></li>' for a,b in re.findall(r'<li><time>(.*?)</time><span>(.*?)</span></li>',d))
+def topics(d): return one('<ul class="topics">(.*?)</ul>',d)
 def one(p,d):
     m=re.search(p,d,re.S);return m[1].strip() if m else ''
 def css(): return '''*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
@@ -31,16 +28,16 @@ aside{align-self:start;position:sticky;top:24px}.f{background:#fff;border:1px so
 footer{border-top:1px solid var(--l);padding:22px var(--g);font-size:15px;color:var(--m)}footer a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:940px){.hero,main{grid-template-columns:minmax(0,1fr)}.hero img{order:-1;max-height:300px;min-height:0}aside{position:static}}'''
 def make():
-    s=open('index.html',encoding='utf-8').read()
-    ds=re.findall(r'<details class="ar2" data-c="(?:upcoming|ongoing|prep)".*?</details>',s,re.S);out=[]
+    s=open('i18n/events.html',encoding='utf-8').read()
+    ds=re.findall(r'<details class="plan".*?</details>',s,re.S);out=[]
     for slug,keys,topic,kind,title in EV:
-        m=[d for d in ds if any(k in one('<h4>(.*?)</h4>',d) for k in keys)]
+        m=[d for d in ds if any(k in one('<h3>(.*?)</h3>',d) for k in keys)]
         assert m,slug
-        d=m[0];t=title or SHORT.get(slug) or one('<h4>(.*?)</h4>',d);lead=one('<p class="xlead">(.*?)</p>',d);img=one(r'class="ximg"[^>]*src="([^"]*)"',d);when,where=one('<h4>.*?</h4><p>(.*?)　<span>',d),one('<h4>.*?</h4><p>.*?　<span>(.*?)</span></p>',d)
-        kv=re.findall(r'<small class="mono">(.*?)</small><span>(.*?)</span>',d);note=one(r'<div class="xnote">.*?<span>(.*?)</span></div>',d);ext=one(r'<div class="x3"><a class="btn mono" href="(https?://[^"]*)"',d)
+        d=m[0];t=title or SHORT.get(slug) or one('<h3>(.*?)</h3>',d);lead=one('<p class="plan-lead">(.*?)</p>',d);img=one(r'<img src="([^"]*)"',d);when,where=one('<p class="plan-when">(.*?)</p>',d),one('<p class="plan-where">(.*?)</p>',d)
+        note=one(r'<p class="scope">.*?<span>(.*?)</span></p>',d);ext=one(r'<p class="plan-go"><a class="action" href="(https?://[^"]*)"',d)
         if slug=='salons':
             lead='四个专题：跨境支付与合规、数字艺术与创意生成、实体企业智能化、早期创业者与天使资本。';when,where='日期待公布','新加坡';status='筹备中'
-            body=''.join(f'<section id="{a}"><h2>{one("<h4>(.*?)</h4>",x).split(" · ",1)[1]}</h2><p class="sub">{one(chr(60)+"p class=.xlead.>(.*?)</p>",x).replace("筹备中独立记录。","")}</p><p class="wh">{one("<h4>.*?</h4><p>.*?　<span>(.*?)</span></p>",x)}</p><ol class="ag">{agenda(x)}</ol></section>' for a,x in zip(ANCHOR,m))
+            body=''.join(f'<section id="{a}"><h2>{one("<h3>(.*?)</h3>",x).split(" · ",1)[1]}</h2><p class="sub">{one(chr(60)+"p class=.plan-lead.>(.*?)</p>",x).replace("筹备中独立记录。","")}</p><p class="wh">{one("<p class=.plan-where.>(.*?)</p>",x)}</p><ol class="ag">{agenda(x)}</ol></section>' for a,x in zip(ANCHOR,m))
         else:
             status={'quant-lab':'隔周六','ai-summit':'筹备中','investment-2026':'正在进行'}[slug]
             if slug=='quant-lab': when='隔周六 · 14:00 - 17:30 SGT'
@@ -58,7 +55,7 @@ def make():
 <style>
 {css()}
 </style><link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/svg+xml" href="../../a/logo.svg"></head><body>
-<header><a href="../../"><img src="../../a/logo.svg" alt="">AI SPACEHUB</a><a href="../../#eva">全部活动</a></header>
+<header><a href="../../"><img src="../../a/logo.svg" alt="">AI SPACEHUB</a><a href="../../#events">全部活动</a></header>
 <div class="hero"><div><p class="tagl">{status}</p><h1>{t}</h1><p>{lead}</p>{hero}</div><img src="../../{img}" alt=""></div>
 <main><div>
 {body}
