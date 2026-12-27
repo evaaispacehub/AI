@@ -36,11 +36,10 @@ def forms():
 def captions():
     """{photo: (date and role, event)} from the event list on the home page"""
     s=open('index.html',encoding='utf-8').read();o={}
-    for row in re.split(r'<div class="yr">',s)[1:]:
-        t=lambda x:' '.join(re.sub('<[^>]+>',' ',x).split())
-        m=re.search(r'<h3>(.*?)</h3>',row,re.S);ph=re.search(r'data-ph="([^"]+)"',row);d=re.match(r'(.*?)<small>(.*?)</small>',row,re.S)
-        if m and ph and d:
-            for x in ph[1].split(): o[x]=(t(d[1]),t(d[2]),t(m[1]))
+    t=lambda x:' '.join(re.sub('<[^>]+>',' ',x).split())
+    for row in s.split('<li class="past"')[1:]:
+        ph=re.search(r'data-photos="([^"]+)"',row);d=re.search(r'<time datetime="(\d+)-([\d-]+)">.*?</time><span>(.*?)</span>',row);m=re.search(r'<h4>(.*?)</h4>',row,re.S)
+        for x in ph[1].split(): o[x]=(d[2].replace('-','.'),f'{d[1]} · {t(d[3])}',t(m[1]))
     return o
 def bi(s,where):
     p=[x.strip() for x in s.split(' || ')]
@@ -130,8 +129,8 @@ def link(s,links):
     """turn the tags of the seven businesses on the home page into links"""
     n=0
     for name,tag,path in links:
-        i=s.index(f'<h3>{name}</h3>');j=s.index('<div class="subs">',i);k=s.index('</div>',j);seg=s[j:k]
-        new,c=re.subn(r'<(span|a) class="tg"(?: href="[^"]*")?>'+re.escape(tag)+r'</\1>',lambda m:f'<a class="tg" href="{path}">{tag}</a>',seg)
+        i=s.index(f'<h3>{name}</h3>');j=s.index('<ul class="work-topics">',i);k=s.index('</ul>',j);seg=s[j:k]
+        new,c=re.subn(r'<li>(?:<a href="[^"]*">)?'+re.escape(tag)+r'(?:</a>)?</li>',lambda m:f'<li><a href="{path}">{tag}</a></li>',seg)
         if c!=1: sys.exit(f'business: tag not found on the home page: {name} / {tag}')
         s=s[:j]+new+s[k:];n+=1
     return s

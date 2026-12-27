@@ -514,7 +514,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     texts.forEach(e => e.innerHTML = page[lang][e.dataset.t]);
     document.querySelectorAll('.cta').forEach((a, i) => {
       a.textContent = over ? u.over : i ? u.cta : u.top;
-      if (over) a.href = (lang === 'zh' ? '../' : '../en/') + '#eva';
+      if (over) a.href = (lang === 'zh' ? '../' : '../en/') + '#events';
     });
     document.querySelector('.badge svg').setAttribute('aria-label', u.badge);
     picks.forEach((b, i) => b.textContent = u.picks[i]);
