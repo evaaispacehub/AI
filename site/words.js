@@ -1,5 +1,14 @@
 // Chinese to English, for every line on these pages
 const WORDS = {
+"关闭嘉宾信息": "Close guest details",
+"AI Agent": "AI agents",
+"投资": "Investment",
+"企业与增长": "Business and growth",
+"能源与算力": "Energy and compute",
+"教育与人文": "Education and people",
+"硬件与机器人": "Hardware and robotics",
+"看全部领域": "Show all fields",
+"访谈版图": "The interview map",
 "和正在做事的人聊 AI": "Talking AI with people who are building it",
 "「Eva 全球说」记录 AI 创业者、研究者和从业者的真实经历。创业访谈的目标是 100 人。": "“Eva Global Talk” records what AI founders, researchers and practitioners have really been through. The goal is 100 founder interviews. Interviews are in Chinese, some with English subtitles.",
 "按期数选择访谈，左右方向键移动": "Choose an episode; use the left and right arrow keys",
