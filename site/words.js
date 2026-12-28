@@ -4,6 +4,7 @@ const WORDS = {
 "联合举办活动": "Host an event with us",
 "围绕真实需求明确目标，结合各方资源设计项目，并持续推进执行与成果评估。": "We agree on goals based on real needs, design projects with everyone’s resources, and keep following through on delivery and results.",
 "提交合作意向": "Send a partnership enquiry",
+"主办与合作方": "Hosts and partners",
 "合作伙伴与社区": "Partners and communities",
 "按双方约定的范围展示。": "Shown within the scope both sides agreed.",
 "在哪里做": "Where",

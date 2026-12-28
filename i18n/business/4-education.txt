@@ -72,7 +72,7 @@
 - 至少有一位不认识你的人用过或看过，并给出反馈 || At least one stranger has used or watched it and given feedback
 - 能说清楚哪些由 AI 完成，哪些由你决定 || You can say what AI did and what you decided
 ## 合作方 || Partners
-新加坡的人才创造营是我们与 NVIC 新益国际学院共建的三大平台之一。马来西亚的课程与马来西亚汉文化中心合作。 || In Singapore, the camp is one of three platforms we are building with NVIC. In Malaysia, we work with the Malaysian Han Culture Centre.
+新加坡的人才创造营是我们与 NVIC 新益国际学院共建的三大平台之一。马来西亚的课程与马来西亚汉文化中心合作。 || In Singapore, the camp is one of three platforms we are building with NVIC. In Malaysia, we work with the Han Culture Centre Malaysia.
 @link business/education/aigc-masterclass/ || 马来西亚 AIGC 视频大师课 || AIGC video masterclass, Malaysia
 
 === incubator
@@ -121,7 +121,7 @@
 @fact 地点 || 马来西亚 || Location || Malaysia
 @fact 形式 || 两天线下课，六个单元（拟定） || Format || Two days in person, six units (planned)
 @fact 时间 || 2026–2027 年，开课日期确定后公布 || Time || 2026–2027, dates to be announced
-@fact 合作方 || 马来西亚汉文化中心 || Partner || Malaysian Han Culture Centre
+@fact 合作方 || 马来西亚汉文化中心 || Partner || Han Culture Centre Malaysia
 @lead 从脚本到成片，学会用 AI 做一支可以发布的视频。 || From script to final cut, learn to make a video with AI that is ready to publish.
 ## 适合谁 || Who it is for
 - 品牌和市场人员 :: 需要持续产出视频 || Brand and marketing teams :: You need a steady flow of video
@@ -181,7 +181,7 @@
 5. 复盘 :: 看学生作品、企业反馈和后续机会。 || Review :: Look at student work, company feedback and what follows.
 ## 现有合作 || Current partners
 - NVIC 新益国际学院 :: 共建 AI 创业孵化器、AI 人才创造营和 AI 创业创新研究院 || NVIC :: Building an AI startup incubator, an AI Creation Camp and an AI entrepreneurship and innovation institute
-- 马来西亚汉文化中心 :: AIGC 视频大师课和工作坊 || Malaysian Han Culture Centre :: AIGC video masterclass and workshops
+- 马来西亚汉文化中心 :: AIGC 视频大师课和工作坊 || Han Culture Centre Malaysia :: AIGC video masterclass and workshops
 - NUS ConNeXT :: 学生组织，共同举办研讨。仅限学生社团层面，不代表新加坡国立大学 || NUS ConNeXT :: A student organisation that co-hosts discussions with us. This is a student-society activity and does not represent the National University of Singapore
 @link business/enterprise/education/ || 学校的 AI 方案 || AI for schools
 

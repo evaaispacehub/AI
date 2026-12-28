@@ -49,11 +49,10 @@ pick('what', 0); pick('where', 0); if (calm) burst = 0;
 new ResizeObserver(measure).observe(board); new ResizeObserver(measure).observe(deal); document.fonts?.ready.then(measure);
 if (!calm) new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && !running) { running = true; requestAnimationFrame(run); } }).observe(board);
 
-const emblem = ([file, width], alt) => make('img', { src: `site/logos/${file}`, alt, width, translate: false });
-for (const p of PARTNERS) $('.rows').append(make('li', {}, make('i', {}, ...(p.logo ? [emblem(p.logo, '')] : [])), make('b', { textContent: t(p.name) }), make('span', { textContent: t(p.kind) }), make('p', { textContent: t(p.text) })));
-// Two rows that drift in opposite directions
-const ribbon = $('.ribbon'), half = Math.ceil(LOGOS.length / 2);
-for (const list of [LOGOS.slice(0, half), LOGOS.slice(half)]) {
-  const row = make('div'), names = make('ul', {}, ...list.map(([file, name, width]) => make('li', {}, emblem([file, width], name)))); row.append(names); ribbon.append(row);
+for (const p of PARTNERS) $('.rows').append(make('li', {}, make('i', {}, ...(p.logo || []).map(key => emblem(key, 0.92, ''))), make('b', { textContent: t(p.name) }), make('span', { textContent: t(p.kind) }), make('p', { textContent: t(p.text) })));
+// Three rows that drift in turn to the left and to the right
+const ribbon = $('.ribbon'), all = Object.keys(LOGOS), part = Math.ceil(all.length / 3);
+for (let i = 0; i < all.length; i += part) {
+  const row = make('div'), names = make('ul', {}, ...all.slice(i, i + part).map(key => make('li', {}, emblem(key)))); row.append(names); ribbon.append(row);
   if (!calm) { const twin = names.cloneNode(true); twin.ariaHidden = 'true'; twin.querySelectorAll('img').forEach(i => { i.alt = ''; }); row.append(twin); }
 }

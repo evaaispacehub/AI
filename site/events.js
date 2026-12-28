@@ -2,6 +2,8 @@ const $ = q => document.querySelector(q), calm = matchMedia('(prefers-reduced-mo
 const make = (tag, props = {}, ...kids) => { const el = Object.assign(document.createElement(tag), props); el.append(...kids); return el; };
 const HUE = { learn: '#ffd23f', use: '#ff8a3d', find: '#ff4f81', manage: '#b86bff', invest: '#4d8dff', talk: '#25e0c8' };
 
+const hosts = keys => make('ul', { className: 'hosts' }, ...keys.map(key => make('li', {}, emblem(key, 0.8))));
+document.querySelectorAll('[data-hosts]').forEach(el => el.append(hosts(el.dataset.hosts.split(' '))));
 // tickets count the days, and leave once the event is over
 document.querySelectorAll('.ticket').forEach(el => {
   const now = Date.now(), days = Math.ceil((new Date(el.dataset.start) - now) / 864e5);
@@ -73,6 +75,7 @@ function view(i) {
   const face = k => { big.src = `p/${e.photos[k]}.jpg`; row.querySelectorAll('button').forEach((b, n) => b.setAttribute('aria-pressed', n === k)); };
   if (e.photos.length > 1) e.photos.forEach((p, k) => row.append(make('button', { type: 'button', ariaLabel: `照片 ${k + 1}`, onclick: () => face(k) }, make('img', { src: `p/${p}.jpg`, alt: '' }))));
   const info = make('div', { className: 'info' }, make('small', { textContent: `${e.when}　${e.role}` }), make('h3', { id: 'shot-title', textContent: e.title }), make('p', { textContent: e.text }), make('p', { textContent: [e.where, ...e.place].join(' · ') }));
+  if (HOSTS[e.id]) info.append(make('h4', { textContent: '主办与合作方' }), hosts(HOSTS[e.id]));
   if (e.credit) info.append(make('p', { className: 'credit', textContent: e.credit }));
   if (e.links) info.append(make('p', { className: 'links' }, ...e.links.map(([href, n]) => make('a', { href, target: '_blank', rel: 'noopener', textContent: n }))));
   if (e.more) { const d = make('details', {}, make('summary', { textContent: '完整介绍' })), body = make('div'); body.innerHTML = e.more; d.append(body); info.append(d); }
