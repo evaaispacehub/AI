@@ -49,7 +49,6 @@ pick('what', 0); pick('where', 0); if (calm) burst = 0;
 new ResizeObserver(measure).observe(board); new ResizeObserver(measure).observe(deal); document.fonts?.ready.then(measure);
 if (!calm) new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && !running) { running = true; requestAnimationFrame(run); } }).observe(board);
 
-for (const p of PARTNERS) $('.rows').append(make('li', {}, make('i', {}, ...(p.logo || []).map(key => emblem(key, 0.92, ''))), make('b', { textContent: t(p.name) }), make('span', { textContent: t(p.kind) }), make('p', { textContent: t(p.text) })));
 // Three rows that drift in turn to the left and to the right
 const ribbon = $('.ribbon'), all = Object.keys(LOGOS), part = Math.ceil(all.length / 3);
 for (let i = 0; i < all.length; i += part) {

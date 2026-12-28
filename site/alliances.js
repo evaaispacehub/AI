@@ -1,4 +1,4 @@
-// What we can do together, where, and with whom. Texts are [Chinese, English]
+// What we can do together, and where. Texts are [Chinese, English]
 const FIELDS = [
   { hue: '#c07bff', name: ['企业 AI 转型', 'Enterprise AI transformation'], text: ['需求诊断、培训、方案匹配、试点与效果评估。', 'Needs diagnosis, training, solution matching, pilots and evaluation.'] },
   { hue: '#ff5f8f', name: ['全球市场拓展', 'Global market expansion'], text: ['市场验证、客户与渠道连接、本地化和区域业务对接。', 'Market validation, links to customers and channels, localisation and regional business contacts.'] },
@@ -20,15 +20,4 @@ const PLACES = [
   { stage: 'plan', name: ['越南 · 胡志明市', 'Vietnam · Ho Chi Minh City'], state: ['规划中', 'Being planned'], text: ['高性价比离岸工程团队、微服务测试与东盟年轻化算法人才储备', 'Cost-effective offshore engineering teams, microservice testing and a pipeline of young ASEAN algorithm talent'] },
   { stage: 'plan', name: ['中东 · 迪拜 / 利雅得', 'Middle East · Dubai / Riyadh'], state: ['规划中', 'Being planned'], text: ['主权多语种大模型训练、巨型智慧城建与海湾母基金资本双向流动', 'Sovereign multilingual model training, large smart city projects, and two-way capital flow with Gulf funds of funds'] },
   { stage: 'plan', name: ['欧洲 · 慕尼黑 / 伦敦', 'Europe · Munich / London'], state: ['规划中', 'Being planned'], text: ['EU AI Act 合规安全沙盒、工业 4.0 协同控制与生物医药智算', 'EU AI Act compliance sandbox, Industry 4.0 control systems and biomedical computing'] },
-];
-const PARTNERS = [
-  { logo: ['usmart'], name: ['uSMART', 'uSMART'], kind: ['限定范围的独家合作', 'Exclusive, limited scope'], text: ['AI 时代投资逻辑大赛合作；独家身份限定于已约定的合作范围。', 'Partnership on the AI-Era Investment Thesis Challenge. Exclusivity is limited to the agreed scope.'] },
-  { logo: ['jababeka'], name: ['JABABEKA', 'JABABEKA'], kind: ['基础设施合作', 'Infrastructure'], text: ['印尼数据中心。协同规划东南亚算力基础设施与园区企业智能化升级。', 'Data centres in Indonesia: planning compute infrastructure for Southeast Asia and AI upgrades for companies on the estate.'] },
-  { logo: ['nvic'], name: ['NVIC 新益国际学院', 'NVIC'], kind: ['战略共建合作', 'Strategic partnership'], text: ['AI 创业孵化器、AI 人才创造营、AI 创业创新研究院。', 'AI startup incubator, AI talent camp and AI innovation research institute.'] },
-  { logo: ['edge-mediatech', 'ogbc'], name: ['Edge Mediatech · OGBC Group', 'Edge Mediatech · OGBC Group'], kind: ['联合主办合作', 'Co-host'], text: ['在新加坡 F1 大奖赛赛季（GPSS）期间联合呈现电竞赛车嘉年华与全球 AIGC 赛车视频创作者挑战赛。', 'An esports racing carnival and a global AIGC racing video challenge during Singapore’s F1 Grand Prix season (GPSS).'] },
-  { logo: ['han-culture'], name: ['马来西亚汉文化中心', 'Han Culture Centre Malaysia'], kind: ['教育培训合作', 'Education and training'], text: ['AI 教育与 AIGC 培训合作，聚焦多语言 AIGC 工具、青年数字技能实训与跨文化产业培训。', 'AI education and AIGC training: multilingual AIGC tools, digital skills for young people and cross-cultural industry training.'] },
-  { logo: ['connext'], name: ['NUS ConNeXT', 'NUS ConNeXT'], kind: ['学生社团活动合作', 'Student club events'], text: ['AI × Quant Lab 社区活动合作。合作对象是学生组织，不是新加坡国立大学校方的官方合作。', 'AI × Quant Lab community events. This is with a student organisation, not an official partnership with the university.'] },
-  { name: ['南洋论坛', 'Nanyang Forum'], kind: ['活动合作，逐场确认', 'Events, confirmed one by one'], text: ['围绕亚太经贸、科技创新与宏观产业议题展开单场活动合作。', 'Individual events on Asia-Pacific trade, technology and the wider economy.'] },
-  { logo: ['help-and-grow'], name: ['HELP AND GROW LIMITED', 'HELP AND GROW LIMITED'], kind: ['落地交付合作', 'Delivery'], text: ['B2B 咨询与软件搭建合作。', 'B2B consulting and software builds.'] },
-  { logo: ['alliance-for-good'], name: ['Alliance for Good', 'Alliance for Good'], kind: ['拟议合作，待双方确认', 'Proposed, awaiting confirmation'], text: ['AI 向善白皮书拟议合作，目前仍是待双方确认的提案。', 'A proposed AI for Good white paper. It is still a proposal awaiting confirmation by both sides.'] },
 ];
