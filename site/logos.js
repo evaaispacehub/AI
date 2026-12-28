@@ -5,6 +5,7 @@ const LOGOS = {
   'jababeka': ['jababeka.webp', 'JABABEKA', 134],
   'han-culture': ['han-culture.webp', 'Han Culture Centre Malaysia 马来西亚汉文化中心', 84],
   'epic-connector': ['epic-connector.webp', 'EPIC Connector', 172],
+  'echo-ai-hub': ['echo-ai-hub.webp', 'Echo AI Hub', 172],
   'openmax': ['openmax.svg', 'OpenMax', 172],
   'nvic': ['nvic.webp', 'NVIC New Vantage International College', 188],
   'founder-park': ['founder-park.webp', 'Founder Park', 150],

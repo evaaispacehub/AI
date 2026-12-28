@@ -123,6 +123,7 @@ const WORDS = {
 "正在进行": "Ongoing",
 "主办": "Host",
 "联合主办": "Co-host",
+"场地赞助": "Venue sponsor",
 "支持": "Supporter",
 "参与": "Participant",
 "AI 时代投资逻辑大赛 2026": "AI-Era Investment Thesis Challenge 2026",
