@@ -20,7 +20,7 @@ function pick(side, i) {
   deal.replaceChildren(
     make('a', { className: `view ${p.stage}`, ...(p.event ? { href: `events.html#e${p.event}`, ariaLabel: lang === 'en' ? `See our event: ${t(p.name)}` : `看我们在这里的活动：${t(p.name)}` } : {}) }, ...(p.event ? [make('img', { src: `c/${String(p.event).padStart(2, 0)}.webp`, alt: '' })] : []), make('span', { textContent: t(p.photo || p.state) })),
     make('div', { className: 'body' }, make('h2', {}, make('span', { textContent: t(f.name) }), make('i', { textContent: '×' }), make('span', { textContent: t(p.name) })),
-      make('dl', {}, make('div', {}, make('dt', { textContent: lang === 'en' ? 'What we can do together' : '可以一起做' }), make('dd', { textContent: t(f.text) })), make('div', {}, make('dt', { textContent: lang === 'en' ? 'Our focus in this region' : '在这个地区的方向' }), make('dd', { textContent: t(p.text) }))),
+      make('dl', {}, make('div', {}, make('dt', { textContent: lang === 'en' ? 'What we can do together' : '可以一起做' }), make('dd', { textContent: t(f.text) })), make('div', {}, make('dt', { textContent: t(p.about || ['在这个地区的方向', 'Our focus in this region']) }), make('dd', { textContent: t(p.text) }))),
       make('a', { className: 'go', ...ask(`${lang === 'en' ? 'Partnership: ' : '合作：'}${t(f.name)} × ${t(p.name)}`), textContent: lang === 'en' ? 'Talk to us about this' : '就这个方向聊聊' })));
   burst = 1; if (!running) draw(0);
 }
