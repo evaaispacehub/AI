@@ -50,4 +50,4 @@ new ResizeObserver(measure).observe(board); new ResizeObserver(measure).observe(
 if (!calm) new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && !running) { running = true; requestAnimationFrame(run); } }).observe(board);
 
 for (const p of PARTNERS) $('.rows').append(make('li', {}, make('b', { textContent: t(p.name) }), make('span', { textContent: t(p.kind) }), make('p', { textContent: t(p.text) })));
-const ribbon = $('.ribbon'), names = ribbon.firstElementChild; names.append(...HELD.map(n => make('li', { textContent: t(n) }))); if (!calm) { const twin = names.cloneNode(true); twin.ariaHidden = 'true'; ribbon.append(twin); }
+const ribbon = $('.ribbon'), names = ribbon.firstElementChild; names.append(...HELD.map(([file, name, width]) => make('li', {}, make('img', { src: `site/logos/${file}`, alt: name, width, translate: false })))); if (!calm) { const twin = names.cloneNode(true); twin.ariaHidden = 'true'; twin.querySelectorAll('img').forEach(i => { i.alt = ''; }); ribbon.append(twin); }
