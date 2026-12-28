@@ -95,7 +95,7 @@ def page(pg,g,F,C,EN):
 <html lang="{('zh-CN','en')[g]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(H)} · AI SPACEHUB</title><meta name="description" content="{d}"><link rel="canonical" href="{me}">{alt}<meta property="og:title" content="{E(H)}"><meta property="og:description" content="{d}"><meta property="og:url" content="{me}"><meta property="og:image" content="{B}{pg['img']}">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="{E(FONT)}"><link rel="stylesheet" href="{root}business/style.css"><link rel="icon" href="{root}favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/svg+xml" href="{root}a/logo.svg"></head><body class="{th} {a['slug']} {pg['slug']}">
-<header class="top"><a class="logo" href="{home}"><img src="{root}a/logo.svg" alt="">AI SPACEHUB</a><a class="all" href="{home}#business-{a['no']}">{E(a['name'][g])}</a><a class="lang" href="{sw}" lang="{('en','zh-CN')[g]}" hreflang="{('en','zh-CN')[g]}">{('EN','中文')[g]}</a><a class="cta" href="#join">{E(act[g])}</a></header>
+<header class="top"><a class="logo" href="{home}"><img src="{root}a/logo.svg" alt="">AI SPACEHUB</a><a class="all" href="{home}#business-{a['no']}">{E(a['name'][g])}</a><a class="lang" href="{sw}" lang="{('en','zh-CN')[g]}" hreflang="{('en','zh-CN')[g]}" translate="no" aria-label="{('Switch to English','切换到中文')[g]}">{('<span>EN</span><span aria-current="true">中</span>','<span aria-current="true">EN</span><span>中</span>')[g]}</a><a class="cta" href="#join">{E(act[g])}</a></header>
 <main>
 {look.opening(p,h1,size,d,act[g],O)}
 {look.body(p)}

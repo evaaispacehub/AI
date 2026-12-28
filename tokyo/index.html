@@ -55,8 +55,7 @@ header b,header .lang,header .go{flex:none}
 header .home{display:flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}
 header b{white-space:nowrap;font-weight:900;font-size:18px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-header .lang{margin-left:auto}
-header select{min-height:44px;padding:4px 10px;border:2px solid var(--navy);border-radius:99px;background:var(--aqua);color:var(--navy);font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}
+header .lang{margin-left:auto;--lang-on:var(--navy);--lang-ink:#fff}
 header .go{white-space:nowrap;min-height:44px;padding:6px 22px;font-size:16px}
 
 /* 各语言的字体和字号 */
@@ -70,7 +69,7 @@ header .go{white-space:nowrap;min-height:44px;padding:6px 22px;font-size:16px}
 :lang(ja) [data-t=name]{font-size:30px}
 :lang(en) [data-t=role]{font-size:18px}
 :lang(en) [data-t=stamp]{font-size:27px}
-@media(max-width:480px){header .wrap{gap:8px}header b{font-size:16px}header select{width:92px;padding-inline:8px 4px;font-size:16px}header .go{padding-inline:15px}}
+@media(max-width:480px){header .wrap{gap:8px}header b{font-size:16px}header .go{padding-inline:15px}}
 
 /* 首屏 */
 .hero{background:var(--aqua);color:var(--navy);overflow:clip}
@@ -163,10 +162,10 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
-</head>
+<link rel="stylesheet" href="../language.css"></head>
 <body>
 
-<header><div class="wrap"><b><a class="home" href="../">AI SpaceHub</a></b><label class="lang"><span class="sr">语言 Language 言語</span><select id="lang"><option value="zh">中文</option><option value="en">English</option><option value="ja">日本語</option></select></label><a class="go cta" href="#join">报名</a></div></header>
+<header><div class="wrap"><b><a class="home" href="../">AI SpaceHub</a></b><div class="lang" id="lang" role="group" aria-label="Language 语言 言語" translate="no"><button type="button" value="en" aria-label="English">EN</button><button type="button" value="zh" aria-label="中文">中</button><button type="button" value="ja" aria-label="日本語">日</button></div><a class="go cta" href="#join">报名</a></div></header>
 
 <main>
 <section class="hero"><div class="wrap">
@@ -510,7 +509,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     const u = ui[lang];
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
     document.title = u.title;
-    $('lang').value = lang;
+    document.querySelectorAll('#lang button').forEach(b => b.setAttribute('aria-current', b.value === lang));
     texts.forEach(e => e.innerHTML = page[lang][e.dataset.t]);
     document.querySelectorAll('.cta').forEach((a, i) => {
       a.textContent = over ? u.over : i ? u.cta : u.top;
@@ -526,8 +525,8 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     showRow(); showPick();
   }
   const fromHash = () => { const h = location.hash.slice(1); if (ui[h]) setLang(h); };
-  $('lang').addEventListener('change', e => {
-    setLang(e.target.value);
+  $('lang').addEventListener('click', e => {
+    const to = e.target.closest('button'); if (!to) return; setLang(to.value);
     try { localStorage.setItem('lang', lang); } catch {}
     history.replaceState(null, '', '#' + lang);
   });

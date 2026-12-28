@@ -82,10 +82,11 @@ def head(s,p,en):
     else: s=once(s,'<title>',(f'<link rel="canonical" href="{e}">' if en else '')+alt+'<title>')
     if en: s=re.sub(r'(<meta property="og:url" content=")[^"]*',lambda m:m[1]+e,s)
     return s
+BOTH=('<span>EN</span><span aria-current="true">中</span>','<span aria-current="true">EN</span><span>中</span>')  # by language: Chinese, English
 def switch(s,p,en):
     s=re.sub(r'<a class="lang"[^>]*>.*?</a>','',s)
     to=(OUT[p][3],'../../../'+OUT[p][2])[en] if p.startswith('events/') else {'go-summit/index.html':('../en/go-summit/','../../go-summit/'),'eva/index.html':('en/','../')}[p][en]
-    a=f'<a class="lang" href="{to}" lang="{"zh-CN" if en else "en"}" hreflang="{"zh-CN" if en else "en"}">{"中文" if en else "EN"}</a>'
+    a=f'<a class="lang" href="{to}" lang="{"zh-CN" if en else "en"}" hreflang="{"zh-CN" if en else "en"}" translate="no" aria-label="{"切换到中文" if en else "Switch to English"}">{BOTH[en]}</a>'
     if p=='eva/index.html': return once(s,'</nav></header>',a+'</nav></header>')
     return once(s,'</a></header>','</a>'+a+'</header>')
 # ---- English copies of the scripts
@@ -126,6 +127,8 @@ def doors(p):
     s=open(p,encoding='utf-8').read();up='../'*p.count('/');back={up,up[3:]} if p.startswith('en/') else {up}
     s=re.sub(r'href="((?:\.\./)+)(?:#([\w-]+))?"',lambda m:'href="'+up+(HOME[m[2]] if m[2] else '')+'"' if m[1] in back else m[0],s)
     s=re.sub(r'href="(?:\.\./)+interviews/((?:#[\w-]+)?)"',lambda m:'href="'+up+'interviews.html'+m[1]+'"',s)
+    s=s.replace('<link rel="stylesheet" href="'+up+'language.css">','')
+    s=once(s,'</head>','<link rel="stylesheet" href="'+up+'language.css"></head>')
     tag='<script src="'+up+'language.js"></script>'
     if tag not in s: s=once(s,'<title>',tag+'<title>')
     open(p,'w',encoding='utf-8').write(s)

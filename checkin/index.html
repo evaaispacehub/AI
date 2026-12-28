@@ -20,7 +20,7 @@ h2{font-size:26px;line-height:1.3;font-weight:900}
 .in{width:min(480px,100%);margin:auto;padding-inline:20px}
 header{background:var(--aqua);color:var(--navy);padding-bottom:36px}
 .bar{display:flex;align-items:center;justify-content:space-between;min-height:64px;margin-bottom:28px;font-weight:900}
-select{min-height:44px;padding:4px 10px;border:2px solid var(--navy);border-radius:99px;background:var(--aqua);color:var(--navy);font-family:inherit;font-weight:700;font-size:16px;line-height:1.4}
+.lang{--lang-on:var(--navy);--lang-ink:#fff}
 #date{margin-top:12px;font-weight:700}
 main{padding-block:32px 56px}
 label{display:block;font-weight:700;margin-bottom:18px}
@@ -37,10 +37,10 @@ input:not([type=checkbox]){display:block;width:100%;min-height:54px;margin-top:8
 .msg p{margin-top:12px;color:var(--soft)}
 .ok{width:72px;height:72px;margin-bottom:20px;border-radius:50%;background:var(--aqua);color:var(--navy);display:grid;place-items:center}
 </style>
-</head>
+<link rel="stylesheet" href="../language.css"></head>
 <body>
 <header><div class="in">
-<div class="bar"><span>AI SPACEHUB</span><select id="lang" aria-label="Language / 语言 / 言語"><option value="zh">中文</option><option value="en">English</option><option value="ja">日本語</option></select></div>
+<div class="bar"><span>AI SPACEHUB</span><div class="lang" id="lang" role="group" aria-label="Language 语言 言語" translate="no"><button type="button" value="en" aria-label="English">EN</button><button type="button" value="zh" aria-label="中文">中</button><button type="button" value="ja" aria-label="日本語">日</button></div></div>
 <h1 id="name"></h1><p id="date"></p>
 </div></header>
 <main class="in">
@@ -59,7 +59,7 @@ en:{title:'Event check-in',q:'The email or phone you registered with, or your 6-
 ja:{title:'イベント受付',q:'お申し込み時のメールアドレス、電話番号、または6桁の受付コード',go:'受付する',toWalk:'お申し込みがまだの方はこちら',nm:'お名前',em:'メールアドレス',co:'会社名（任意）',cs:'AI SPACEHUB が上記の情報を、本イベントおよび今後のご連絡のために保存することに同意します。',wgo:'登録して受付する',toFind:'お申し込み済みの方はこちら',more:'次の方の受付をする',wait:'少々お待ちください…',empty:'メールアドレス、電話番号、または受付コードを入力してください。',form:'お名前と正しいメールアドレスを入力し、同意にチェックを入れてください。',none:'お申し込みが見つかりませんでした。入力内容をご確認いただくか、下からご登録ください。',staff:'受付カウンターへお越しください。スタッフがご案内します。',busy:'入力回数が上限に達しました。受付カウンターへお越しください。',net:'接続できませんでした。もう一度お試しいただくか、受付カウンターへお越しください。',
  done:['受付が完了しました','ようこそ。どうぞお楽しみください。'],again:['すでに受付済みです','そのままご入場ください。'],before:['受付はまだ始まっていません','受付はイベント当日に始まります。当日、会場のQRコードをもう一度読み取ってください。'],after:['受付は終了しました','ありがとうございました。次回お会いできるのを楽しみにしています。'],link:['会場のQRコードを読み取ってください','このリンクは不完全です。QRコードは会場入口にあります。受付カウンターでも承ります。']}};
 let L='zh',info=null,msg='',err=['',''];
-function draw(){const t=T[L];document.documentElement.lang=L==='zh'?'zh-CN':L;document.title=t.title+' · AI SPACEHUB';$('lang').value=L;document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t[x.dataset.t]);
+function draw(){const t=T[L];document.documentElement.lang=L==='zh'?'zh-CN':L;document.title=t.title+' · AI SPACEHUB';document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-current',b.value===L));document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t[x.dataset.t]);
  $('name').textContent=info&&((L==='en'?info.nameEn:L==='ja'?info.nameJa:'')||info.name)||t.title;$('date').textContent=info&&info.date?new Intl.DateTimeFormat({zh:'zh-CN',en:'en-GB',ja:'ja-JP'}[L],{dateStyle:'full',timeZone:'UTC'}).format(new Date(info.date+'T00:00:00Z')):'';
  document.querySelectorAll('.er').forEach((x,i)=>x.textContent=t[err[i]]||'');if(msg){$('mt').textContent=t[msg][0];$('mp').textContent=t[msg][1];$('tick').hidden=!/done|again/.test(msg);$('again').hidden=!/done|again/.test(msg)}}
 function show(x){for(const i of['find','walk','msg'])$(i).hidden=i!==x}
@@ -70,7 +70,7 @@ async function send(f,i,b){const g=f.querySelector('.go');if(g.disabled)return;g
 $('find').onsubmit=v=>{v.preventDefault();const q=v.target.q.value.trim();if(!q){err[0]='empty';draw();v.target.q.focus();return}send(v.target,0,{act:'find',q})};
 $('walk').onsubmit=v=>{v.preventDefault();const f=v.target,n=f.elements.name.value.trim(),m=f.elements.email.value.trim();if(!n||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)||!f.elements.consent.checked){err[1]='form';draw();(!n?f.elements.name:!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)?f.elements.email:f.elements.consent).focus();return}send(f,1,{act:'walk',name:n,email:m,company:f.elements.company.value.trim(),website:f.elements.website.value,consent:true})};
 $('toWalk').onclick=()=>{const q=$('find').q.value.trim();if(q.includes('@'))$('walk').elements.email.value=q;show('walk');$('walk').elements.name.focus()};$('toFind').onclick=()=>{show('find');$('find').q.focus()};$('again').onclick=()=>{msg='';show('find');draw();$('find').q.focus()};
-$('lang').onchange=v=>{L=v.target.value;try{localStorage.setItem('lang',L)}catch{}draw()};
+$('lang').onclick=v=>{const b=v.target.closest('button');if(!b)return;L=b.value;try{localStorage.setItem('lang',L)}catch{}draw()};
 {let s;try{s=localStorage.getItem('lang')}catch{}const m=(navigator.language||'').slice(0,2);L=T[location.hash.slice(1)]?location.hash.slice(1):T[s]?s:T[m]?m:'en'}
 draw();
 (async function start(){if(!e||!k)return say('link');const r=await call({act:'info'});if(!r.ok){if(r.why==='net'||r.why==='busy'){show('find');err[0]=r.why;return draw()}return say('link')}info=r;r.phase==='open'?(show('find'),draw()):say(r.phase)})();

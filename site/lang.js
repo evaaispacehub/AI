@@ -25,7 +25,8 @@ function english(node) {
 document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
 {
   const bar = document.querySelector('.bar'), nav = bar.querySelector('nav'), el = (tag, p) => Object.assign(document.createElement(tag), p), tools = el('div', { className: 'tools' });
-  const swap = el('button', { type: 'button', className: 'swap', lang: lang === 'en' ? 'zh-CN' : 'en', textContent: lang === 'en' ? '中文' : 'English', ariaLabel: lang === 'en' ? '切换到中文' : 'Switch to English' }), menu = el('button', { type: 'button', className: 'menu', textContent: '菜单', ariaExpanded: 'false' });
+  const swap = el('button', { type: 'button', className: 'lang', translate: false, ariaLabel: lang === 'en' ? '切换到中文' : 'Switch to English' }), menu = el('button', { type: 'button', className: 'menu', textContent: '菜单', ariaExpanded: 'false' });
+  for (const [code, name] of [['en', 'EN'], ['zh', '中']]) { const side = el('span', { textContent: name }); if (code === lang) side.setAttribute('aria-current', 'true'); swap.append(side); }
   swap.onclick = () => { const to = lang === 'en' ? 'zh' : 'en'; try { localStorage.setItem('lang', to); } catch { /* window.name carries it instead */ } window.name = `lang:${to}`; const u = new URL(location.href); if (u.searchParams.has('lang')) { u.searchParams.set('lang', to); location.replace(u); } else location.reload(); };
   const fold = on => { bar.classList.toggle('unfold', on); menu.ariaExpanded = on; }; menu.onclick = () => fold(!bar.classList.contains('unfold')); nav.addEventListener('click', () => fold(false)); addEventListener('keydown', e => { if (e.key === 'Escape') fold(false); });
   tools.append(nav.querySelector('.talk'), swap, menu); bar.append(tools);
