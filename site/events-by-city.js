@@ -441,5 +441,15 @@ const EVENTS = {
    "title": "AI SPACEHUB × VentureD Hackathon 2026",
    "photo": "c/13.webp"
   }
+ ],
+ "online": [
+  {
+   "id": 15,
+   "gate": "talk",
+   "date": "8 月",
+   "role": "宣发支持",
+   "title": "HerSpace 全球女性创业交流大会",
+   "photo": "c/15.webp"
+  }
  ]
 };
