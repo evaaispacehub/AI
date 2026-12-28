@@ -13,6 +13,7 @@ function say(s) {
   return s;
 }
 function english(node) {
+  if ((node.nodeType === 3 ? node.parentElement : node)?.closest('font')) return; // written by the browser's own translation
   if (node.nodeType === 3) { const s = node.data.replace(/\u200b/g, '').trim(); if (HAN.test(s) || WORDS[s]) { const to = say(s); if (to !== s) node.data = node.data.replace(/\u200b/g, '').replace(s, () => to); } return; }
   if (node.nodeType !== 1 || node.tagName === 'SCRIPT' || node.closest('[lang]:not(html)')) return;
   for (const a of ['aria-label', 'alt', 'title', 'placeholder']) { const v = node.getAttribute(a); if (v && HAN.test(v)) node.setAttribute(a, say(v)); }
