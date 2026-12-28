@@ -56,8 +56,8 @@ h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}ul{list-style:none}a{color:inherit}button
 @media(max-width:380px){.tools{gap:5px}.tools>*{padding:0 11px;font-size:14px}.gates button{padding-inline:0;width:15px;font-size:13px}.intro dl dd{white-space:normal}}
 
 body:lang(en),:lang(en) :is(button,select){font-family:"Noto Sans","Noto Sans SC",sans-serif}
-:lang(en) .say{max-width:36em}:lang(en) .petal{font-size:12px;font-weight:700;letter-spacing:-.02em}:lang(en) .gates{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0 12px;margin-left:-2px}:lang(en) .intro dl{margin-top:22px;gap:26px}:lang(en) .intro dt,:lang(en) .intro dd{font-size:13px}:lang(en) .enter{font-size:clamp(22px,2vw,32px)}:lang(en) .hero h1{font-size:clamp(46px,min(6.2vw,10.5vh),104px)}:lang(en) .say{font-size:15px;line-height:1.65}:lang(en) .act{margin-top:16px}:lang(en) .gates button{width:auto;height:26px;padding:0 2px;font-size:14px;border-radius:7px}:lang(en) .gates button::after{inset:-1px -4px}:lang(en) .panel h2{font-size:clamp(40px,4.6vw,74px)}
-@media(max-width:859px){:lang(en) .intro dl{gap:14px}:lang(en) .intro dd{white-space:normal;line-height:1.5}:lang(en) .gates{gap:0 6px}:lang(en) .intro dl{gap:12px}:lang(en) .hero h1{font-size:15.5vw}:lang(en) .hero{min-height:max(100svh,calc(740px + 1.2 * 100vw))}:lang(en) .intro dd{font-size:11.5px}:lang(en) .gates button{font-size:12px;height:24px}:lang(en) .petal{font-size:10.5px}:lang(en) .panel h2{font-size:38px}}
+:lang(en) .say{max-width:36em}:lang(en) .intro dl{margin-top:22px;gap:26px}:lang(en) .intro dt,:lang(en) .intro dd{font-size:13px}:lang(en) .enter{font-size:clamp(22px,2vw,32px)}:lang(en) .hero h1{font-size:clamp(46px,min(6.2vw,10.5vh),104px)}:lang(en) .say{font-size:15px;line-height:1.65}:lang(en) .act{margin-top:16px}:lang(en) .panel h2{font-size:clamp(40px,4.6vw,74px)}
+@media(max-width:859px){:lang(en) .intro dl{gap:14px}:lang(en) .intro dd{white-space:normal;line-height:1.5}:lang(en) .intro dl{gap:12px}:lang(en) .hero h1{font-size:15.5vw}:lang(en) .hero{min-height:max(100svh,calc(740px + 1.2 * 100vw))}:lang(en) .intro dd{font-size:11.5px}:lang(en) .panel h2{font-size:38px}}
 :lang(en) .say{max-width:35vw}:lang(en) .intro dd b{white-space:nowrap}@media(max-width:859px){:lang(en) .say{max-width:none}}
 /* hidden until the language is set; shows by itself if the scripts cannot load */
 .wait body{visibility:hidden;animation:show 0s 3s forwards}@keyframes show{to{visibility:visible}}
@@ -65,3 +65,9 @@ body:lang(en),:lang(en) :is(button,select){font-family:"Noto Sans","Noto Sans SC
 @media(min-width:860px){.end nav:first-of-type{grid-template-columns:auto auto;column-gap:44px}}@media(max-width:859px){.end{grid-template-columns:1fr 1fr;padding-block:40px 28px}.end div{grid-column:1/-1}}
 .sg .go{justify-content:center}.end nav{align-content:start}
 @media(min-width:860px) and (max-width:1060px){.bar{padding-inline:20px}.bar nav{gap:0}.bar nav a{padding-inline:9px;font-size:15px;white-space:nowrap}.tools>*{padding-inline:14px}}
+.sign{display:inline-flex;flex-direction:column;align-items:center;font-weight:inherit;line-height:1.15}.sign small{font-size:10px;font-weight:500;line-height:1.2}
+.petal{font-size:20px}.petal .sign small{font-size:9.5px}
+.gates button{width:44px;height:42px;border-radius:12px}.gates{margin-left:-6px;gap:0}.gates button::after{inset:-3px 0}
+@media(max-width:859px){.petal{font-size:17px}.petal .sign small{font-size:8.5px}.gates button{width:24px;height:30px;border-radius:50%}.gates .sign small{display:none}.gates button::after{inset:-8px 0}}@media(max-width:380px){.gates button{width:17px}}
+.gates .sign,.intro dd .sign{display:inline-flex;font:700 16px/1.15 "Noto Sans SC",sans-serif;letter-spacing:0;color:inherit}.gates button{color:var(--c)}
+@media(max-width:859px){.intro dd .sign{font-size:14px}}@media(max-width:380px){.intro dd .sign{font-size:13px}}

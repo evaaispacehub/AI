@@ -298,3 +298,10 @@ const WHEEL = {
   ]
  }
 };
+
+// The sign of a gateway: its Chinese character with the English word under it. It is the same in both languages,
+// and translate="no" keeps the browser's own translation from changing it.
+function gateSign(key) {
+  const sign = Object.assign(document.createElement('b'), { className: 'sign', lang: 'zh-CN', translate: false }), en = Object.assign(document.createElement('small'), { lang: 'en', textContent: WHEEL[key].en });
+  sign.append(WHEEL[key].title[0], en); return sign;
+}

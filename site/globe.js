@@ -111,7 +111,7 @@ function makeGlobe(stage, what) {
   // the six gateways, unfolding around the chosen city
   const petals = GATE_KEYS.map((key, i) => {
     const mat = new THREE.MeshBasicMaterial({ color: GATES[key][1], transparent: true, depthWrite: false }), mesh = new THREE.Mesh(new THREE.BufferGeometry(), mat); mesh.visible = false; world.add(mesh);
-    const el = document.createElement('button'); el.type = 'button'; el.className = 'petal'; el.style.setProperty('--c', GATES[key][1]); el.textContent = GATES[key][0]; el.setAttribute('aria-label', GATES[key][0]); el.hidden = true;
+    const el = document.createElement('button'); el.type = 'button'; el.className = 'petal'; el.style.setProperty('--c', GATES[key][1]); el.append(gateSign(key)); el.hidden = true;
     el.onclick = () => what.onGate(key); stage.append(el);
     return { key, i, mesh, mat, el, tip: new THREE.Vector3() };
   });

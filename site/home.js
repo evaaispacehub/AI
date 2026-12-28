@@ -49,7 +49,7 @@ function pick(c, push = true) {
   if (!c) return;
   $('.panel h2').textContent = c.zh;
   $('.panel .count').textContent = [c.events.length ? `${c.events.length} 场活动` : '还没有办过活动，可以先从合作谈起', c.note].filter(Boolean).join('，');
-  $('.tabs').replaceChildren(...GATE_KEYS.map(g => { const b = make('button', { type: 'button', textContent: GATES[g][0], onclick: () => show(g) }); b.dataset.g = g; b.style.setProperty('--c', GATES[g][1]); b.classList.toggle('has', c.gates.includes(g)); return b; }));
+  $('.tabs').replaceChildren(...GATE_KEYS.map(g => { const b = make('button', { type: 'button', onclick: () => show(g) }, gateSign(g)); b.dataset.g = g; b.style.setProperty('--c', GATES[g][1]); b.classList.toggle('has', c.gates.includes(g)); return b; }));
   show(best); if (push) $('.panel h2').focus({ preventScroll: true });
 }
 function show(g) {
@@ -64,7 +64,7 @@ function show(g) {
   $('.all').hidden = !c.events.some(e => !e.href); $('.all').href = `events.html#${c.id}`; $('.all').textContent = list.length > 4 ? `还有 ${list.length - 4} 场，看全部活动` : '看全部活动'; $('.found').scrollTop = 0;
 }
 function sift(g) { filter = filter === g ? null : g; globe.filter(filter); chips.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.g === filter)); const n = CITIES.filter(c => c.gates.includes(filter)).length; $('.hint').textContent = filter ? `${WHEEL[filter].title}：${n} 个城市亮起，点一个看详情` : '拖动旋转，点击城市看详情'; }
-for (const g of GATE_KEYS) { const b = make('button', { type: 'button', textContent: GATES[g][0], onclick: () => sift(g) }); b.dataset.g = g; b.setAttribute('aria-pressed', 'false'); b.style.setProperty('--c', GATES[g][1]); chips.append(b); }
+for (const g of GATE_KEYS) { const b = make('button', { type: 'button', onclick: () => sift(g) }, gateSign(g)); b.dataset.g = g; b.setAttribute('aria-pressed', 'false'); b.style.setProperty('--c', GATES[g][1]); chips.append(b); }
 $('.close').onclick = () => pick(null); addEventListener('keydown', e => { if (e.key === 'Escape') pick(null); });
 // links shared before this home page: the sections now have pages of their own
 const MOVED = { business: '#now', explore: '#now', platform: '#now', events: 'events.html', eva: 'events.html', hackathon: 'events.html', archive: 'events.html#past', past: 'events.html#past', talks: 'interviews.html', voices: 'interviews.html', notes: 'interviews.html#notes', about: 'about.html', faq: 'about.html', roadmap: 'about.html', future: 'about.html', partners: 'partners.html' };
