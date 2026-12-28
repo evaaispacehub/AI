@@ -32,4 +32,9 @@ const PARTNERS = [
   { name: ['HELP AND GROW LIMITED', 'HELP AND GROW LIMITED'], kind: ['落地交付合作', 'Delivery'], text: ['B2B 咨询与软件搭建合作。', 'B2B consulting and software builds.'] },
   { name: ['Alliance for Good', 'Alliance for Good'], kind: ['拟议合作，待双方确认', 'Proposed, awaiting confirmation'], text: ['AI 向善白皮书拟议合作，目前仍是待双方确认的提案。', 'A proposed AI for Good white paper. It is still a proposal awaiting confirmation by both sides.'] },
 ];
-const HELD = [['8MAX'], ['Implic Capital'], ['IC Combinator'], ['NTU 校友金融联盟', 'NTU alumni finance alliance'], ['OneSyn.ai'], ['Alliance for Good'], ['ConNeXT'], ['崔牛会', 'Cui Niu Hui'], ['SelectDB'], ['SCBPA'], ['SISC'], ['uSMART'], ['新益国际学院', 'NVIC']];
+// Partners we have held events with: logos only, the same in both languages. [file in site/logos/, name, width in px]
+const HELD = [
+  ['usmart.webp', 'uSMART', 170], ['implic-capital.svg', 'Implic Capital', 160], ['alliance-for-good.webp', 'Alliance for Good', 168],
+  ['onesyn.svg', 'OneSyn.ai', 166], ['ntu-alumni-finance.webp', 'NTU Alumni Association, Finance', 58], ['selectdb.webp', 'SelectDB', 186],
+  ['connext.webp', 'NUS ConNeXT', 180], ['cuiniuhui.webp', '崔牛会 Cui Niu Hui', 132], ['scbpa.webp', 'SCBPA', 172], ['sisc.webp', 'SISC', 72], ['nvic.webp', 'NVIC New Vantage International College', 188],
+];
