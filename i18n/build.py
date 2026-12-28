@@ -1,6 +1,6 @@
 """Build the English site from the Chinese pages.  Run from the repo root:  python3 i18n/build.py
 Chinese text is the source. English lives in i18n/en.json (Chinese -> English).
-The home, about, gateway, events and interviews pages are not built here: they hold both languages, with English in site/words.js.
+The home, about, gateway, events, interviews and partners pages are not built here: they hold both languages, with English in site/words.js.
 New Chinese text without English is listed at the end and stays Chinese until it is added."""
 import json,os,re,sys
 from urllib.parse import quote

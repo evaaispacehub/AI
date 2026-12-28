@@ -1,5 +1,17 @@
 // Chinese to English, for every line on these pages
 const WORDS = {
+"一起办大会、行业沙龙、赛事或交流活动。": "Conferences, industry salons, competitions or exchanges.",
+"联合举办活动": "Host an event with us",
+"围绕真实需求明确目标，结合各方资源设计项目，并持续推进执行与成果评估。": "We agree on goals based on real needs, design projects with everyone’s resources, and keep following through on delivery and results.",
+"提交合作意向": "Send a partnership enquiry",
+"一起办过活动的伙伴": "Partners we have held events with",
+"按双方约定的范围展示。": "Shown within the scope both sides agreed.",
+"在哪里做": "Where",
+"想一起做什么": "What to do together",
+"选一件想做的事，再选一个地区，看看我们能怎么合作。": "Choose what you want to do and where. See how we can work together.",
+"找到共同目标，一起推进实际成果": "Find a shared goal and get real results together",
+"综合合作意向": "Partnership enquiry",
+"联合举办申请": "Apply to co-host",
 "关闭嘉宾信息": "Close guest details",
 "AI Agent": "AI agents",
 "投资": "Investment",
