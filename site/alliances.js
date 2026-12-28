@@ -29,5 +29,6 @@ const PARTNERS = [
   { name: ['NUS ConNeXT', 'NUS ConNeXT'], kind: ['学生社团活动合作', 'Student club events'], text: ['AI × Quant Lab 社区活动合作。合作对象是学生组织，不是新加坡国立大学校方的官方合作。', 'AI × Quant Lab community events. This is with a student organisation, not an official partnership with the university.'] },
   { name: ['南洋论坛', 'Nanyang Forum'], kind: ['活动合作，逐场确认', 'Events, confirmed one by one'], text: ['围绕亚太经贸、科技创新与宏观产业议题展开单场活动合作。', 'Individual events on Asia-Pacific trade, technology and the wider economy.'] },
   { name: ['HELP AND GROW LIMITED', 'HELP AND GROW LIMITED'], kind: ['落地交付合作', 'Delivery'], text: ['B2B 咨询与软件搭建合作。', 'B2B consulting and software builds.'] },
+  { name: ['Alliance for Good', 'Alliance for Good'], kind: ['拟议合作，待双方确认', 'Proposed, awaiting confirmation'], text: ['AI 向善白皮书拟议合作，目前仍是待双方确认的提案。', 'A proposed AI for Good white paper. It is still a proposal awaiting confirmation by both sides.'] },
 ];
 const HELD = [['8MAX'], ['Implic Capital'], ['IC Combinator'], ['NTU 校友金融联盟', 'NTU alumni finance alliance'], ['OneSyn.ai'], ['Alliance for Good'], ['ConNeXT'], ['崔牛会', 'Cui Niu Hui'], ['SelectDB'], ['SCBPA'], ['SISC'], ['uSMART'], ['新益国际学院', 'NVIC']];
