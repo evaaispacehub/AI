@@ -1,5 +1,6 @@
 // Chinese to English, for every line on these pages
 const WORDS = {
+  "创始人 Eva Yin": "Founder, Eva Yin",
 "研究": "Research",
 "白皮书、研究专题和现场观察。从真实的企业和机构里找问题，再把答案写清楚。": "White papers, research topics and field notes. We look for questions inside real companies and organisations, then write the answers down clearly.",
 "看全部研究": "See all research",
