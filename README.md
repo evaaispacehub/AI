@@ -9,4 +9,5 @@ Static site on GitHub Pages. Merging to `main` puts it live.
   - `globe.js` draws the globe from `world.js` (Natural Earth, public domain) with three.js (MIT)
 - `language.js` first language and switch for the pages with one address per language (`/x/` Chinese, `/en/x/` English)
 - `business/` detail pages, made from `i18n/business/*.txt`; `events/` detail pages, made from `i18n/events.html`. Edit the text there, then run `python3 i18n/build.py`
+- `eva/` Eva’s own page, eva.aispacehub.ai. `eva/index.html` is the source; `i18n/build.py` makes `eva/en/` from it. Both share `eva.css` and `eva.js`; add `?v=` +1 to their links when they change. The number of interviews is `DONE` in `eva.js` and in the text
 - `signup.js` the enquiry and sign-up form. `p/`, `c/` event photos
