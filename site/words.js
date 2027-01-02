@@ -531,6 +531,7 @@ const WORDS = {
 "2027 新加坡 ECSTATIC DANCE｜生命的庆典": "ECSTATIC DANCE Singapore 2027: A Celebration of Life",
 "ECSTATIC DANCE｜生命的庆典": "ECSTATIC DANCE: A Celebration of Life",
 "一场无酒精、充满活力的健康派对，把沉浸式音乐、自由律动和身心觉察融在一起。Sarah 带领身体觉察与动作探索，Zulu 融合电子音乐、世界音乐与现场器乐，还有 Dr. Foo 的手碟演奏和奇钰的声音疗愈。没有预设的动作与标准，第一次参加也可以按自己的节奏享受。": "An alcohol-free, high-energy wellness party of immersive music, free movement and body awareness. Sarah leads body awareness and movement, Zulu blends electronic and world music with live instruments, Dr. Foo plays the handpan, and Qiyu brings sound healing. There are no set moves or standards, so first-timers can go at their own pace.",
+"《生命的庆典》活动海报，点开看大图": "Poster of Ecstatic Dance. Open the full picture",
 "周日晚间": "Sunday evening",
 "新加坡 · 晚间": "Singapore, evening",
 "特别价": "Special price",

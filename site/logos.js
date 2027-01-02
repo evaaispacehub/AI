@@ -51,6 +51,7 @@ const LOGOS = {
   'scbpa': ['scbpa.webp', 'SCBPA', 172],
   'lumate': ['lumate.webp', 'LUMATE', 160],
   'sisc': ['sisc.webp', 'SISC', 72],
+  'inner-capital': ['inner-capital.webp', 'Inner Capital Group', 172],
 };
 // Who hosted or partnered on each past event, by event id in past.js. Only names given in the event's own material.
 const HOSTS = {
