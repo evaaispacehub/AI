@@ -50,17 +50,4 @@ function pick(key) {
 }
 $('.found button').onclick = () => { chart.choose(''); };
 
-// Notes open in a reader
-const read = $('.read'); let page = 0;
-const lists = [[true, '现场观察'], [false, '研究专题']].map(([own, name]) => make('div', {}, make('h3', { textContent: name }), make('ul', {}, ...NOTES.map((n, i) => [n, i]).filter(([n]) => n.own === own).map(([n, i]) =>
-  make('li', {}, make('button', { type: 'button', onclick: () => open(i) }, make('time', { textContent: t(n.date) }), make('span', {}, make('b', { textContent: t(n.title) }), make('small', { textContent: t(n.text) })), make('i', { textContent: '+', ariaHidden: 'true' })))))));
-$('.lists').append(...lists);
-function open(i) {
-  page = i; const n = NOTES[i], body = make('div', { className: 'body' }); body.innerHTML = t(n.body);
-  const next = NOTES[i + 1];
-  read.replaceChildren(make('button', { type: 'button', className: 'shut', textContent: '关闭', onclick: () => read.close() }), ...(n.img ? [make('img', { src: n.img, alt: '' })] : []),
-    make('article', {}, make('small', { textContent: `${t(n.kind)} · ${t(n.date)}` }), make('h3', { id: 'read-title', textContent: t(n.title) }), make('p', { className: 'first', textContent: t(n.text) }), body),
-    ...(next ? [make('button', { type: 'button', className: 'after', onclick: () => open(i + 1) }, make('small', { textContent: '下一篇' }), make('b', { textContent: t(next.title) }))] : []));
-  if (!read.open) read.showModal(); read.scrollTop = 0; read.querySelector('.shut').focus({ preventScroll: true });
-}
-read.addEventListener('click', e => { if (e.target === read) read.close(); });
+if (location.hash === '#notes') location.replace('research.html#notes'); // the notes have a page of their own now

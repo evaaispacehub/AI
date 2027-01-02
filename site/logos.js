@@ -83,3 +83,12 @@ const HOSTS = {
   62: ['cuiniuhui'],
 };
 const emblem = (key, scale = 1, alt = LOGOS[key][1]) => Object.assign(document.createElement('img'), { src: `site/logos/${LOGOS[key][0]}`, alt, width: Math.round(LOGOS[key][2] * scale), translate: false });
+// Three rows that drift in turn to the left and to the right
+function logoRows(ribbon) {
+  const all = Object.keys(LOGOS), part = Math.ceil(all.length / 3), still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  for (let i = 0; i < all.length; i += part) {
+    const row = document.createElement('div'), names = document.createElement('ul');
+    names.append(...all.slice(i, i + part).map(key => { const li = document.createElement('li'); li.append(emblem(key)); return li; })); row.append(names); ribbon.append(row);
+    if (!still) { const twin = names.cloneNode(true); twin.ariaHidden = 'true'; twin.querySelectorAll('img').forEach(i => { i.alt = ''; }); row.append(twin); }
+  }
+}
