@@ -30,4 +30,4 @@ main>section{padding-inline:max(20px,calc(50vw - 640px))}
 @media(max-width:959px){.ticket.park>.day{background-image:linear-gradient(#f7a3cb,#fba8b4)!important}.ticket.park>.what{background-image:linear-gradient(#fba8b4,#ffb884)!important}.ticket.park>.stub{background-image:linear-gradient(#ffb884,#c0d95c)!important}.poster{width:112px;margin:4px 0 10px 16px}}
 .ticket.dance{filter:drop-shadow(0 24px 40px rgb(190 120 255/.25))}.ticket.dance>*{background-image:linear-gradient(105deg,#cfa4ff,#f39bdc 45%,#ffa68c)}
 @media(max-width:959px){.ticket.dance>.day{background-image:linear-gradient(#cfa4ff,#dca1f4)!important}.ticket.dance>.what{background-image:linear-gradient(#dca1f4,#f99fc4)!important}.ticket.dance>.stub{background-image:linear-gradient(#f99fc4,#ffa68c)!important}}
-.what h2{text-wrap:balance}:lang(en) .what dd a{margin-left:.3em}
+@media(min-width:960px){.what h2{text-wrap:balance}}:lang(en) .what dd a{margin-left:.3em}
