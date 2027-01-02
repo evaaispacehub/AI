@@ -2,6 +2,22 @@
 const EVENTS = {
  "singapore": [
   {
+   "gate": "talk",
+   "date": "2027 年 1 月 24 日",
+   "role": "科技媒体支持 · 定向邀请",
+   "title": "2027 The Future of Living｜生活的未来式",
+   "href": "events.html",
+   "id": "singapore"
+  },
+  {
+   "gate": "talk",
+   "date": "2027 年 1 月 24 日",
+   "role": "晚间合作伙伴 · 报名中",
+   "title": "2027 新加坡 ECSTATIC DANCE｜生命的庆典",
+   "href": "events.html",
+   "id": "singapore"
+  },
+  {
    "id": 43,
    "gate": "talk",
    "date": "12 月 12 日",
