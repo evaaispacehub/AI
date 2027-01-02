@@ -49,9 +49,4 @@ pick('what', 0); pick('where', 0); if (calm) burst = 0;
 new ResizeObserver(measure).observe(board); new ResizeObserver(measure).observe(deal); document.fonts?.ready.then(measure);
 if (!calm) new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && !running) { running = true; requestAnimationFrame(run); } }).observe(board);
 
-// Three rows that drift in turn to the left and to the right
-const ribbon = $('.ribbon'), all = Object.keys(LOGOS), part = Math.ceil(all.length / 3);
-for (let i = 0; i < all.length; i += part) {
-  const row = make('div'), names = make('ul', {}, ...all.slice(i, i + part).map(key => make('li', {}, emblem(key)))); row.append(names); ribbon.append(row);
-  if (!calm) { const twin = names.cloneNode(true); twin.ariaHidden = 'true'; twin.querySelectorAll('img').forEach(i => { i.alt = ''; }); row.append(twin); }
-}
+logoRows($('.ribbon'));

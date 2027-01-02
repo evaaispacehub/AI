@@ -71,3 +71,7 @@ body:lang(en),:lang(en) :is(button,select){font-family:"Noto Sans","Noto Sans SC
 @media(max-width:859px){.petal{font-size:17px}.petal .sign small{font-size:8.5px}.gates button{width:24px;height:30px;border-radius:50%}.gates .sign small{display:none}.gates button::after{inset:-8px 0}}@media(max-width:380px){.gates button{width:17px}}
 .gates .sign,.intro dd .sign{display:inline-flex;font:700 16px/1.15 "Noto Sans SC",sans-serif;letter-spacing:0;color:inherit}.gates button{color:var(--c)}
 @media(max-width:859px){.intro dd .sign{font-size:14px}}@media(max-width:380px){.intro dd .sign{font-size:13px}}
+/* three rows of partner logos */
+.ribbon{display:grid;gap:14px;overflow:hidden;margin:32px calc(-1*max(20px,calc(50vw - 640px))) 0}.ribbon div{display:flex}.ribbon ul{display:flex;flex:none;animation:flow 58s linear infinite}.ribbon div:nth-child(2) ul{animation-direction:reverse}.ribbon:hover ul{animation-play-state:paused}.ribbon li{display:grid;place-items:center;flex:none;min-width:150px;height:112px;margin-right:14px;padding:0 28px;border-radius:22px;background:#fff}.ribbon img{display:block;height:auto;max-height:78px;object-fit:contain}@keyframes flow{to{transform:translateX(-100%)}}
+@media(max-width:859px){.ribbon{gap:10px}.ribbon li{height:88px;min-width:112px;padding:0 20px;border-radius:18px;margin-right:10px}.ribbon img{zoom:.8}}
+@media(prefers-reduced-motion:reduce){.ribbon div{flex-wrap:wrap}.ribbon ul{animation:none;flex:1 1 100%;flex-wrap:wrap;justify-content:center;row-gap:14px}}

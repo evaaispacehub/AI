@@ -1,5 +1,10 @@
 // Chinese to English, for every line on these pages
 const WORDS = {
+"研究": "Research",
+"白皮书、研究专题和现场观察。从真实的企业和机构里找问题，再把答案写清楚。": "White papers, research topics and field notes. We look for questions inside real companies and organisations, then write the answers down clearly.",
+"看全部研究": "See all research",
+"看全部访谈": "See all interviews",
+"看看怎么合作": "See how we can work together",
 "一起办大会、行业沙龙、赛事或交流活动。": "Conferences, industry salons, competitions or exchanges.",
 "联合举办活动": "Host an event with us",
 "围绕真实需求明确目标，结合各方资源设计项目，并持续推进执行与成果评估。": "We agree on goals based on real needs, design projects with everyone’s resources, and keep following through on delivery and results.",
